@@ -1,0 +1,634 @@
+[
+  {
+    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+    "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+    "source": "TechCrunch AI",
+    "source_type": "rss",
+    "published_at": "2026-11-30T21:17:40+00:00",
+    "raw_excerpt": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman a",
+    "thumbnail": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305721727.jpg?w=1024",
+    "score": 7.341,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "openai",
+      "anthropic"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "The Organizational AI Gap",
+    "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+    "source": "One Useful Thing (Ethan Mollick)",
+    "source_type": "substack",
+    "published_at": "2026-11-30T22:03:20+00:00",
+    "raw_excerpt": "Single-player AIs in a multiplayer world",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "Single-player AIs in a multiplayer world",
+    "thumbnail": "https://substackcdn.com/image/fetch/$s_!XU5y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F22485fdb-55c4-414b-bacb-6a0819912be8_2400x1260.png",
+    "score": 6.787,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai"
+    ],
+    "source_weight": 1.3,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+    "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
+    "source": "Latent Space (swyx)",
+    "source_type": "substack",
+    "published_at": "2026-11-30T18:51:36+00:00",
+    "raw_excerpt": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky...",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "A map of a fly brain went viral as a brain upload. What did Google Research and its collab",
+    "thumbnail": "https://i.ytimg.com/vi/wxGF8K5Yk-0/maxresdefault.jpg",
+    "score": 6.528,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai"
+    ],
+    "source_weight": 1.3,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Self-service, AI-enabled payments: Putting corporates in control of exceptions",
+    "url": "https://www.finextra.com/event-info/644/self-service-ai-enabled-payments-putting-corporates-in-control-of-exceptions?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "source_type": "rss",
+    "published_at": "2026-12-01T15:00:00+00:00",
+    "raw_excerpt": "How can banks deliver an AI-enabled, self-service payments experience to corporates?",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "How can banks deliver an AI-enabled, self-service payments experience to corporates?",
+    "thumbnail": "",
+    "score": 6.28,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+    "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+    "source": "TechCrunch AI",
+    "source_type": "rss",
+    "published_at": "2026-11-30T14:11:43+00:00",
+    "raw_excerpt": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
+    "thumbnail": "https://techcrunch.com/wp-content/uploads/2025/10/GettyImages-1370479417.jpg?resize=1200,806",
+    "score": 6.028,
+    "engagement": 0,
+    "matched_keywords": [
+      "startup",
+      "series a"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "source": "OpenAI News",
+    "source_type": "rss",
+    "published_at": "2026-11-30T08:00:00+00:00",
+    "raw_excerpt": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a",
+    "thumbnail": "https://images.ctfassets.net/kftzwdyauwt9/1cciROJdXYO19P5WOvGQYF/4eec6a1c63d6a8dd0b38b93ab7a583c7/netomi-texture-b-seo.png?w=1600&h=900&fit=fill",
+    "score": 5.645,
+    "engagement": 0,
+    "matched_keywords": [
+      "agentic"
+    ],
+    "source_weight": 1.3,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
+    "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+    "source": "The Decoder",
+    "source_type": "rss",
+    "published_at": "2026-11-30T20:00:35+00:00",
+    "raw_excerpt": "SpaceXSI brings Cursor and its existing AI coding tools together under the new Grok Build brand. The desktop app gets a completely rewritten Agents Window, multiplayer projects, and computer use. The company also announces plans to expand computing capacity to more than 10 GW and launch its first Starmind satellite in 2027. The article SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August appeared first on The Decoder .",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "SpaceXSI brings Cursor and its existing AI coding tools together under the new Grok Build",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/05/grok_xai_logo.png",
+    "score": 5.603,
+    "engagement": 0,
+    "matched_keywords": [
+      "cursor"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "앤트로픽, 양자내성암호 취약점 발견했나...연구 발표 임박",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=217957",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-01T05:26:16+00:00",
+    "raw_excerpt": "앤트로픽이 양자컴퓨터의 공격에도 견딜 수 있도록 개발된 '양자내성암호(PQC)'의 보안과 관련한 연구 결과를 조만간 발표할 것으로 알려졌다. AI가 차세대 암호 기술의 취약점까지 발견했을 가능성이 제기되면서 암호학계는 물론 금융권과 각국 보안 당국도 긴장하고 있다.로이터는 30일(현지시간) 정통한 소식통 3명을 인용, 앤트로픽이 양자내성암호의 보안과 관련한 공식 발표를 준비 중이며 이르면 이날 늦게 공개할 것으로 예상된다고 보도했다.양자내성암호는 미래의 강력한 양자컴퓨터로도 해독하기 어렵도록 설계한 암호 기술이다. 각국 정부와 기업",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "앤트로픽이 양자컴퓨터의 공격에도 견딜 수 있도록 개발된 '양자내성암호(PQC)'의 보안과 관련한 연구 결과를 조만간 발표할 것으로 알려졌다. AI가 차세대 암호",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/217957_222372_2138.png",
+    "score": 5.575,
+    "engagement": 0,
+    "matched_keywords": [
+      "양자",
+      "차세대"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
+    "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+    "source": "The Decoder",
+    "source_type": "rss",
+    "published_at": "2026-11-30T19:10:31+00:00",
+    "raw_excerpt": "Anthropic's Claude discovered a vulnerability in lattice-based post-quantum encryption, according to cryptography researcher Nadim Kobeissi. The flaw affects ML-KEM, Falcon, and ML-DSA. The result only concerns quantum computers for now. The article Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers appeared first on The Decoder .",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "Anthropic's Claude discovered a vulnerability in lattice-based post-quantum encryption, ac",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/11/math-crypto.png",
+    "score": 5.545,
+    "engagement": 0,
+    "matched_keywords": [
+      "quantum"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "AI investment startup Supertake raises $20m",
+    "url": "https://www.finextra.com/newsarticle/48832/ai-investment-startup-supertake-raises-20m?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "source_type": "rss",
+    "published_at": "2026-11-30T14:04:00+00:00",
+    "raw_excerpt": "Supertake, an investing startup that uses AI to turn users' 'takes' into portfolios, has raised $20 million in a seed funding round.",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Supertake, an investing startup that uses AI to turn users' 'takes' into portfolios, has r",
+    "thumbnail": "",
+    "score": 5.472,
+    "engagement": 0,
+    "matched_keywords": [
+      "startup",
+      "funding"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "아모데이 앤트로픽 CEO, “AI 안전성이 발전 속도 따라잡아야”…차세대 모델 학습 최소 6주 연기",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=42962",
+    "source": "인공지능신문",
+    "source_type": "rss",
+    "published_at": "2026-11-30T23:44:43+00:00",
+    "raw_excerpt": "인공지능이 스스로 차세대 AI 개발을 가속하는 시대를 앞두고 인간이 AI 개발 과정에서 통제권을 유지할 수 있도록 기술 발전 속도를 제한해야 한다는 주장이 제기됐다. AI 안전성과 보안 기술이 모델의 성능 향상 속도를 따라잡을 수 있도록 법적·제도적 장치를 마련해야 한다는 것이다.앤트로픽(Anthropic) 공동창업자 겸 최고경영자(CEO) 다리오 아모데이(Dario Amodei)는 30일(현지시간) 자신의 소셜미디어 엑스(X)를 통해 AI 개발 속도 제한을 포함한 5대 입법 원칙을 제안하고, 앤트로픽이 차세대 AI 모델의 보안과",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "인공지능이 스스로 차세대 AI 개발을 가속하는 시대를 앞두고 인간이 AI 개발 과정에서 통제권을 유지할 수 있도록 기술 발전 속도를 제한해야 한다는 주장이 제기됐",
+    "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202611/42962_64497_4338_v150.jpg",
+    "score": 5.461,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai 안전",
+      "보안",
+      "입법"
+    ],
+    "source_weight": 1.2,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "Google Search may become the world’s first mainstream AI agent in 2027",
+    "url": "https://www.zdnet.com/innovation/google-search-to-become-ai-agent/",
+    "source": "ZDNet (Global, AI)",
+    "source_type": "rss",
+    "published_at": "2026-11-30T17:28:29+00:00",
+    "raw_excerpt": "Google has a radical new vision for Search and it’ll look nothing like you’re used to.",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "Google has a radical new vision for Search and it’ll look nothing like you’re used to.",
+    "thumbnail": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2293904159.jpg",
+    "score": 5.428,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai agent"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+    "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+    "source": "CoinDesk",
+    "source_type": "rss",
+    "published_at": "2026-11-30T20:38:01+00:00",
+    "raw_excerpt": "",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin",
+    "thumbnail": "https://cdn.sanity.io/images/s3y3vcno/production/097600320ce0236bbc342c014527badc709c73cc-651x488.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "score": 5.132,
+    "engagement": 0,
+    "matched_keywords": [
+      "claude"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
+    "url": "https://www.coindesk.com/markets/2026/11/30/do-not-publish-quantum-resistant-signatures-for-bitcoin-wallets-proposed-by-localhost",
+    "source": "CoinDesk",
+    "source_type": "rss",
+    "published_at": "2026-11-30T17:02:15+00:00",
+    "raw_excerpt": "",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
+    "thumbnail": "https://cdn.sanity.io/images/s3y3vcno/production/9a84fbe2cba145481ac893c3d6eae7fd48a0165c-1500x1000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "score": 4.907,
+    "engagement": 0,
+    "matched_keywords": [
+      "quantum"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "UAE-based fintech Ziina raises $52m",
+    "url": "https://www.finextra.com/newsarticle/48835/uae-based-fintech-ziina-raises-52m?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "source_type": "rss",
+    "published_at": "2026-11-30T16:03:00+00:00",
+    "raw_excerpt": "UAE-based fintech Ziina has raised $52 million in Series B funding co-led by Altos Ventures and Spice Expeditions.",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "UAE-based fintech Ziina has raised $52 million in Series B funding co-led by Altos Venture",
+    "thumbnail": "",
+    "score": 4.846,
+    "engagement": 0,
+    "matched_keywords": [
+      "funding"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Visa and Rally team on fuel and fleet payments across Europe",
+    "url": "https://www.finextra.com/pressarticle/111807/visa-and-rally-team-on-fuel-and-fleet-payments-across-europe?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "source_type": "rss",
+    "published_at": "2026-11-30T15:21:00+00:00",
+    "raw_excerpt": "Visa, a global leader in payments, and Rally, a modern provider of fuel and business expense cards, today announced a long-term strategic collaboration to bring Rally’s Visa cards and AI-native financial platform to more businesses across Europe and the UK.",
+    "topic": "ai_native",
+    "topic_label": "🧬 AI Native",
+    "summary": "Visa, a global leader in payments, and Rally, a modern provider of fuel and business expen",
+    "thumbnail": "",
+    "score": 4.802,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai-native"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Paybis appoints Tony Lees chief product officer",
+    "url": "https://www.finextra.com/pressarticle/111806/paybis-appoints-tony-lees-chief-product-officer?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "source_type": "rss",
+    "published_at": "2026-11-30T15:18:00+00:00",
+    "raw_excerpt": "Building on its licensing leadership, Paybis has strengthened its product leadership with the appointment of Tony Lees as Chief Product Officer, to accelerate the creation of market-leading financial infrastructure – from unique consumer and business cards to stablecoin infrastructure and earn programmes.",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "Building on its licensing leadership, Paybis has strengthened its product leadership with",
+    "thumbnail": "",
+    "score": 4.799,
+    "engagement": 0,
+    "matched_keywords": [
+      "stablecoin"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "금융권 해킹, 거래소까지 번져…상장공시시스템 뚫려 138명 정보유출",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=217942",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-11-30T14:56:37+00:00",
+    "raw_excerpt": "금융권 해킹이 이어지는 가운데 한국거래소(KRX)에서도 악성코드 공격으로 일부 상장사 공시담당자의 개인정보가 노출되는 사고가 발생했다.30일 한국거래소에 따르면 지난 27일께 상장공시시스템에 악성코드가 삽입돼 등록된 개인정보 일부가 유출된 사실이 확인됐다.상장공시시스템은 상장사가 공시를 올리는 시스템으로 공시담당자 이름, 회사 연락처 등 138명의 개인정보가 노출된 것으로 전해졌다. 거래소 측은 파일이나 자료가 외부로 빠져 나가지는 않았지만 사용자 정보를 조회한 흔적이 확인된 것으로 알려졌다.거래소는 접근 경로를 차단하고 시스템 취",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "금융권 해킹이 이어지는 가운데 한국거래소(KRX)에서도 악성코드 공격으로 일부 상장사 공시담당자의 개인정보가 노출되는 사고가 발생했다.30일 한국거래소에 따르면",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202611/217942_222348_1451.png",
+    "score": 4.79,
+    "engagement": 0,
+    "matched_keywords": [
+      "해킹",
+      "개인정보"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "China’s new export rules may block US access to robotics hardware",
+    "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+    "source": "Ars Technica",
+    "source_type": "rss",
+    "published_at": "2026-11-30T22:07:30+00:00",
+    "raw_excerpt": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+    "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg",
+    "score": 4.703,
+    "engagement": 0,
+    "matched_keywords": [
+      "robotics"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Duco partners AWS Quick to drive post-trade efficiency",
+    "url": "https://www.finextra.com/pressarticle/111805/duco-partners-aws-quick-to-drive-post-trade-efficiency?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "source_type": "rss",
+    "published_at": "2026-11-30T13:20:00+00:00",
+    "raw_excerpt": "Duco, the agentic Operations platform for financial services, today announced that Duco Post-Trade Reconciliation now connects to AWS Quick, the AI workspace built only for work.",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "Duco, the agentic Operations platform for financial services, today announced that Duco Po",
+    "thumbnail": "",
+    "score": 4.676,
+    "engagement": 0,
+    "matched_keywords": [
+      "agentic"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Lawsuit Accuses Perplexity of Tracking Users Despite Privacy Toggle",
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/lawsuit-accuses-perplexity-tracking-users-despite-privacy-toggle/",
+    "source": "PYMNTS",
+    "source_type": "rss",
+    "published_at": "2026-11-30T20:43:23+00:00",
+    "raw_excerpt": "A proposed class action lawsuit filed Friday (Nov. 27) in San Francisco alleges that Perplexity AI’s Comet browser collects the URLs of websites visited by users, even when users switch off a toggle that the company says will stop this tracking, Reuters reported Monday (Nov. 30). Perplexity collects this data through software extensions it added to the open-source browser Chromium, according [ ] The post Lawsuit Accuses Perplexity of Tracking Users Despite Privacy Toggle appeared first on PYMNTS.com .",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "A proposed class action lawsuit filed Friday (Nov. 27) in San Francisco alleges that Perpl",
+    "thumbnail": "https://www.pymnts.com/wp-content/uploads/2026/11/Perplexity-AI.jpeg?w=457",
+    "score": 4.624,
+    "engagement": 0,
+    "matched_keywords": [
+      "perplexity"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "챗GPT 4주년…한국은 AI 에이전트에 열광 중",
+    "url": "https://byline.network/2026/12/30-638/",
+    "source": "바이라인네트워크",
+    "source_type": "rss",
+    "published_at": "2026-11-30T21:36:32+00:00",
+    "raw_excerpt": "오픈AI의 챗GPT가 공개 4주년을 맞았다. 공개 후 4년 사이 챗GPT는 질문에 답하는 대화형 AI에서, 일상과 업무에서 맡긴 일을 대화가 끝난 뒤에도 이어서 처리하는 개인 AI 에이전트로 진화했다. 한국은 챗GPT의 핵심 시장으로 자리잡았다. 오픈AI의 ‘챗GPT 2026 리뷰’에 따르면, 한국의 챗GPT 주간 활성 이용자 수는 전년보다 40% 이상 증가했다.",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "오픈AI의 챗GPT가 공개 4주년을 맞았다. 공개 후 4년 사이 챗GPT는 질문에 답하는 대화형 AI에서, 일상과 업무에서 맡긴 일을 대화가 끝난 뒤에도 이어서",
+    "thumbnail": "https://cdn.byline.network/wp-content/uploads/2026/07/ChatGPT-Work.jpg",
+    "score": 4.358,
+    "engagement": 0,
+    "matched_keywords": [
+      "에이전트",
+      "ai 에이전트"
+    ],
+    "source_weight": 1.1,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "중국도 AI 안전성 외부 검증…딥시크, 독립기관 평가 공개",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=217923",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-11-30T18:07:57+00:00",
+    "raw_excerpt": "중국에서도 첨단 AI 모델의 안전성을 개발사 밖 전문기관이 검증하는 사례가 이어지고 있다. 딥시크가 외부기관에 위험 평가를 의뢰하고 결과에 개입하지 않도록 하면서, 미국 주요 AI 기업들이 활용해 온 제3자 검증 방식이 중국에서도 나타나고 있다.중국 AI 안전 연구기관 콩코디아 AI는 25일 딥시크의 오픈웨이트 모델 ‘V4 프로 0813’에 대한 안전성 평가 보고서를 공개했다. 지난 8월 출시된 모델을 대상으로 사이버 공격과 생물학·화학 위험, 유해 조작, 인간의 통제 상실 등 5개 영역을 분석했다.콩코디아 AI는 딥시크의 의뢰를",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "중국에서도 첨단 AI 모델의 안전성을 개발사 밖 전문기관이 검증하는 사례가 이어지고 있다. 딥시크가 외부기관에 위험 평가를 의뢰하고 결과에 개입하지 않도록 하면서",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202611/217923_222332_372.png",
+    "score": 4.312,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai 안전"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "Writing a paper is no longer a signal",
+    "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-11-30T21:27:13+00:00",
+    "raw_excerpt": "Article URL: https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/ Comments URL: https://news.ycombinator.com/item?id=50706635 Points: 18 # Comments: 10",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/ Comm",
+    "thumbnail": "https://lemire.me/blog/wp-content/uploads/2026/11/manuscripts-feature-1024x683.jpg",
+    "score": 4.147,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+    "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-11-30T15:52:05+00:00",
+    "raw_excerpt": "Article URL: https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud Comments URL: https://news.ycombinator.com/item?id=50701430 Points: 127 # Comments: 52",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "Article URL: https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud Comme",
+    "thumbnail": "https://claude.com/ko/resources/articles/claude-mythos-5-2-in-aws-govcloud/opengraph-image/og",
+    "score": 3.867,
+    "engagement": 0,
+    "matched_keywords": [
+      "claude"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "[디지털문서 AX 콘퍼런스 2026] “디지털문서가 AX 핵심 인프라”…AI 기반 업무 혁신 가속",
+    "url": "https://www.etnews.com/20261130000264",
+    "source": "전자신문 ICT",
+    "source_type": "rss",
+    "published_at": "2026-11-30T08:00:00+00:00",
+    "raw_excerpt": "인공지능(AI)이 스스로 판단하고 업무를 수행하는 에이전트 시대를 맞아 디지털문서의 중요성이 커지고 있다. 기업과 공공기관이 축적한 문서가 AI의 판단과 업무 수행을 뒷받침하는 핵심 자산으로 부상하면서 디지털문서 산업도 문서 생성·관리를 넘어 인공지능 전환(AX)을 구현하는 영역으로 확장하고 있다. 전경헌 한국디지털문서플랫폼협회장은 30일 서울 양재동 엘타워에서 열린 '디지털문서 AX 콘퍼런스 2026' 개회를 통해 “디지털문서 플랫폼은 AX와",
+    "topic": "enterprise_ai",
+    "topic_label": "🏢 기업의 AI 도입 & 업무 변화",
+    "summary": "인공지능(AI)이 스스로 판단하고 업무를 수행하는 에이전트 시대를 맞아 디지털문서의 중요성이 커지고 있다. 기업과 공공기관이 축적한 문서가 AI의 판단과 업무 수",
+    "thumbnail": "",
+    "score": 3.395,
+    "engagement": 0,
+    "matched_keywords": [
+      "업무 혁신",
+      "ax"
+    ],
+    "source_weight": 1.0,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "[카드뉴스] 스마트폰 기술이 로봇이 된다면",
+    "url": "https://zdnet.co.kr/view/?no=20261130094651",
+    "source": "ZDNet Korea",
+    "source_type": "rss",
+    "published_at": "2026-11-30T12:25:27+00:00",
+    "raw_excerpt": "[지디넷코리아]안녕하세요, AMEET 기자입니다. 스마트폰 경첩 기술이 로봇 손이 된다면 어떨까요? 삼성전자가 2027년 1월 CES에서 첫 휴머노이드 로봇을 공개한다고 해요. 접는 폰 경첩을 정밀하게 만들던 기술을 로봇 손에 옮겼다는 점이 눈길을 끄는데요, 실제로 이사회가 시연을 직접 보고 점검까지 마쳤어요.삼성과 테슬라는 출발점부터 달라요. 삼성은 반도체와 스마트폰 공장에서 쌓은 초정밀 하드웨어와 대량 생산 능력이 강점이고, 여기에 AI를 붙이는 길을 택했어요. 반대로 테슬라는 자율주행 AI와 데이터를 먼저 키운 뒤 공장·물류 시장을 노리고 있고요. 새 반도체 공장 하나를 짓는 데 200억 달러가 넘게 드는데, 이미 공장과 부품망이 있는 삼성은 기존 반도체·패키징 설비를 활용해 이 부담을 크게 줄일 수 있어요. 다만 하드웨어만 믿다가는 삼성도 부품 회사로 남을 수 있다는 점은 짚어봐야 해요.앞으로 로봇 관절 모터에서 나는 열 때문에 불량 없이 대량 생산할 수 있을지가 가장 큰 걱정이고, 사람들이 로봇을 받아들일 수 있을지에 대한 사회·윤리적 거부감, 공급망 비용을 해결하는게 관건이에요. 결국 삼성이 정밀한 몸으로 먼저 달리면서 AI를 잘 붙이는 게 승부처인 셈이죠. CES 시연 장면보다는 불량률과 AI 파트너 소식을 눈여겨보세요. 앞으로도 AMEET이 알기 쉽게 전해드릴게요!▶ 해당 보고서 보기 https://ameet.zdnet",
+    "topic": "physical_ai",
+    "topic_label": "🦾 피지컬 AI (Physical AI)",
+    "summary": "[지디넷코리아]안녕하세요, AMEET 기자입니다. 스마트폰 경첩 기술이 로봇 손이 된다면 어떨까요? 삼성전자가 2027년 1월 CES에서 첫 휴머노이드 로봇을 공",
+    "thumbnail": "https://image.zdnet.co.kr/2026/11/30/65c80a58bbb1ae1c60278e1affc7af46.png",
+    "score": 3.221,
+    "engagement": 0,
+    "matched_keywords": [
+      "휴머노이드",
+      "휴머노이드 로봇"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "현대차, 전북대병원과 의료지원·피지컬 AI 연구협력 추진",
+    "url": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51036",
+    "source": "스마트타임스",
+    "source_type": "rss",
+    "published_at": "2026-11-30T23:32:41+00:00",
+    "raw_excerpt": "[스마트타임스] 현대차는 전북대학교병원과 의료지원 및 피지컬 AI 연구협력을 위한 업무협약(MOU)을 체결했다고 30일 밝혔다. 보건복지부와 전북특별자치도, 새만금개발청, 군산시는 각 기관의 업무와 연계해 지역 의료·정주 인프라 확충을 지원한다. 의료기관 간 협력 체계를 마련하고 피지컬 AI 연구와 실증을 위한 제도적 기반을 마련하는 데도 협력할 계획이다.양측은 새만금 AI 밸리 사업 본격화에 앞서 현지 근무 임직원과 가족의 의료 접근성을 높이기로 했다. 응급환자 이송·진료 연계 체계를 마련하고 맞춤형 진료와 건강검진 연계 프로그램",
+    "topic": "physical_ai",
+    "topic_label": "🦾 피지컬 AI (Physical AI)",
+    "summary": "[스마트타임스] 현대차는 전북대학교병원과 의료지원 및 피지컬 AI 연구협력을 위한 업무협약(MOU)을 체결했다고 30일 밝혔다. 보건복지부와 전북특별자치도, 새만",
+    "thumbnail": "https://cdn.smarttimes.co.kr/news/thumbnail/202611/51036_50310_1454_v150.jpg",
+    "score": 3.188,
+    "engagement": 0,
+    "matched_keywords": [
+      "피지컬 ai"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "비트코인 5만달러대 추락에 ‘물린 물량’ 55% 돌파… FTX 사태 때보다 많아",
+    "url": "https://www.blockmedia.co.kr/archives/1172413?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "source_type": "rss",
+    "published_at": "2026-11-30T22:27:23+00:00",
+    "raw_excerpt": "[블록미디어 명정선 기자] 비트코인(BTC) 가격이 5만~6만달러 선까지 주저앉으면서 전체 유통량의 절반 이상이 평가손실 구간에 진입했다. 손실 상태에 놓인 물량 비중은 55%를 넘어서며 2022년 약세장 바닥 이후 최고치를 기록했다. 총 유통량이 늘어난 탓에 손실 물량을 코인 개수로 환산하면 FTX 파산 사태나 코로나19 폭락장 당시보다도 규모가 크다. 손실 상태 비트코인 1160만개…역대 최대 1일 가상자산 온체인 데이터 분석업체 [...]",
+    "topic": "blockchain_identity",
+    "topic_label": "🔗 블록체인 신원·자산관리",
+    "summary": "[블록미디어 명정선 기자] 비트코인(BTC) 가격이 5만~6만달러 선까지 주저앉으면서 전체 유통량의 절반 이상이 평가손실 구간에 진입했다. 손실 상태에 놓인 물량",
+    "thumbnail": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/11/20261130-153922.webp",
+    "score": 3.148,
+    "engagement": 0,
+    "matched_keywords": [
+      "가상자산"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "코스모스, ATOM 인플레이션 10% 환원 추진…과도한 발행량 제동",
+    "url": "https://www.blockmedia.co.kr/archives/1172386?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "source_type": "rss",
+    "published_at": "2026-11-30T22:05:32+00:00",
+    "raw_excerpt": "[블록미디어 이정화 기자] 코스모스 허브가 자체 디지털자산 아톰(ATOM)의 연간 발행량을 줄이는 방안을 추진한다. 블록체인 처리 속도가 빨라지면서 당초 정해놓은 연간 발행률 상한선인 10%를 넘어 12.7%까지 토큰이 발행되고 있기 때문이다. 이번 개편안이 통과되면 연간 신규 발행량이 약 1440만개 줄어들어 기존 투자자들의 보유 가치 희석 부담도 완화된다. PA뉴스 등 주요 외신에 따르면 코스모스 허브의 핵심 개발사인 코스모스 [...]",
+    "topic": "blockchain_identity",
+    "topic_label": "🔗 블록체인 신원·자산관리",
+    "summary": "[블록미디어 이정화 기자] 코스모스 허브가 자체 디지털자산 아톰(ATOM)의 연간 발행량을 줄이는 방안을 추진한다. 블록체인 처리 속도가 빨라지면서 당초 정해놓은",
+    "thumbnail": "https://cdn.blockmedia.co.kr/wp-content/uploads/2025/05/스크린샷-2025-05-09-161209.png",
+    "score": 3.134,
+    "engagement": 0,
+    "matched_keywords": [
+      "블록체인"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "인피닛블록, 디지털자산 수탁 기술력 인정…KISA 원장상 수상",
+    "url": "https://zdnet.co.kr/view/?no=20261130174503",
+    "source": "ZDNet Korea",
+    "source_type": "rss",
+    "published_at": "2026-11-30T08:45:03+00:00",
+    "raw_excerpt": "[지디넷코리아]국내 디지털자산 인프라 기업 인피닛블록이 디지털자산 수탁·관리 기술력과 사업 경쟁력을 인정받았다.인피닛블록은 과학기술정보통신부와 한국인터넷진흥원(KISA)이 주최한 ‘2026 블록체인 퓨처 챌린지’에서 한국인터넷진흥원 원장상을 수상했다고 30일 밝혔다.2026 블록체인 퓨처 챌린지는 국내 블록체인 기업 투자유치를 돕기 위한 IR 경진대회다. 업력 10년 이내 블록체인 기술·서비스 보유 기업을 대상으로 하며, 이번 본선에는 투자사 서류심사를 통과한 12개 기업이 올랐다. 본선은 지난 26일 서울 코엑스에서 진행됐다.인피닛블록은 가상자산사업자(VASP) 라이선스를 기반으로 암호보관 키 관리 기술을 활용해 법인·기관 디지털자산을 보관·관리하고 있다. 정보보호관리체계(ISMS) 인증, 특허 29건을 보유하고 있다. 올 하반기에는 서울평가정보 기술평가에서 최고 등급(TI-1)을 받았다.정구태 인피닛블록 대표는 “디지털자산법 정부안이 공개되면서 제도화가 눈앞에 온 만큼 금융기관과 기업이 안심하고 쓸 수 있는 수탁, 지갑 인프라를 갖추는데 집중할 것”이라고 말했다.",
+    "topic": "blockchain_identity",
+    "topic_label": "🔗 블록체인 신원·자산관리",
+    "summary": "[지디넷코리아]국내 디지털자산 인프라 기업 인피닛블록이 디지털자산 수탁·관리 기술력과 사업 경쟁력을 인정받았다.인피닛블록은 과학기술정보통신부와 한국인터넷진흥원(K",
+    "thumbnail": "https://image.zdnet.co.kr/2026/11/30/8a71f595451455e459f14a37082d9005.png",
+    "score": 3.084,
+    "engagement": 0,
+    "matched_keywords": [
+      "블록체인",
+      "가상자산"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  }
+]
