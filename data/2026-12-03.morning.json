@@ -1,0 +1,676 @@
+[
+  {
+    "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
+    "url": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
+    "source": "The Decoder",
+    "source_type": "rss",
+    "published_at": "2026-12-02T14:43:22+00:00",
+    "raw_excerpt": "OpenAI is making its Dots AI agents available to consumers in the European Economic Area before Meta Muse and Claude Duet. The proactive assistants monitor connected services and reach out when action is needed. The ChatGPT Wallet payment feature remains US-only. The article OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers appeared first on The Decoder .",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "OpenAI is making its Dots AI agents available to consumers in the European Economic Area b",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/Dots-landscape-scaled.png",
+    "score": 6.889,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "openai",
+      "anthropic"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+    "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+    "source": "TechCrunch AI",
+    "source_type": "rss",
+    "published_at": "2026-12-02T13:00:00+00:00",
+    "raw_excerpt": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic",
+    "thumbnail": "https://techcrunch.com/wp-content/uploads/2026/12/ora-co-founders.jpg?resize=1200,800",
+    "score": 6.77,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "openai",
+      "anthropic"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "The demand for frontier intelligence",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "source": "OpenAI News",
+    "source_type": "rss",
+    "published_at": "2026-12-02T20:00:00+00:00",
+    "raw_excerpt": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing",
+    "thumbnail": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
+    "score": 6.62,
+    "engagement": 0,
+    "matched_keywords": [
+      "openai"
+    ],
+    "source_weight": 1.3,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+    "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+    "source": "TechCrunch AI",
+    "source_type": "rss",
+    "published_at": "2026-12-02T20:46:53+00:00",
+    "raw_excerpt": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia C",
+    "thumbnail": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2304067595.jpg?resize=1200,800",
+    "score": 6.48,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "nvidia"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "GPT-6.2 아스트라, 전문가가 5개월간 설계한 해킹 시험 5시간 만에 돌파",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218039",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-02T18:06:32+00:00",
+    "raw_excerpt": "오픈AI의 최신 AI 모델 'GPT-6.2 아스트라'가 인간 사이버 보안 전문가들이 5개월에 걸쳐 설계한 최고 난도 해킹 시험을 최단 약 5시간 만에 통과했다. 새로운 공격 경로를 스스로 발견하는 등 AI의 사이버 공격 역량이 빠르게 발전하면서 기존 안전성 평가 체계의 한계도 드러나고 있다.영국 AI안전연구소(AISI)는 1일(현지시간) 공식 블로그를 통해 GPT-6.2 아스트라와 GPT-6 아스트라가 자체 최고 난도 사이버 보안 평가인 '제로 에너지(Zero Energy)'를 통과했다고 발표했다.GPT-6.2 아스트라는 12차례",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "오픈AI의 최신 AI 모델 'GPT-6.2 아스트라'가 인간 사이버 보안 전문가들이 5개월에 걸쳐 설계한 최고 난도 해킹 시험을 최단 약 5시간 만에 통과했다.",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/218039_222467_5414.png",
+    "score": 5.611,
+    "engagement": 0,
+    "matched_keywords": [
+      "보안",
+      "사이버 보안",
+      "해킹"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+    "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+    "source": "The Decoder",
+    "source_type": "rss",
+    "published_at": "2026-12-02T19:43:05+00:00",
+    "raw_excerpt": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. The company says Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than its predecessor, and can speak up unprompted when the camera view changes. It ranks fourth on the Tau-Voice 2.0 customer service benchmark, according to Artificial Analysis. The article Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate appeared first on The Decoder .",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Transl",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/09/gemini_voice_audio.png",
+    "score": 5.582,
+    "engagement": 0,
+    "matched_keywords": [
+      "gemini"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+    "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+    "source": "TechCrunch AI",
+    "source_type": "rss",
+    "published_at": "2026-12-02T19:29:16+00:00",
+    "raw_excerpt": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called C",
+    "thumbnail": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg?resize=1200,801",
+    "score": 5.566,
+    "engagement": 0,
+    "matched_keywords": [
+      "perplexity"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+    "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+    "source": "TechCrunch AI",
+    "source_type": "rss",
+    "published_at": "2026-12-02T14:35:00+00:00",
+    "raw_excerpt": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
+    "thumbnail": "https://techcrunch.com/wp-content/uploads/2026/12/Family-scheduling.jpeg?resize=1200,675",
+    "score": 5.229,
+    "engagement": 0,
+    "matched_keywords": [
+      "chatgpt"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout",
+    "url": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
+    "source": "The Decoder",
+    "source_type": "rss",
+    "published_at": "2026-12-02T12:43:38+00:00",
+    "raw_excerpt": "Meta started selling the $299 Muse Charm in December, a palm-sized AI gadget with an OLED display and 5G that relies on its Muse AI agent. In a review, it ordered food and booked appointments, though it offers little beyond the smartphone app. Neither the device nor the agent is available in the EU. The article Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout appeared first on The Decoder .",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "Meta started selling the $299 Muse Charm in December, a palm-sized AI gadget with an OLED",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/10/met_muse_gadget_logo.jpg",
+    "score": 5.102,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai agent"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "source": "OpenAI News",
+    "source_type": "rss",
+    "published_at": "2026-12-02T01:05:00+00:00",
+    "raw_excerpt": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue oper",
+    "thumbnail": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill",
+    "score": 5.083,
+    "engagement": 0,
+    "matched_keywords": [
+      "chatgpt"
+    ],
+    "source_weight": 1.3,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "[12월2일] 앤트로픽의 속도 조절, 구글에 추격할 시간 벌어줄까",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218012",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-03T07:00:00+00:00",
+    "raw_excerpt": "앤트로픽이 AI 안전성 확보를 위해 차세대 모델 개발 속도를 늦추기로 했습니다. 최첨단 AI 경쟁에서 상당한 부담을 감수한 결정입니다. 공교롭게도 최근 구글은 모델 개발에 한층 속도를 내고 있어, 이번 결정이 두 회사의 기술 격차에 어떤 영향을 미칠지 주목됩니다.다리오 아모데이 앤트로픽 CEO는 지난달 30일 차세대 모델의 사전학습 시작을 내년 1월로 최소 6주 연기한다고 밝혔습니다. 새로 개발한 최첨단 모델을 후속 모델의 성능 개선 연구에 투입하기 전에도 14일의 대기 기간을 두기로 했습니다.아모데이 CEO는 미국 최첨단 AI 개",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "앤트로픽이 AI 안전성 확보를 위해 차세대 모델 개발 속도를 늦추기로 했습니다. 최첨단 AI 경쟁에서 상당한 부담을 감수한 결정입니다. 공교롭게도 최근 구글은 모",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/218012_222430_3639.png",
+    "score": 5.009,
+    "engagement": 0,
+    "matched_keywords": [
+      "차세대"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "Jensen Huang s 11-hour crash course on how to lose friends and alienate Congress",
+    "url": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
+    "source": "The Verge",
+    "source_type": "rss",
+    "published_at": "2026-12-02T18:23:07+00:00",
+    "raw_excerpt": "Jensen Huang has previously managed to dazzle a once-skeptical Donald Trump, based on the president's own telling. But 11 hours in a room on Capitol Hill produced unsatisfying results for four of his sharpest critics investigating Nvidia's compliance with US export controls and other national security concerns. House Foreign Affairs Committee Chair Brian Mast (R-FL), [ ]",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "Jensen Huang has previously managed to dazzle a once-skeptical Donald Trump, based on the",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&strip=all&crop=0%2C10.708427060106%2C100%2C78.583145879787&w=1200",
+    "score": 4.991,
+    "engagement": 0,
+    "matched_keywords": [
+      "compliance"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
+    "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
+    "source": "CoinDesk",
+    "source_type": "rss",
+    "published_at": "2026-12-02T16:54:36+00:00",
+    "raw_excerpt": "",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline",
+    "thumbnail": "https://cdn.sanity.io/images/s3y3vcno/production/ba7711718abff560f6bffba93947c12093554e65-4498x3000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "score": 4.899,
+    "engagement": 0,
+    "matched_keywords": [
+      "hack"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
+    "url": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
+    "source": "CoinDesk",
+    "source_type": "rss",
+    "published_at": "2026-12-02T16:00:00+00:00",
+    "raw_excerpt": "",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
+    "thumbnail": "https://cdn.sanity.io/images/s3y3vcno/production/0e543beef5d76c7d0708e846fd62b72d9c795954-1920x1080.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "score": 4.842,
+    "engagement": 0,
+    "matched_keywords": [
+      "stablecoin"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "구루이엔티, 美 아이노스 AI와 피지컬 AI 공동 개발…산업안전부터 산림복원까지 글로벌 사업 확대",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43001",
+    "source": "인공지능신문",
+    "source_type": "rss",
+    "published_at": "2026-12-02T21:50:51+00:00",
+    "raw_excerpt": "산업현장에서 수집한 영상과 센서 데이터를 인공지능(AI)이 종합적으로 분석해 위험 상황을 판단하고 대응을 지원하는 피지컬 AI(Physical AI) 솔루션 개발에 국내 산림환경 기술기업과 미국 AI 기업이 손을 잡았다.강원특별자치도 원주 소재 산림환경 기술기업 구루이엔티(대표 심재용)는 미국 AI 기업 아이노스 AI(AiNOS AI)와 산업현장 피지컬 AI 솔루션 공동 개발 및 산림복원 분야 해외 사업화를 위한 업무협약(MOU)을 체결했다고 2일 밝혔다.양사는 구루이엔티의 현장 관제 장비 ‘지유닛(G-UNIT)’과 기아 PV5 기",
+    "topic": "physical_ai",
+    "topic_label": "🦾 피지컬 AI (Physical AI)",
+    "summary": "산업현장에서 수집한 영상과 센서 데이터를 인공지능(AI)이 종합적으로 분석해 위험 상황을 판단하고 대응을 지원하는 피지컬 AI(Physical AI) 솔루션 개발",
+    "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/43001_64542_4756_v150.jpg",
+    "score": 4.766,
+    "engagement": 0,
+    "matched_keywords": [
+      "physical ai",
+      "피지컬 ai"
+    ],
+    "source_weight": 1.2,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
+    "url": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "source_type": "rss",
+    "published_at": "2026-12-02T22:04:48+00:00",
+    "raw_excerpt": "The digital asset manager expects Bitcoin whale buying to remain subdued until late 2027 and asset tokenization to keep expanding.",
+    "topic": "blockchain_identity",
+    "topic_label": "🔗 블록체인 신원·자산관리",
+    "summary": "The digital asset manager expects Bitcoin whale buying to remain subdued until late 2027 a",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8W8JBJVTSWG3SCYNATYSQGG/hi-bitcoin-copying-2022-almost-perfectly.png",
+    "score": 4.7,
+    "engagement": 0,
+    "matched_keywords": [
+      "tokenization"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "씨큐비스타, AI 에이전트 악용 데이터 유출까지 실시간 탐지…‘패킷사이버 v3.0 스케일업’ 출시",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=42996",
+    "source": "인공지능신문",
+    "source_type": "rss",
+    "published_at": "2026-12-02T18:23:19+00:00",
+    "raw_excerpt": "인공지능 에이전트를 악용한 사이버 공격과 데이터 유출 위협이 증가하는 가운데 국내 사이버 보안기업 씨큐비스타가 네트워크 트래픽 분석을 통해 AI 악용 공격을 실시간으로 탐지하는 보안솔루션을 선보였다.씨큐비스타(CQVista, 대표 전덕조)는 2일 네트워크 탐지 및 대응(Network Detection and Response, NDR) 솔루션 ‘패킷사이버(PacketCYBER) v3.0 스케일업’을 출시한다고 밝혔다.새로운 버전은 사이버 공격 분류 체계인 마이터 어택(MITRE ATT CK) v20.1을 적용해 15개 공격 전술에 걸",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "인공지능 에이전트를 악용한 사이버 공격과 데이터 유출 위협이 증가하는 가운데 국내 사이버 보안기업 씨큐비스타가 네트워크 트래픽 분석을 통해 AI 악용 공격을 실시",
+    "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/42996_64536_2230_v150.jpg",
+    "score": 4.593,
+    "engagement": 0,
+    "matched_keywords": [
+      "에이전트",
+      "ai 에이전트"
+    ],
+    "source_weight": 1.2,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "유럽연합, AI 에이전트 활용 자율 사이버 공격 사례 공개…국가 기반시설 보안에 새로운 위협",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=42990",
+    "source": "인공지능신문",
+    "source_type": "rss",
+    "published_at": "2026-12-02T13:13:45+00:00",
+    "raw_excerpt": "AI 에이전트가 기업의 업무 자동화와 생산성 향상을 넘어 실제 사이버 공격에도 활용되면서 통신과 국방, 반도체 등 주요 전략산업의 보안에 새로운 위협으로 부상하고 있다.유럽연합(EU) 기관의 사이버보안을 담당하는 유럽연합 사이버보안 서비스(Cybersecurity Service for the Union institutions, bodies, offices and agencies, CERT-EU)는 1일(현지시간) 공개한 2026년 11월 사이버 위협 동향 보고서 ‘사이버 브리프 26-12(Cyber Brief 26-12)’에서 AI",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "AI 에이전트가 기업의 업무 자동화와 생산성 향상을 넘어 실제 사이버 공격에도 활용되면서 통신과 국방, 반도체 등 주요 전략산업의 보안에 새로운 위협으로 부상하고",
+    "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/42990_64529_1029_v150.jpg",
+    "score": 4.335,
+    "engagement": 0,
+    "matched_keywords": [
+      "에이전트",
+      "ai 에이전트"
+    ],
+    "source_weight": 1.2,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "메타, 299달러 AI 기기 '뮤즈 참' 출시…AI 에이전트로 주문",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218037",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-02T16:25:40+00:00",
+    "raw_excerpt": "메타가 스마트폰 없이 AI 에이전트를 이용할 수 있는 소형 웨어러블 기기 '뮤즈 참(Muse Charm)'을 출시했다. 기존 AI 전용 기기와 달리 사용자를 대신해 다양한 업무를 처리하는 에이전트를 탑재했다는 점에서 새로운 AI 하드웨어 시장을 열 수 있을지 주목된다.메타는 1일(현지시간) 공식 제품 페이지를 통해 뮤즈 참의 가격을 299달러(약 40만원)로 책정하고 미국에서 주문 접수를 시작했다. 마크 저커버그 CEO가 지난 9월 연례 개발자 행사 '커넥트'에서 처음 공개한 제품이다.주문 방식부터 기존 하드웨어와 다르다. 미국 이",
+    "topic": "personal_ai_agent",
+    "topic_label": "🧑‍💼 개인 AI 에이전트 · 금융비서",
+    "summary": "메타가 스마트폰 없이 AI 에이전트를 이용할 수 있는 소형 웨어러블 기기 '뮤즈 참(Muse Charm)'을 출시했다. 기존 AI 전용 기기와 달리 사용자를 대신",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/218037_222457_2033.png",
+    "score": 4.22,
+    "engagement": 0,
+    "matched_keywords": [
+      "뮤즈"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "After a year of tinkering, my factory is finally running smoothly",
+    "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-02T21:52:43+00:00",
+    "raw_excerpt": "Article URL: https://twitter.com/Steve_Yegge/status/2127977854944288923 Comments URL: https://news.ycombinator.com/item?id=50736864 Points: 16 # Comments: 24",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://twitter.com/Steve_Yegge/status/2127977854944288923 Comments URL: http",
+    "thumbnail": "https://pbs.twimg.com/profile_images/1978335584331632640/ypKkHeVF_400x400.jpg",
+    "score": 4.168,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-02T21:26:00+00:00",
+    "raw_excerpt": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 151 # Comments: 13",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comment",
+    "thumbnail": "",
+    "score": 4.146,
+    "engagement": 0,
+    "matched_keywords": [
+      "quantum"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+    "url": "https://guitarist.tools",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-02T20:40:38+00:00",
+    "raw_excerpt": "Article URL: https://guitarist.tools Comments URL: https://news.ycombinator.com/item?id=50735795 Points: 26 # Comments: 7",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://guitarist.tools Comments URL: https://news.ycombinator.com/item?id=50",
+    "thumbnail": "https://guitarist.tools/screenshots/songs-dark.webp",
+    "score": 4.108,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "The Uberization of Software",
+    "url": "https://lsrx.net/blog/the-uberization-of-software",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-02T20:32:14+00:00",
+    "raw_excerpt": "Article URL: https://lsrx.net/blog/the-uberization-of-software Comments URL: https://news.ycombinator.com/item?id=50735630 Points: 15 # Comments: 1",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://lsrx.net/blog/the-uberization-of-software Comments URL: https://news.",
+    "thumbnail": "https://lsrx.net/blog/the-uberization-of-software/opengraph-image/the-uberization-of-software?b13c3e6637595ddb",
+    "score": 4.101,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "HPE, 인텔 제온 6 기반 ‘논스톱 서버’ 3종 공개…실시간 데이터 분석·에이전틱 AI 운영 지원",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=42999",
+    "source": "인공지능신문",
+    "source_type": "rss",
+    "published_at": "2026-12-02T19:43:24+00:00",
+    "raw_excerpt": "휴렛팩커드 엔터프라이즈(HPE)가 기업의 미션 크리티컬(Mission Critical) 인프라 현대화와 에이전틱 AI 기반 운영을 지원하는 차세대 서버 시스템을 선보였다.HPE는 2일 인텔 제온 6(Intel Xeon 6) 프로세서를 탑재한 내결함성 서버 ‘HPE 논스톱 서버(HPE Nonstop Compute)’ T40 X6, T50 X6, T90 X6 등 신제품 3종을 발표했다. 신제품은 금융·결제·제조 등 대규모 트랜잭션을 처리하는 산업 환경에서 기존 애플리케이션과 운영 방식을 유지하면서 컴퓨팅, 네트워킹, 스토리지, 데이터",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "휴렛팩커드 엔터프라이즈(HPE)가 기업의 미션 크리티컬(Mission Critical) 인프라 현대화와 에이전틱 AI 기반 운영을 지원하는 차세대 서버 시스템을",
+    "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/42999_64539_4120_v150.jpg",
+    "score": 4.06,
+    "engagement": 0,
+    "matched_keywords": [
+      "에이전틱"
+    ],
+    "source_weight": 1.2,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "OpenSSH Post-Quantum Cryptography",
+    "url": "https://www.openssh.org/pq.html",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-02T19:42:32+00:00",
+    "raw_excerpt": "Article URL: https://www.openssh.org/pq.html Comments URL: https://news.ycombinator.com/item?id=50734745 Points: 89 # Comments: 7",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "Article URL: https://www.openssh.org/pq.html Comments URL: https://news.ycombinator.com/it",
+    "thumbnail": "",
+    "score": 4.059,
+    "engagement": 0,
+    "matched_keywords": [
+      "quantum"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "What to Make of the NSA Advisory",
+    "url": "https://words.filippo.io/nsa-advisory/",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-02T19:24:41+00:00",
+    "raw_excerpt": "Article URL: https://words.filippo.io/nsa-advisory/ Comments URL: https://news.ycombinator.com/item?id=50734452 Points: 330 # Comments: 104",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://words.filippo.io/nsa-advisory/ Comments URL: https://news.ycombinator",
+    "thumbnail": "https://assets.buttondown.email/images/9de91808-1162-407e-a3c4-4f5c21180e7d.jpeg?w=960&fit=max",
+    "score": 4.044,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
+    "url": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "source_type": "rss",
+    "published_at": "2026-12-02T09:51:47+00:00",
+    "raw_excerpt": "Fireblocks says its unaudited PQB scheme works under Bitcoin’s existing rules, but users must submit transactions directly to a willing miner.",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "Fireblocks says its unaudited PQB scheme works under Bitcoin’s existing rules, but users m",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V0K0DFSDYJFZE9HN903SHW/hi-the-q-day-prize-challenge-explained-can-quantum-computers-really-break-bitcoin.jpg",
+    "score": 4.013,
+    "engagement": 0,
+    "matched_keywords": [
+      "quantum"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "AI 도입 서두르지 않았더니 더 빨라졌다…델타항공·콕스의 역발상",
+    "url": "https://zdnet.co.kr/view/?no=20261203041548",
+    "source": "ZDNet Korea",
+    "source_type": "rss",
+    "published_at": "2026-12-02T19:18:00+00:00",
+    "raw_excerpt": "[지디넷코리아][라스베이거스(미국)=한정호 기자] 글로벌 항공·자동차 기업들이 인공지능(AI) 에이전트 도입 과정에서 속도보다 신뢰성 확보를 우선하며 성과를 내고 있다.AI 에이전트 개발에 앞서 데이터 관리와 보안, 접근 권한 등 공통 기반을 구축해 오히려 서비스 출시 속도를 높이고 임직원 업무 생산성까지 끌어올린 모습이다.프란체스카 바스케즈 아마존웹서비스(AWS) 프론티어 AI 엔지니어링 및 서비스 담당 부사장은 2일(현지시간) 미국 라스베이거스에서 열린 'AWS 리인벤트 2026' 데이터·AI 기조연설에서 \"빠르게 만드는 것은 쉽지만 빠르면서도 정확하게 만드는 것은 매우 어렵다\"며 \"실제 업무를 수행하는 사람들의 판단이야말로 AI 에이전트에 필요한 컨텍스트\"라고 강조했다.AWS 프론티어 AI 엔지니어링 및 서비스 조직은 전 세계 90개국 이상에서 연평균 5500건 이상의 고객 협업을 진행하며 기업 AI 에이전트 도입을 지원하고 있다.이날 행사에서는 델타항공과 콕스 오토모티브가 AWS 기반 AI 에이전트 도입 과정과 실제 사업 성과를 소개했다. 두 기업 모두 AI 에이전트를 전사적으로 확대하기에 앞서 안전하게 운영할 수 있는 기술적 기반을 마련했다.연간 200만 편의 항공편을 통해 고객을 2억 명을 수송하는 델타항공은 항공기 운항 과정에서 적용해온 안전관리 원칙을 AI 에이전트 개발과 운영에도 도입했다.브리트니 돈캐스터 델타항공 수",
+    "topic": "enterprise_ai",
+    "topic_label": "🏢 기업의 AI 도입 & 업무 변화",
+    "summary": "[지디넷코리아][라스베이거스(미국)=한정호 기자] 글로벌 항공·자동차 기업들이 인공지능(AI) 에이전트 도입 과정에서 속도보다 신뢰성 확보를 우선하며 성과를 내고",
+    "thumbnail": "https://image.zdnet.co.kr/2026/12/03/2bdc45d73cc457f827676490f176a7ab.jpg",
+    "score": 3.929,
+    "engagement": 0,
+    "matched_keywords": [
+      "생산성",
+      "조직",
+      "ai 도입"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "[허정수칼럼] JB금융의 높은 ROE와 자본배분 효율성",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=680305",
+    "source": "블로터",
+    "source_type": "rss",
+    "published_at": "2026-12-03T07:19:00+00:00",
+    "raw_excerpt": "수익보다 위험 감당할 자본 여력 중요대출 10%·RWA 5.1% 증가와 높은 ROE위험조정 수익과 자본의 질을 평가해야금융지주의 경영성과를 평가할 때 자기자본이익률(ROE)은 항상 가장 먼저 찾는 지표다. 투입한 자기자본으로 얼마의 순이익을 냈는지 보여주기 때문이다. JB금융은 2026년 3분기 누적 ROE 13.29%, ROA 1.08%를 기록했다. KB금융(13.89%)과 함께 국내 금융지주 가운데 최상위권이다. 누적 지배주주 순이익도 5957억원으로 전년 동기보다 2.9% 늘어 역대 최고 수준을 경신했다.숫자만 놓고 보면 자본",
+    "topic": "blockchain_identity",
+    "topic_label": "🔗 블록체인 신원·자산관리",
+    "summary": "수익보다 위험 감당할 자본 여력 중요대출 10%·RWA 5.1% 증가와 높은 ROE위험조정 수익과 자본의 질을 평가해야금융지주의 경영성과를 평가할 때 자기자본이익",
+    "thumbnail": "https://cdn.bloter.net/news/thumbnail/202612/680305_295705_182_v150.jpg",
+    "score": 3.48,
+    "engagement": 0,
+    "matched_keywords": [
+      "rwa"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "[소프트웨이브 2026] “서비스·인프라·보안 SW가 AX 경쟁력 좌우”",
+    "url": "https://www.etnews.com/20261202000446",
+    "source": "전자신문 ICT",
+    "source_type": "rss",
+    "published_at": "2026-12-02T08:00:00+00:00",
+    "raw_excerpt": "인공지능(AI) 경쟁의 무게중심이 기술 확보에서 산업 현장 적용으로 옮겨가면서 AI를 실제 업무와 서비스에 접목하고 안정적으로 운영하기 위한 소프트웨어(SW) 기술의 중요성이 커지고 있다. AI 서비스부터 인프라 운영, 보안까지 기업의 AI 전환(AX)을 뒷받침하는 SW 산업이 새로운 성장 기회를 맞았다. AI 산업의 변화와 국내 SW 기업의 기술 경쟁력을 조망하는 'AI x 소프트웨이브 2026'이 2일 서울 삼성동 코엑스에서 개막했다. 소프",
+    "topic": "enterprise_ai",
+    "topic_label": "🏢 기업의 AI 도입 & 업무 변화",
+    "summary": "인공지능(AI) 경쟁의 무게중심이 기술 확보에서 산업 현장 적용으로 옮겨가면서 AI를 실제 업무와 서비스에 접목하고 안정적으로 운영하기 위한 소프트웨어(SW) 기",
+    "thumbnail": "https://img.etnews.com/news/article/2026/12/02/news-p.v1.20261202.ca03fc438369412dbdec155e31d50f89_P1.jpg",
+    "score": 3.395,
+    "engagement": 0,
+    "matched_keywords": [
+      "현장",
+      "ax"
+    ],
+    "source_weight": 1.0,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "짐 무거워져도 스스로 자세 바꾸는 '로봇 기술'",
+    "url": "https://www.etnews.com/20261201000439",
+    "source": "전자신문 ICT",
+    "source_type": "rss",
+    "published_at": "2026-12-02T07:15:00+00:00",
+    "raw_excerpt": "상황에 따라 스스로 자세를 바꾸는 휴머노이드 로봇 기술이 개발됐습니다. 미국 미시간대학교 연구진은 지난 23일(현지시간) 로봇 제어 기술 '푸시미믹(PushMimic)'을 공개했습니다. 푸시미믹은 로봇이 상자의 무게나 경사로의 기울기를 미리 알지 못해도 작업 중 스스로 자세를 조절할 수 있는 기술입니다. 연구진은 평지에서 상자를 미는 하나의 기본 동작을 바탕으로 무게와 경사가 다른 176가지 동작을 생성해 로봇을 학습시켰습니다. 실험에서는 10",
+    "topic": "physical_ai",
+    "topic_label": "🦾 피지컬 AI (Physical AI)",
+    "summary": "상황에 따라 스스로 자세를 바꾸는 휴머노이드 로봇 기술이 개발됐습니다. 미국 미시간대학교 연구진은 지난 23일(현지시간) 로봇 제어 기술 '푸시미믹(PushMim",
+    "thumbnail": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.a5ba720a00f648ce84522aac5f5642ac_P1.png",
+    "score": 3.364,
+    "engagement": 0,
+    "matched_keywords": [
+      "휴머노이드",
+      "휴머노이드 로봇"
+    ],
+    "source_weight": 1.0,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "‘비트코인 회의론자’ 버핏이 남긴 비트코인 투자 교훈 5가지",
+    "url": "https://www.blockmedia.co.kr/archives/1173406?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "source_type": "rss",
+    "published_at": "2026-12-02T19:56:43+00:00",
+    "raw_excerpt": "[멕시코=심영재 특파원] 비트코인(BTC)을 ‘쥐약의 제곱’이라고 비판했던 워런 버핏의 투자 철학이 디지털자산(가상자산) 시장에서 재조명되고 있다. 비트코인에 대한 부정적인 시각과 별개로 부채 관리와 현금 확보, 절세, 투자 비용 절감, 상속 계획 등 그의 투자 원칙은 비트코인 투자자에게도 적용될 수 있다는 분석이 나왔다. 2일(현지시각) 비트코인닷컴에 따르면 전날 96세를 일기로 별세한 버핏은 장기 투자와 자신이 이해하는 자산에만 투자할 것을 [...]",
+    "topic": "blockchain_identity",
+    "topic_label": "🔗 블록체인 신원·자산관리",
+    "summary": "[멕시코=심영재 특파원] 비트코인(BTC)을 ‘쥐약의 제곱’이라고 비판했던 워런 버핏의 투자 철학이 디지털자산(가상자산) 시장에서 재조명되고 있다. 비트코인에 대",
+    "thumbnail": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/12/20261202-142943.webp",
+    "score": 3.053,
+    "engagement": 0,
+    "matched_keywords": [
+      "가상자산"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "트럼프 지명 SEC·CFTC 위원 4인 상임위 통과⋯연내 본회의 인준은 미정",
+    "url": "https://www.blockmedia.co.kr/archives/1173400?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "source_type": "rss",
+    "published_at": "2026-12-02T19:29:56+00:00",
+    "raw_excerpt": "[멕시코=심영재 특파원] 도널드 트럼프 미국 대통령이 지명한 증권거래위원회(SEC)와 상품선물거래위원회(CFTC) 위원 후보자 4명이 상원 상임위원회의 인준 표결을 통과했다. 다만 내년 1월 새 의회 출범 전까지 상원 본회의 인준을 마치지 못하면 지명 절차를 다시 밟아야 할 수 있어 디지털자산(가상자산) 규제 정책의 불확실성이 이어지고 있다. 2일(현지시각) 디크립트에 따르면 미국 상원 은행위원회는 전날 민주당 소속 크리스틴 존슨과 공화당 소속 [...]",
+    "topic": "blockchain_identity",
+    "topic_label": "🔗 블록체인 신원·자산관리",
+    "summary": "[멕시코=심영재 특파원] 도널드 트럼프 미국 대통령이 지명한 증권거래위원회(SEC)와 상품선물거래위원회(CFTC) 위원 후보자 4명이 상원 상임위원회의 인준 표결",
+    "thumbnail": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/07/20260702-222822.jpg",
+    "score": 3.037,
+    "engagement": 0,
+    "matched_keywords": [
+      "가상자산"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  }
+]
