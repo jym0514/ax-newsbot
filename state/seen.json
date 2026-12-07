@@ -1033,7 +1033,10 @@
       "morning",
       "noon",
       "evening"
+    ],
+    "2026-12-08": [
+      "morning"
     ]
   },
-  "last_sent_date": "2026-12-07"
+  "last_sent_date": "2026-12-08"
 }
