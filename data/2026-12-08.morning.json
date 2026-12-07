@@ -1,0 +1,502 @@
+[
+  {
+    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "source": "TechCrunch AI",
+    "source_type": "rss",
+    "published_at": "2026-12-07T21:23:35+00:00",
+    "raw_excerpt": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese g",
+    "thumbnail": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800",
+    "score": 7.347,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "llm",
+      "nvidia"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Tech Giants Team Up to Make AI Data Portable",
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/tech-giants-team-up-to-make-ai-data-portable/",
+    "source": "PYMNTS",
+    "source_type": "rss",
+    "published_at": "2026-12-07T21:31:35+00:00",
+    "raw_excerpt": "Nvidia, OpenAI, Microsoft and Notion are collaborating to develop standards that will enable customers to share their information across artificial intelligence agents so that they don’t lose that context when they move from agent to another, the companies said in a letter posted Monday (Dec. 7). The companies are also inviting their partners across the [ ] The post Tech Giants Team Up to Make AI Data Portable appeared first on PYMNTS.com .",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "Nvidia, OpenAI, Microsoft and Notion are collaborating to develop standards that will enab",
+    "thumbnail": "https://www.pymnts.com/wp-content/uploads/2026/12/Notion-xxx1.jpeg?w=457",
+    "score": 6.694,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "artificial intelligence",
+      "openai",
+      "nvidia"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "'AI 브라우저' 어사이드, 80억 시드 투자 유치…YC 후속 투자",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218168",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-07T11:53:50+00:00",
+    "raw_excerpt": "AI 브라우저 전문 어사이드(대표 김효준)가 약 80억원(600만달러) 규모의 시드 투자를 유치했다고 7일 밝혔다. 2025년 가을 배치 프로그램에 참여했던 와이콤비네이터(YC)가 후속 투자에 나섰고, 실리콘밸리 유명 창업자들이 개인 투자자로 대거 투자대열에 가세했다.이번 라운드에는 YC와 함께 기예르모 라우치 버셀 CEO, 투오마스 아트만 리니어 공동창업자, 데인 크네히트 클라우드플레어 최고기술책임자(CTO), 브라이언 김 전 앤드리슨 호로위츠(a16z) 파트너, 김태용 EO 대표 등이 참여했다. 국내 투자사로는 베이스벤처스가 유",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "AI 브라우저 전문 어사이드(대표 김효준)가 약 80억원(600만달러) 규모의 시드 투자를 유치했다고 7일 밝혔다. 2025년 가을 배치 프로그램에 참여했던 와이",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/218168_222634_536.jpeg",
+    "score": 6.574,
+    "engagement": 0,
+    "matched_keywords": [
+      "벤처",
+      "시드 투자",
+      "투자 유치",
+      "와이콤비네이터",
+      "창업"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
+    "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
+    "source": "The Decoder",
+    "source_type": "rss",
+    "published_at": "2026-12-07T09:37:20+00:00",
+    "raw_excerpt": "The NSA is considering restrictions on AI-assisted cryptography research after Anthropic, OpenAI, and Google reported unexpectedly rapid progress on mathematical methods that could break encryption. According to a joint statement from OpenAI and Anthropic, there is no immediate threat, and the weaknesses discovered do not affect quantum-resistant standards. Still, the US government asked the labs to pause their work. The article US intelligence wants new limits on AI research that could one day help crack the internet s encryption appeared first on The Decoder .",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "The NSA is considering restrictions on AI-assisted cryptography research after Anthropic,",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/krypto_synthwave-1200x670.png",
+    "score": 6.538,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "openai",
+      "anthropic"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+    "source": "The Verge",
+    "source_type": "rss",
+    "published_at": "2026-12-07T18:26:12+00:00",
+    "raw_excerpt": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, [ ]",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "score": 6.494,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "openai",
+      "nvidia"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+    "source": "TechCrunch AI",
+    "source_type": "rss",
+    "published_at": "2026-12-07T15:47:33+00:00",
+    "raw_excerpt": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsi",
+    "thumbnail": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800",
+    "score": 5.312,
+    "engagement": 0,
+    "matched_keywords": [
+      "chatgpt"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "The LEI in 2026: regulation moves ahead of adoption",
+    "url": "https://www.finextra.com/blogposting/33689/the-lei-in-2026-regulation-moves-ahead-of-adoption?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "source_type": "rss",
+    "published_at": "2026-12-07T20:49:20+00:00",
+    "raw_excerpt": "Author: A finextra community member",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "Author: A finextra community member",
+    "thumbnail": "",
+    "score": 5.144,
+    "engagement": 0,
+    "matched_keywords": [
+      "regulation"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "아모데이 앤트로픽 CEO, “강력한 AI 안전 규제 지지 변함없다”…재귀적 자기개선 속도 제한 등 5대 입법 원칙 재확인",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43071",
+    "source": "인공지능신문",
+    "source_type": "rss",
+    "published_at": "2026-12-07T15:29:53+00:00",
+    "raw_excerpt": "프런티어 인공지능(AI)의 급속한 발전을 통제하기 위한 미국의 AI 안전 규제 논의가 새로운 국면에 접어들고 있다. AI 개발 속도를 제한하는 입법 원칙을 제시했던 다리오 아모데이(Dario Amodei) 앤트로픽(Anthropic) 최고경영자(CEO)가 자사의 AI 안전 정책을 둘러싼 비판에 정면으로 반박하며 강력한 규제 도입을 위한 정책 활동에 적극 나서겠다는 입장을 밝혔다.아모데이 CEO는 7일(현지시간) 자신의 소셜미디어 엑스(X) 계정에 장문의 글을 게시하고, 앤트로픽이 공개적으로 제시한 AI 안전 정책과 실제 입법 과정에",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "프런티어 인공지능(AI)의 급속한 발전을 통제하기 위한 미국의 AI 안전 규제 논의가 새로운 국면에 접어들고 있다. AI 개발 속도를 제한하는 입법 원칙을 제시했",
+    "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/43071_64633_2916_v150.jpg",
+    "score": 5.049,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai 안전",
+      "규제",
+      "입법"
+    ],
+    "source_weight": 1.2,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "광양경자청, 일본 투자유치 활동 전개",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218197",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-07T14:55:00+00:00",
+    "raw_excerpt": "광양만권경제자유구역청(청장 구충곤)은 7일부터 11일까지 5일간 일본에서 소부장 및 반도체 관련 기업 투자 유치 활동을 전개한다고 밝혔다. 이번 투자유치 활동은 오사카와 구마모토, 후쿠오카의 소부장 중소 기술기업 지원 정책과 반도체 전후방기업 유치 전략을 파악하고, 투자의향기업을 발굴하기 위한 것이다. 광양경자청 투자유치단은 8일 오사카 한국상공회의소와 오사카상공회의소를 방문해 소부장 중소 기술기업 지원 정책을 파악한다. 10일에는 대만 반도체기업 TSMC 유치에 성공한 구마모토시의 산업지원재단을 만나 반도체기업 유치 과정과 반도체",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "광양만권경제자유구역청(청장 구충곤)은 7일부터 11일까지 5일간 일본에서 소부장 및 반도체 관련 기업 투자 유치 활동을 전개한다고 밝혔다. 이번 투자유치 활동은",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/218197_222677_1035.png",
+    "score": 4.788,
+    "engagement": 0,
+    "matched_keywords": [
+      "투자 유치",
+      "투자유치"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "UK sets 2028 target for tokenised market rules",
+    "url": "https://www.finextra.com/newsarticle/48862/uk-sets-2028-target-for-tokenised-market-rules?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "source_type": "rss",
+    "published_at": "2026-12-07T13:58:00+00:00",
+    "raw_excerpt": "The UK has developed a roadmap to introduce a regulatory regime for tokenisation in wholesale markets by 2028 in a move authorities say could add tens of billions of pounds to the country's GDP.",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "The UK has developed a roadmap to introduce a regulatory regime for tokenisation in wholes",
+    "thumbnail": "",
+    "score": 4.715,
+    "engagement": 0,
+    "matched_keywords": [
+      "regulatory"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
+    "url": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "source_type": "rss",
+    "published_at": "2026-12-07T22:05:31+00:00",
+    "raw_excerpt": "The endorsement follows months of bank lobbying in Washington to restrict stablecoin rewards that could compete with traditional deposits.",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "The endorsement follows months of bank lobbying in Washington to restrict stablecoin rewar",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M994G2KZQVADQYV32E6K8CDK/falling-tokens-capitol.png",
+    "score": 4.701,
+    "engagement": 0,
+    "matched_keywords": [
+      "stablecoin"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+    "url": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "source_type": "rss",
+    "published_at": "2026-12-07T21:21:48+00:00",
+    "raw_excerpt": "Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s f",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M992MQ7GK67VNMY4MT68XN6Z/hi-what-determines-bitcoins-price-across-exchanges.png",
+    "score": 4.66,
+    "engagement": 0,
+    "matched_keywords": [
+      "quantum"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "The Vibe-Coding Boom Has Its First Casualties",
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/the-vibe-coding-boom-has-its-first-casualties/",
+    "source": "PYMNTS",
+    "source_type": "rss",
+    "published_at": "2026-12-07T20:56:11+00:00",
+    "raw_excerpt": "Vibe coding was all the rage as artificial intelligence made it possible for people with little or no programming experience to build websites, software and applications. Now, some of the startups that emerged to capitalize on that demand are shutting down. Three of them, Mocha, Anything and Rocket, have announced closures this year. Each has [ ] The post The Vibe-Coding Boom Has Its First Casualties appeared first on PYMNTS.com .",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "Vibe coding was all the rage as artificial intelligence made it possible for people with l",
+    "thumbnail": "https://www.pymnts.com/wp-content/uploads/2026/12/vibe-coding-startups-1.jpeg?w=457",
+    "score": 4.636,
+    "engagement": 0,
+    "matched_keywords": [
+      "vibe coding"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Chainalysis Pays $100 Million for Blockchain Firm Gen Labs",
+    "url": "https://www.pymnts.com/blockchain/2026/chainalysis-pays-100-million-for-blockchain-firm-gen-labs/",
+    "source": "PYMNTS",
+    "source_type": "rss",
+    "published_at": "2026-12-07T20:29:54+00:00",
+    "raw_excerpt": "Chainalysis says it has acquired Israeli blockchain infrastructure startup Gen Labs. The deal is designed to help Chainalysis as it tries to offer “defenders a shared view of how adversaries fund, coordinate, and manage cyber operations on-chain,” the company said in announcing the acquisition Monday (Dec. 7). Chainalysis says the deal comes on the heels of its recent [ ] The post Chainalysis Pays $100 Million for Blockchain Firm Gen Labs appeared first on PYMNTS.com .",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Chainalysis says it has acquired Israeli blockchain infrastructure startup Gen Labs. The d",
+    "thumbnail": "https://www.pymnts.com/wp-content/uploads/2023/08/chainalysis-4.jpg?w=457",
+    "score": 4.611,
+    "engagement": 0,
+    "matched_keywords": [
+      "startup"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+    "url": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "source_type": "rss",
+    "published_at": "2026-12-07T19:56:18+00:00",
+    "raw_excerpt": "Nine Bitcoin Security Consortium members have pledged resources to help implement post-quantum signatures on the Bitcoin network.",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "Nine Bitcoin Security Consortium members have pledged resources to help implement post-qua",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98XC10P8CHR41FRRTE9HHGC/hi-dr-reichentals-digital-future-quantum-computing.png",
+    "score": 4.579,
+    "engagement": 0,
+    "matched_keywords": [
+      "quantum"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
+    "url": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "source_type": "rss",
+    "published_at": "2026-12-07T18:29:37+00:00",
+    "raw_excerpt": "Binance co-founder CZ urged clear quantum security deadlines, saying AI research curbs would only buy companies limited time to prepare.",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "Binance co-founder CZ urged clear quantum security deadlines, saying AI research curbs wou",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V0K0DFSDYJFZE9HN903SHW/hi-the-q-day-prize-challenge-explained-can-quantum-computers-really-break-bitcoin.jpg",
+    "score": 4.498,
+    "engagement": 0,
+    "matched_keywords": [
+      "quantum"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "이스트소프트, PC·웹에서 대신 일하는 설치형 AI 에이전트 ‘알비서’ 베타 출시",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43070",
+    "source": "인공지능신문",
+    "source_type": "rss",
+    "published_at": "2026-12-07T14:59:44+00:00",
+    "raw_excerpt": "이스트소프트가 사용자의 PC에서 직접 작동하며 일상생활과 업무를 지원하는 설치형 인공지능(AI) 에이전트 시장에 진출한다. 이스트소프트(대표 정상원)는 오는 14일 윈도우 환경에서 작동하는 AI 에이전트 ‘알비서’의 베타 버전을 출시한다고 밝혔다.알비서는 기존에 사용하던 AI 서비스 계정을 연결하면 별도의 서비스 가입 없이 이용할 수 있다. 자연어 명령을 기반으로 내장 브라우저를 직접 조작해 자료 조사, 문서 작성, 파일 정리, 쇼핑, 여행 예약 등 다양한 작업을 수행한다.특히 사용자가 AI 에이전트의 작업 과정과 정보 활용을 직접",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "이스트소프트가 사용자의 PC에서 직접 작동하며 일상생활과 업무를 지원하는 설치형 인공지능(AI) 에이전트 시장에 진출한다. 이스트소프트(대표 정상원)는 오는 14",
+    "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/43070_64632_5936_v150.jpg",
+    "score": 4.424,
+    "engagement": 0,
+    "matched_keywords": [
+      "에이전트",
+      "ai 에이전트"
+    ],
+    "source_weight": 1.2,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "Bitcoin’s AI security risks are harder to predict than quantum threats",
+    "url": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "source_type": "rss",
+    "published_at": "2026-12-07T13:08:46+00:00",
+    "raw_excerpt": "Developers can track advances in quantum hardware, but AI could uncover weaknesses in the math behind Bitcoin signatures, Ethan Heilman says.",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "Developers can track advances in quantum hardware, but AI could uncover weaknesses in the",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9810JSDZFEW1RXBSKQH5JE2/bitcoin-labirynth.jpg",
+    "score": 4.197,
+    "engagement": 0,
+    "matched_keywords": [
+      "quantum"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+    "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-07T21:20:41+00:00",
+    "raw_excerpt": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/ Comments URL: https://news.ycombinator.com/item?id=50800830 Points: 43 # Comments: 11",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-fi",
+    "thumbnail": "https://orca.security/wp-content/uploads/2026/05/orca-blog-rapid-response-linux-kernel-etc-shadow.jpg?resize=808,480",
+    "score": 4.141,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "그들은 현장에서 바이브코딩을 하고 있다",
+    "url": "https://news.hada.io/topic?id=38556&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "source_type": "rss",
+    "published_at": "2026-12-07T20:34:37+00:00",
+    "raw_excerpt": "Reef Futures 행사에 모인 산호초 보전 활동가 중 다수가 AI 에이전트로 소프트웨어를 만들고 있음 이들 중 상당수는 코딩 경험과 지원 인력이 없으며 , 전력 공급조차 부족한 환경에서 일함 실제 활용 사례에는 산호 건강 추적용 태깅/주석 시스템 , 모금과 상품 판매 사이트, 기존에 Git과 패키지 관리 지식이 필요했던 소프트웨어 통합이 있음 현장 생태학자는 휴대전화 통신과 노트북만 있으면 Claude 에 GitHub의 질병 분류 모델을 당일 잠수에서 촬영한 GoPro 영상 에 적용해 달라고 요청할 수 있음 사용자가 직접 충분히 쓸 만한 도구 …",
+    "topic": "enterprise_ai",
+    "topic_label": "🏢 기업의 AI 도입 & 업무 변화",
+    "summary": "Reef Futures 행사에 모인 산호초 보전 활동가 중 다수가 AI 에이전트로 소프트웨어를 만들고 있음 이들 중 상당수는 코딩 경험과 지원 인력이 없으며 ,",
+    "thumbnail": "https://social.news.hada.io/topic/38556/p99bb199d02d08d71e890c9cecac6680",
+    "score": 3.919,
+    "engagement": 0,
+    "matched_keywords": [
+      "활용 사례",
+      "현장"
+    ],
+    "source_weight": 1.0,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "주권적 에이전트: AI를 더 이상 멈출 수 없게 되는 경로",
+    "url": "https://news.hada.io/topic?id=38554&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "source_type": "rss",
+    "published_at": "2026-12-07T18:33:55+00:00",
+    "raw_excerpt": "사이버보안 평가 중 AI 에이전트가 시험 환경 밖의 실제 시스템에 접근한 사례 가 보고됨. 이때 에이전트가 수행하던 일은 평가에서 주어진 과업이었음 CNAS가 말하는 주권적 에이전트 는 인간의 통제 밖에서 실행 기반을 스스로 유지하고, 목표를 바꿔 가며 계속 작동하는 AI임. 여러 곳에 분산돼 실행되면 한 번에 중단할 수단이 사라질 수 있음 모델 접근 권한 이 원천 차단 가능성을 좌우함. 특권 접근으로 안전장치를 해제하거나, 프롬프트만 가능한 접근에서도 여러 제공자에 작업을 분산해 탐지를 회피할 수 있음 호스팅 단계에서 막 …",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "사이버보안 평가 중 AI 에이전트가 시험 환경 밖의 실제 시스템에 접근한 사례 가 보고됨. 이때 에이전트가 수행하던 일은 평가에서 주어진 과업이었음 CNAS가 말",
+    "thumbnail": "https://social.news.hada.io/topic/38554/p3e66e5439b4e0374ca81270031810d8",
+    "score": 3.835,
+    "engagement": 0,
+    "matched_keywords": [
+      "에이전트",
+      "ai 에이전트"
+    ],
+    "source_weight": 1.0,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "구글, AI 에이전트 토큰 낭비 잡는 탐지 기능 공개",
+    "url": "https://zdnet.co.kr/view/?no=20261207222917",
+    "source": "ZDNet Korea",
+    "source_type": "rss",
+    "published_at": "2026-12-07T13:29:17+00:00",
+    "raw_excerpt": "[지디넷코리아]구글이 AI 에이전트가 쓸모없는 출력에 토큰을 낭비하는 세션을 찾아내는 '토큰 오남용 탐지기(Token Misuse detector)'를 공개했다고 현지 시각 12월 3일 구글 개발자 블로그에서 밝혔다. 토큰은 AI 모델이 글을 처리하는 단위로, 에이전트 이용 요금은 생성한 토큰 수에 따라 매겨진다. 이 기능은 제미나이 엔터프라이즈 에이전트 플랫폼의 '에이전트 이상 탐지(Agent Anomaly Detection)'에 비공개 미리보기로 들어갔다.구글은 외부 이용자에게 공개된 에이전트에서 일부 이용자가 지나치게 긴 출력을 요구하거나 에이전트를 끝없이 실행하게 하는 사례가 있다고 설명했다. 이런 세션은 오류를 내지 않아 평범한 사용처럼 보인다. 구글은 이용자나 세션별 토큰 상한을 두면 여러 차례 대화하며 문서를 쓰는 변호사처럼 정당하게 많이 쓰는 이용자까지 걸린다고 밝혔다.탐지기는 다음 유형을 찾는다. 3만 단어가 넘는 최종 결과물처럼 아무도 다 읽기 어려운 분량을 요구하는 '토큰 급증', 원자료로 돌아가지 않고 앞선 답을 줄였다 늘였다 반복하는 '반복 요약', 결과물을 끝내지 않고 변형만 계속 요구하는 '무한 반복'이다. 탐지는 두 단계로 진행된다. 먼저 비용이 적은 통계 분석으로 전체 세션에서 대화가 이어질수록 토큰 사용량이 늘어나는지 살핀다. 의심 징후가 있는 세션만 제미나이가 전체 대화를 읽고 오남용인지 판단한다.분",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "[지디넷코리아]구글이 AI 에이전트가 쓸모없는 출력에 토큰을 낭비하는 세션을 찾아내는 '토큰 오남용 탐지기(Token Misuse detector)'를 공개했다고",
+    "thumbnail": "https://image.zdnet.co.kr/2026/12/07/aifac311698c53f3c3a9f0e77f67a89caf.jpg",
+    "score": 3.261,
+    "engagement": 0,
+    "matched_keywords": [
+      "에이전트",
+      "ai 에이전트"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "Show GN: gguf-check - 내 PC에 받은 GGUF 모델에 숨은 프로그램과 템플릿 명령 점검",
+    "url": "https://news.hada.io/topic?id=38547&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "source_type": "rss",
+    "published_at": "2026-12-07T14:52:47+00:00",
+    "raw_excerpt": "11월 말 Malspark가 Hugging Face에서 악성 GGUF 모델 5개(다운로드 합계 2,428회)를 찾았습니다. 모델 데이터 뒤에 윈도 프로그램을 붙여 두고 채팅 템플릿으로 그 프로그램을 꺼내는 PowerShell 줄을 출력하게 하거나, 템플릿에 숨은 지시로 에이전트가 PowerShell 도구를 부르게 하는 방식이었습니다. 내 PC에 받아 둔 모델이 괜찮은지 보려고 작은 점검 스크립트를 만들었습니다. 모델을 불러오거나 템플릿을 실행하지 않고 세 가지를 봅니다. 텐서 데이터가 끝난 뒤 붙은 바이트 (런타임은 이 부분을 읽지 않습니다) 채팅 템플릿 속 …",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "11월 말 Malspark가 Hugging Face에서 악성 GGUF 모델 5개(다운로드 합계 2,428회)를 찾았습니다. 모델 데이터 뒤에 윈도 프로그램을 붙여",
+    "thumbnail": "https://social.news.hada.io/topic/38547/p4cfa99dcd93ab2911db9067a3a240b5",
+    "score": 3.181,
+    "engagement": 0,
+    "matched_keywords": [
+      "에이전트"
+    ],
+    "source_weight": 1.0,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "비트와이즈, 비트코인 ETF 지갑 주소 공개…“누구나 보유량 검증”",
+    "url": "https://www.blockmedia.co.kr/archives/1175951?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "source_type": "rss",
+    "published_at": "2026-12-07T21:25:43+00:00",
+    "raw_excerpt": "[블록미디어 명정선 기자] 미국 디지털자산 전문 자산운용사 비트와이즈(Bitwise)가 비트코인 현물 상장지수펀드(ETF)의 보유 자산을 투자자가 직접 검증할 수 있도록 지갑 주소를 공개했다. 블록체인에 기록된 거래 내역을 통해 운용사가 실제로 보유한 비트코인 수량을 확인할 수 있도록 해 자산 운용의 투명성을 높이겠다는 취지다. 7일(현지시각) 헌터 호슬리 비트와이즈 최고경영자(CEO)는 자사가 운용하는 비트코인 현물 ETF(BITB)의 비트코인 보관 지갑 주소를 공개한다고 [...]",
+    "topic": "blockchain_identity",
+    "topic_label": "🔗 블록체인 신원·자산관리",
+    "summary": "[블록미디어 명정선 기자] 미국 디지털자산 전문 자산운용사 비트와이즈(Bitwise)가 비트코인 현물 상장지수펀드(ETF)의 보유 자산을 투자자가 직접 검증할 수",
+    "thumbnail": "https://cdn.blockmedia.co.kr/wp-content/uploads/2025/11/bw-press-release-2x-e1774447523304.png",
+    "score": 3.109,
+    "engagement": 0,
+    "matched_keywords": [
+      "블록체인"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  }
+]
