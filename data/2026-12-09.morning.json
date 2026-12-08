@@ -1,0 +1,714 @@
+[
+  {
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "source": "OpenAI News",
+    "source_type": "rss",
+    "published_at": "2026-12-08T08:00:00+00:00",
+    "raw_excerpt": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its",
+    "thumbnail": "https://images.ctfassets.net/kftzwdyauwt9/wGvW7AaxivnlRvLvZU7CE/146fd791b18b52b67dbb0a3692357a72/square.png?w=1600&h=900&fit=fill",
+    "score": 6.62,
+    "engagement": 0,
+    "matched_keywords": [
+      "codex",
+      "perplexity"
+    ],
+    "source_weight": 1.3,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+    "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+    "source": "The Decoder",
+    "source_type": "rss",
+    "published_at": "2026-12-08T21:03:07+00:00",
+    "raw_excerpt": "Anthropic now bars the use of Claude for cryptanalysis after reports that AI models found a weakness in widely used internet encryption. It warns that its filters could also block number theory research. Meanwhile, Anthropic mathematician Levent Alpöge has announced more AI-assisted proofs, calling the result of his work with Claude “quite sci-fi to actually have in hand.” The article Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory appeared first on The Decoder .",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "Anthropic now bars the use of Claude for cryptanalysis after reports that AI models found",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/claude_numbers-1200x670.png",
+    "score": 6.499,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "anthropic"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "source": "OpenAI News",
+    "source_type": "rss",
+    "published_at": "2026-12-08T18:00:00+00:00",
+    "raw_excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across soft",
+    "thumbnail": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill",
+    "score": 6.458,
+    "engagement": 0,
+    "matched_keywords": [
+      "codex"
+    ],
+    "source_weight": 1.3,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+    "url": "https://latent.space/p/apify/",
+    "source": "Latent Space (swyx)",
+    "source_type": "substack",
+    "published_at": "2026-12-08T16:00:00+00:00",
+    "raw_excerpt": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
+    "topic": "personal_ai_agent",
+    "topic_label": "🧑‍💼 개인 AI 에이전트 · 금융비서",
+    "summary": "What if the first thing your agent buys is an API call? Say you want a list of events on L",
+    "thumbnail": "https://i.ytimg.com/vi/RgKcyG61-3Y/maxresdefault.jpg",
+    "score": 6.295,
+    "engagement": 0,
+    "matched_keywords": [
+      "agentic commerce"
+    ],
+    "source_weight": 1.3,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+    "url": "https://latent.space/p/time-travel/",
+    "source": "Latent Space (swyx)",
+    "source_type": "substack",
+    "published_at": "2026-12-08T15:00:00+00:00",
+    "raw_excerpt": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to",
+    "thumbnail": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/d0e5076b-740d-4d62-9cf1-a799bbf5c00a/time-travel-feature3.png?t=1796655540",
+    "score": 6.214,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai"
+    ],
+    "source_weight": 1.3,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+    "source": "The Verge",
+    "source_type": "rss",
+    "published_at": "2026-12-08T21:31:00+00:00",
+    "raw_excerpt": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research [ ]",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptograp",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "score": 5.937,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "anthropic"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "연세대, 엔비디아와 6G·AI-RAN 오픈 허브 구축...전 세계 두 대학만 선정",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43099",
+    "source": "인공지능신문",
+    "source_type": "rss",
+    "published_at": "2026-12-08T20:06:17+00:00",
+    "raw_excerpt": "이동통신망이 단순히 데이터를 전달하는 연결 수단을 넘어 인공지능(AI)을 통해 스스로 통신 환경을 최적화하고 로봇과 자율주행 기기에 필요한 AI 연산까지 지원하는 지능형 컴퓨팅 인프라로 진화하고 있다. 이러한 차세대 통신 기술을 실제 환경에서 개발하고 검증할 수 있는 개방형 연구 허브가 국내 대학에 구축된다.연세대학교(총장 윤동섭)는 엔비디아(NVIDIA)의 대규모 현물 투자를 바탕으로 신촌캠퍼스와 국제캠퍼스를 연결하는 ‘6G·AI-RAN 연구·교육 오픈 허브(6G·AI-RAN Research and Education Open Hu",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "이동통신망이 단순히 데이터를 전달하는 연결 수단을 넘어 인공지능(AI)을 통해 스스로 통신 환경을 최적화하고 로봇과 자율주행 기기에 필요한 AI 연산까지 지원하는",
+    "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/43099_64666_028_v150.jpg",
+    "score": 5.879,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "인공지능",
+      "nvidia",
+      "엔비디아"
+    ],
+    "source_weight": 1.2,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "source": "TechCrunch AI",
+    "source_type": "rss",
+    "published_at": "2026-12-08T19:45:07+00:00",
+    "raw_excerpt": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to",
+    "thumbnail": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
+    "score": 5.585,
+    "engagement": 0,
+    "matched_keywords": [
+      "claude"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Some businesses simply can’t stop a compromised agent, report finds",
+    "url": "https://www.zdnet.com/business/agent-security-business-risks-rsa-survey/",
+    "source": "ZDNet (Global, AI)",
+    "source_type": "rss",
+    "published_at": "2026-12-08T17:55:26+00:00",
+    "raw_excerpt": "An AI agent can delete your database in seconds, but 78% of survey respondents need at least an hour to get one under control.",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "An AI agent can delete your database in seconds, but 78% of survey respondents need at lea",
+    "thumbnail": "https://www.zdnet.com/wp-content/uploads/sites/3/purpleboxes-GettyImages-2252953366.jpg",
+    "score": 5.459,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai agent"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+    "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+    "source": "TechCrunch AI",
+    "source_type": "rss",
+    "published_at": "2026-12-08T16:00:00+00:00",
+    "raw_excerpt": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+    "topic": "enterprise_ai",
+    "topic_label": "🏢 기업의 AI 도입 & 업무 변화",
+    "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are alrea",
+    "thumbnail": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675",
+    "score": 5.327,
+    "engagement": 0,
+    "matched_keywords": [
+      "productivity"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+    "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+    "source": "TechCrunch AI",
+    "source_type": "rss",
+    "published_at": "2026-12-08T15:01:22+00:00",
+    "raw_excerpt": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perpl",
+    "thumbnail": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2198481572.jpg?resize=1200,800",
+    "score": 5.26,
+    "engagement": 0,
+    "matched_keywords": [
+      "perplexity"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Self Labs introduces Agent Vault",
+    "url": "https://www.finextra.com/pressarticle/111902/self-labs-introduces-agent-vault?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "source_type": "rss",
+    "published_at": "2026-12-08T19:42:00+00:00",
+    "raw_excerpt": "AI assistants and agents are finally capable of real work and day-to-day tasks, with new solutions enabling agentic credit card payments for humans.",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "AI assistants and agents are finally capable of real work and day-to-day tasks, with new s",
+    "thumbnail": "",
+    "score": 5.074,
+    "engagement": 0,
+    "matched_keywords": [
+      "agentic"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "메타, 소형 모델 '뮤즈 엠버 1.1' 출시…성능 높이고 작업 비용 절반으로",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218236",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-09T06:24:59+00:00",
+    "raw_excerpt": "메타가 성능과 비용 효율을 높인 소형 모델 '뮤즈 엠버 1.1(Muse Ember 1.1)'을 출시했다. 오픈AI의 'GPT-6.2 솔'과 동일한 지능 지수 점수를 절반 이하의 비용으로 달성했으며, 코딩 에이전트 성능에서는 자사의 상위 모델인 '뮤즈 원더'까지 넘어섰다.메타는 8일(현지시간) 공식 블로그를 통해 뮤즈 엠버 1.1을 공개했다. 지난달 9일 첫 뮤즈 엠버를 출시한 지 한달 만이다. 멀티모달 추론 모델로, 매개변수 규모와 가중치는 공개하지 않았다.기업 업무 자동화와 코딩, 장문 문서 분석 능력을 강화하는 동시에 AI 에이",
+    "topic": "personal_ai_agent",
+    "topic_label": "🧑‍💼 개인 AI 에이전트 · 금융비서",
+    "summary": "메타가 성능과 비용 효율을 높인 소형 모델 '뮤즈 엠버 1.1(Muse Ember 1.1)'을 출시했다. 오픈AI의 'GPT-6.2 솔'과 동일한 지능 지수 점수",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/218236_222736_1715.png",
+    "score": 4.978,
+    "engagement": 0,
+    "matched_keywords": [
+      "뮤즈"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "Canva’s new AI agent can design across its entire platform",
+    "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+    "source": "The Verge",
+    "source_type": "rss",
+    "published_at": "2026-12-08T18:00:00+00:00",
+    "raw_excerpt": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you [ ]",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understandin",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+    "score": 4.968,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai agent"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "구글, '나노 바나나 3' 출시…이미지 생성 넘어 전문 편집 도구로",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218235",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-09T05:52:41+00:00",
+    "raw_excerpt": "구글이 정밀 편집 능력을 강화한 차세대 이미지 생성 AI 모델 '나노 바나나 3(Nano Banana 3)'를 출시했다. 이미지의 특정 부분만 수정하거나 개별 요소로 분리해 편집할 수 있도록 해, 어도비 포토샵 등 전문 디자인 소프트웨어의 영역까지 파고들었다.구글은 8일(현지시간) 공식 블로그를 통해 나노 바나나 3를 공개하며 \"지금까지 개발한 이미지 모델 중 가장 뛰어나고 정밀한 모델\"이라고 소개했다. 지난 10월 나노 바나나 2.1을 출시한 지 두 달 만이다.순다르 피차이 구글 CEO는 X를 통해 \"지금까지 이미지 생성의 어려움",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "구글이 정밀 편집 능력을 강화한 차세대 이미지 생성 AI 모델 '나노 바나나 3(Nano Banana 3)'를 출시했다. 이미지의 특정 부분만 수정하거나 개별 요",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/218235_222734_439.png",
+    "score": 4.949,
+    "engagement": 0,
+    "matched_keywords": [
+      "차세대"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+    "url": "https://latent.space/p/multiply/",
+    "source": "Latent Space (swyx)",
+    "source_type": "substack",
+    "published_at": "2026-12-07T22:44:03+00:00",
+    "raw_excerpt": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t...",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can",
+    "thumbnail": "https://i.ytimg.com/vi/Ra9R_egIXLQ/maxresdefault.jpg",
+    "score": 4.893,
+    "engagement": 0,
+    "matched_keywords": [
+      "robotics"
+    ],
+    "source_weight": 1.3,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "BlindPay adds Visa and Mastercard card payments for stablecoin funding",
+    "url": "https://www.finextra.com/pressarticle/111897/blindpay-adds-visa-and-mastercard-card-payments-for-stablecoin-funding?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "source_type": "rss",
+    "published_at": "2026-12-08T15:24:00+00:00",
+    "raw_excerpt": "BlindPay, a B2B global payments infrastructure company built on stablecoins, today announced the launch of Card payments, enabling fintechs, wallets and payment platforms to offer Visa and Mastercard debit and credit card funding.",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "BlindPay, a B2B global payments infrastructure company built on stablecoins, today announc",
+    "thumbnail": "",
+    "score": 4.805,
+    "engagement": 0,
+    "matched_keywords": [
+      "funding"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "People’s Pension adopts AI-native research platform ProAllocate",
+    "url": "https://www.finextra.com/pressarticle/111894/peoples-pension-adopts-ai-native-research-platform-proallocate?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "source_type": "rss",
+    "published_at": "2026-12-08T14:45:00+00:00",
+    "raw_excerpt": "People’s Partnership, the provider of People’s Pension¹, has signed a three-year agreement³ with research platform ProAllocate⁴ to strengthen its investment research capabilities.",
+    "topic": "ai_native",
+    "topic_label": "🧬 AI Native",
+    "summary": "People’s Partnership, the provider of People’s Pension¹, has signed a three-year agreement",
+    "thumbnail": "",
+    "score": 4.764,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai-native"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
+    "url": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "source_type": "rss",
+    "published_at": "2026-12-08T21:19:13+00:00",
+    "raw_excerpt": "The crypto lender is looking to buy businesses with established users and infrastructure as Bitcoin’s downturn squeezes the industry.",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "The crypto lender is looking to buy businesses with established users and infrastructure a",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9BJ5A0J5NS2DZB5MQMECC2D/bithumb-acquisition-deal-off-3.png",
+    "score": 4.658,
+    "engagement": 0,
+    "matched_keywords": [
+      "funding"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Obin Raises $35 Million For Agentic Financial Solutions",
+    "url": "https://www.pymnts.com/news/investment-tracker/2026/obin-raises-35-million-for-agentic-financial-solutions/",
+    "source": "PYMNTS",
+    "source_type": "rss",
+    "published_at": "2026-12-08T21:07:21+00:00",
+    "raw_excerpt": "Obin, a company developing agentic artificial intelligence (AI) solutions for the financial sector, has raised $35 million. The new financing, a mix of Series A and prior funding, will allow Obin to “deepen and scale its platform capabilities across governance, audit, and model risk management,” the company said in a Tuesday (Dec. 8) news release. [ ] The post Obin Raises $35 Million For Agentic Financial Solutions appeared first on PYMNTS.com .",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "Obin, a company developing agentic artificial intelligence (AI) solutions for the financia",
+    "thumbnail": "https://www.pymnts.com/wp-content/uploads/2026/08/AI-payments.jpeg?w=457",
+    "score": 4.646,
+    "engagement": 0,
+    "matched_keywords": [
+      "agentic"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Stablecoins Are Coming for the Cost of Capital",
+    "url": "https://www.pymnts.com/news/b2b-payments/2026/stablecoins-are-coming-for-the-cost-of-capital/",
+    "source": "PYMNTS",
+    "source_type": "rss",
+    "published_at": "2026-12-08T20:09:16+00:00",
+    "raw_excerpt": "While the crypto spaces looks to shake off a growing, existential quantum threat, it is also pinning its growth hopes on giving money movement quantum-like capabilities. A flurry of blockchain developments this week suggest the next frontier in financial innovation lies in more productive balance sheets. The emerging commercial question is less about whether money [ ] The post Stablecoins Are Coming for the Cost of Capital appeared first on PYMNTS.com .",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "While the crypto spaces looks to shake off a growing, existential quantum threat, it is al",
+    "thumbnail": "https://www.pymnts.com/wp-content/uploads/2026/11/Blockchain-stablecoins-digital-assets.jpeg?w=457",
+    "score": 4.592,
+    "engagement": 0,
+    "matched_keywords": [
+      "quantum"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+    "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+    "source": "Ars Technica",
+    "source_type": "rss",
+    "published_at": "2026-12-08T19:53:50+00:00",
+    "raw_excerpt": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+    "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-robot-1152x648.jpeg",
+    "score": 4.578,
+    "engagement": 0,
+    "matched_keywords": [
+      "robotics"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "에어빌리티, 피지컬 AI 기반 대드론 방어체계 확대…제트 추진 요격기 공개",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43088",
+    "source": "인공지능신문",
+    "source_type": "rss",
+    "published_at": "2026-12-08T12:44:20+00:00",
+    "raw_excerpt": "딥테크 항공·방산 기업 에어빌리티(대표 이진모)가 인공지능(AI) 기반 무인 방어체계의 사업 영역을 확대한다.에어빌리티는 8일, 경기 고양 킨텍스에서 개막한 ‘대한민국 국제지상군방위산업전(K-DEX 2026)’에서 신규 제트 추진 요격기 ‘AB-U25J’를 비롯한 대드론 방어용 무인기 4종을 공개했다.에어빌리티는 자체 개발한 자율비행 기술 ‘플라잉 피지컬 AI(Flying Physical AI)’를 기반으로 다양한 드론 위협과 운용 환경에 대응하는 다층 방어체계를 구축한다는 전략이다. 특히 저가 공격 드론에 고가 방공 자산을 투입하",
+    "topic": "physical_ai",
+    "topic_label": "🦾 피지컬 AI (Physical AI)",
+    "summary": "딥테크 항공·방산 기업 에어빌리티(대표 이진모)가 인공지능(AI) 기반 무인 방어체계의 사업 영역을 확대한다.에어빌리티는 8일, 경기 고양 킨텍스에서 개막한 ‘대",
+    "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/43088_64655_4347_v150.jpg",
+    "score": 4.311,
+    "engagement": 0,
+    "matched_keywords": [
+      "physical ai",
+      "피지컬 ai"
+    ],
+    "source_weight": 1.2,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "You-Must-Not-Be-in-My-Tribe Disease",
+    "url": "https://asopposedtowhat.com/posts/you-must-not-be-in-my-tribe-disease/",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-08T21:51:31+00:00",
+    "raw_excerpt": "Article URL: https://asopposedtowhat.com/posts/you-must-not-be-in-my-tribe-disease/ Comments URL: https://news.ycombinator.com/item?id=50815150 Points: 5 # Comments: 3",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://asopposedtowhat.com/posts/you-must-not-be-in-my-tribe-disease/ Commen",
+    "thumbnail": "",
+    "score": 4.167,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
+    "url": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "source_type": "rss",
+    "published_at": "2026-12-08T12:33:11+00:00",
+    "raw_excerpt": "Partners can now integrate EURqi into their systems as Qivalis tests issuance and redemption ahead of public listings planned for early 2027.",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "Partners can now integrate EURqi into their systems as Qivalis tests issuance and redempti",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9APH1YG5SCG3XJ6CMVBM2TS/hi-stablecoins-are-dominating-the-market-ahead-of-halving-and-market-uncertainty2.jpg",
+    "score": 4.164,
+    "engagement": 0,
+    "matched_keywords": [
+      "stablecoin"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "From radio promo to The Infatuation to Chase: how Chris Stang brings startup speed to banking",
+    "url": "https://tearsheet.co/banking/from-radio-promo-to-the-infatuation-to-chase-how-chris-stang-brings-startup-speed-to-banking/?utm_source=rss&utm_medium=rss&utm_campaign=from-radio-promo-to-the-infatuation-to-chase-how-chris-stang-brings-startup-speed-to-banking",
+    "source": "Tearsheet",
+    "source_type": "rss",
+    "published_at": "2026-12-08T12:30:00+00:00",
+    "raw_excerpt": "Chris Stang built his career around one habit: noticing what people love and figuring out why. First it was music, then restaurants. Today it is banking, and the audience is considerably larger. Stang started in the radio promotion department at Atlantic Records in 2002 and rose to VP of marketing. Music, he notes, is a Continue reading \"From radio promo to The Infatuation to Chase: how Chris Stang brings startup speed to banking\" The post From radio promo to The Infatuation to Chase: how Chris Stang brings startup speed to banking appeared first on Tearsheet .",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Chris Stang built his career around one habit: noticing what people love and figuring out",
+    "thumbnail": "https://tearsheet.co/wp-content/uploads/2026/12/pexels-willianjusten-32409127-scaled.jpg",
+    "score": 4.161,
+    "engagement": 0,
+    "matched_keywords": [
+      "startup"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "EU weighs KuCoin transaction ban in new Russia sanctions package",
+    "url": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "source_type": "rss",
+    "published_at": "2026-12-08T12:11:06+00:00",
+    "raw_excerpt": "Austria’s financial regulator said Monday it had ordered KuCoin’s Austrian entity to halt operations to ensure compliance with EU sanctions.",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "Austria’s financial regulator said Monday it had ordered KuCoin’s Austrian entity to halt",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ANYAM2B7EFV6PZC0VSRPZ5/kucoin-eu-blocked.png",
+    "score": 4.144,
+    "engagement": 0,
+    "matched_keywords": [
+      "compliance"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
+    "url": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "source_type": "rss",
+    "published_at": "2026-12-08T11:00:47+00:00",
+    "raw_excerpt": "Yuga Labs said a patch passed initial tests and was under external review ahead of ApeChain’s planned restart, a week after the $9.9 million exploit.",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "Yuga Labs said a patch passed initial tests and was under external review ahead of ApeChai",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AK1ZWSJFEPGBGJZJ780XMG/apecoin-token.jpg",
+    "score": 4.078,
+    "engagement": 0,
+    "matched_keywords": [
+      "exploit"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "금융사 해킹 때 ‘매출 3% 과징금’… 면책 이견에 또 불발",
+    "url": "https://www.fnnews.com/news/202612081813319369",
+    "source": "파이낸셜뉴스 금융",
+    "source_type": "rss",
+    "published_at": "2026-12-08T09:13:11+00:00",
+    "raw_excerpt": "금융회사에서 정보침해(해킹) 사고 발생시 전체 매출액의 최대 3%를 과징금으로 부과하는 내용의 전자금융거래법 개정안이 또다시 국회 법안소위 문턱을 넘지 못했다. 대형 금융지주의 경우 과징금 상한이 현행 최대 50억원에서 2조원대까지 대폭 상향될 수 있는 만큼 금융권은 촉각을 곤두세우고 있다. 특히, 과징금 부과 요건과 면책 기준에 대한 금융당국의 재량을 어디까지 적용할지가 최대 입법 쟁점으로 떠올랐다. ■면책 범위 놓고 이견8일 금융권과 정치권에 따르면 국회 정무위원회는 이날 법안심사제1소위원회를 열고 전자금융거래법과 개인정보보호법, 자본시장법 개정안 등 40개 법안을 심사했다. 금융회사의 해킹 사고에 대한 과징금 상향을 골자로 한 전자금융거래법 개정안은 위원들 간 이견으로 소위 통과가 불발됐다. 유동수 더불",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "금융회사에서 정보침해(해킹) 사고 발생시 전체 매출액의 최대 3%를 과징금으로 부과하는 내용의 전자금융거래법 개정안이 또다시 국회 법안소위 문턱을 넘지 못했다.",
+    "thumbnail": "https://image.fnnews.com/resource/media/image/2026/12/08/202612081813081031_e.jpg",
+    "score": 4.001,
+    "engagement": 0,
+    "matched_keywords": [
+      "해킹",
+      "법안",
+      "입법",
+      "개인정보"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "테슬라, 스페이스X 합병 무산에 독자 생존능력 시험대",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=680777",
+    "source": "블로터",
+    "source_type": "rss",
+    "published_at": "2026-12-09T01:45:11+00:00",
+    "raw_excerpt": "일론 머스크의 테슬라와 스페이스X의 합병 협상이 결렬됐다. 일각에서는 합병 재추진 가능성이 남아있다는 평가가 나오지만 당장 테슬라는 로보택시와 휴머노이드 로봇 등 대규모 비용을 투입한 자체 사업 성과에 대한 부담을 안게 됐다. 8일(현지시간) 로이터통신에 따르면 스페이스X는 테슬라와 기업가치를 포함한 거래 조건에 합의하지 못했으며 합병 가능성을 검토해 온 특별위원회가 해산됐다고 밝혔다.테슬라 주주들은 이번 소식이 예상 밖이었다는 반응을 보였다. 로빈 덴홀름 테슬라 이사회 의장은 지난주 열린 연례 주주총회에서 협상이 진전을 보이고 있",
+    "topic": "physical_ai",
+    "topic_label": "🦾 피지컬 AI (Physical AI)",
+    "summary": "일론 머스크의 테슬라와 스페이스X의 합병 협상이 결렬됐다. 일각에서는 합병 재추진 가능성이 남아있다는 평가가 나오지만 당장 테슬라는 로보택시와 휴머노이드 로봇 등",
+    "thumbnail": "https://cdn.bloter.net/news/thumbnail/202612/680777_296259_449_v150.jpg",
+    "score": 3.721,
+    "engagement": 0,
+    "matched_keywords": [
+      "휴머노이드",
+      "휴머노이드 로봇"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "AXMOS, FDE 양성 과정 Forward Fellowship 1기 데모데이 개최…수료생 51명 배출",
+    "url": "https://zdnet.co.kr/view/?no=20261208211003",
+    "source": "ZDNet Korea",
+    "source_type": "rss",
+    "published_at": "2026-12-08T12:10:03+00:00",
+    "raw_excerpt": "[지디넷코리아] 국내 최초 글로벌 FDE 양성 과정, 183명 지원해 113명 선발…10월 개강해 7주간 진행 인사•근태•제안서•행사 후속 관리 등 기업 실무 과제를 현직자 인터뷰로 풀어…최우수상에 'ReAX' 팀 수료생 대상으로 미국•싱가포르 현지 AX 프로젝트 인턴 선발 절차 12월 중 진행 서울 대한민국, 2026년 12월 8일 /PRNewswire/ -- AXMOS(엑스모스)는 2026년 12월 5일 서울 마포구 서강대학교 김대건관에서 국내 최초 글로벌 FDE(Forward Deployed Engineer, 현장 배치 엔지니어) 양성 과정 'Forward Fellowship(포워드 펠로우십)' 1기 데모데이와 수료식을 열고 수료생 51명을 배출했다고 밝혔다. Forward Fellowship 1기 데모데이 수료식 사진 Forward Fellowship은 기업 현장에 들어가 고객의 문제를 정의하고 AI로 해결하는 FDE를 기르는 7주 과정이다. 1기 모집에는 183명이 지원해 113명이 선발됐고, 이 가운데 51명이 수료했다. 1기는 10월 17일 개강했으며, 서울•경기, 전북, 대구•경북, 부산•경남 등 국내 4개 권역과 싱가포르, 미국에서 재직자와 구직자가 함께 참여했다. 교육과 평가, 멘토링, 프로젝트는 모두 무료로 진행했다. 참가자들은 1주차부터 5주차까지 매주 토요일 온라인 실시간 강의를 듣고, 코드프레소의 학습 플랫폼",
+    "topic": "enterprise_ai",
+    "topic_label": "🏢 기업의 AI 도입 & 업무 변화",
+    "summary": "[지디넷코리아] 국내 최초 글로벌 FDE 양성 과정, 183명 지원해 113명 선발…10월 개강해 7주간 진행 인사•근태•제안서•행사 후속 관리 등 기업 실무 과",
+    "thumbnail": "https://mmx.prnasia.com/media/MS2049866/20261208054530EST_image_1.jpg?id=OA3120271&p=medium600",
+    "score": 3.212,
+    "engagement": 0,
+    "matched_keywords": [
+      "현장",
+      "ax"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "폴리마켓, 11월 거래량 219억달러 ‘역대 최대’…미국 시장이 78% 차지",
+    "url": "https://www.blockmedia.co.kr/archives/1176551?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "source_type": "rss",
+    "published_at": "2026-12-08T21:58:53+00:00",
+    "raw_excerpt": "[블록미디어 이정화 기자] 글로벌 예측 시장 플랫폼 폴리마켓이 지난 11월 사상 최대 월간 거래량을 기록했다. 미국 스포츠 시즌이 본격화하고 디지털자산(가상자산) 시장의 변동성이 확대되면서 각종 사건의 결과를 예측하는 상품에 거래가 몰린 것으로 풀이된다. 8일(현지시각) 더블록 등 외신에 따르면 폴리마켓의 글로벌 플랫폼과 미국 플랫폼(Polymarket US)의 지난 11월 합산 거래량은 219억달러로 역대 최대치를 경신했다. 성장을 주도한 것은 미국 [...]",
+    "topic": "blockchain_identity",
+    "topic_label": "🔗 블록체인 신원·자산관리",
+    "summary": "[블록미디어 이정화 기자] 글로벌 예측 시장 플랫폼 폴리마켓이 지난 11월 사상 최대 월간 거래량을 기록했다. 미국 스포츠 시즌이 본격화하고 디지털자산(가상자산)",
+    "thumbnail": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/06/20260623-013020.jpg",
+    "score": 3.13,
+    "engagement": 0,
+    "matched_keywords": [
+      "가상자산"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "블랙록, 12월 들어 디지털자산 117억달러 증발… 비트코인·이더리움 대거 매도",
+    "url": "https://www.blockmedia.co.kr/archives/1176553?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "source_type": "rss",
+    "published_at": "2026-12-08T21:33:41+00:00",
+    "raw_excerpt": "[블록미디어 명정선 기자] 세계 최대 자산운용사 블랙록의 디지털자산(가상자산) 현물 상장지수펀드(ETF) 보유 자산 가치가 12월 들어 일주일 만에 117억달러 가까이 감소했다. 기존 암호체계의 보안 취약성에 대한 우려로 비트코인과 이더리움 가격이 급락한 가운데 ETF 보유 물량까지 줄어들면서 자산 규모가 빠르게 축소되고 있다. 8일(현지시각) 코인피디아에 따르면 블랙록의 디지털자산 ETF 보유 자산 가치는 지난 1일 478억2000만달러에서 이날 361억3000만달러로 줄었다. [...]",
+    "topic": "blockchain_identity",
+    "topic_label": "🔗 블록체인 신원·자산관리",
+    "summary": "[블록미디어 명정선 기자] 세계 최대 자산운용사 블랙록의 디지털자산(가상자산) 현물 상장지수펀드(ETF) 보유 자산 가치가 12월 들어 일주일 만에 117억달러",
+    "thumbnail": "https://cdn.blockmedia.co.kr/wp-content/uploads/2025/05/1_4L6i8n70VIJLO_pPWuZgpQ.jpg",
+    "score": 3.114,
+    "engagement": 0,
+    "matched_keywords": [
+      "가상자산"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "비트코인 4836개 코인베이스서 빠져나갔다…고래 매집 신호일까",
+    "url": "https://www.blockmedia.co.kr/archives/1176537?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "source_type": "rss",
+    "published_at": "2026-12-08T20:53:00+00:00",
+    "raw_excerpt": "[블록미디어 명정선 기자] 미국 최대 디지털자산 거래소 코인베이스(Coinbase)에서 2억3000만달러(약 3200억원) 규모의 비트코인(BTC)이 소유주가 확인되지 않은 외부 지갑으로 빠져나갔다. 최근 코인베이스를 중심으로 대규모 비트코인 출금이 잇따르고 있으나, 시장 가격에 미치는 영향은 제한적인 모습이다. 9일 블록체인 데이터 추적 플랫폼 웨일얼럿(Whale Alert)에 따르면 코인베이스에서 4836BTC가 미확인 지갑으로 이체됐다. 해당 지갑은 과거 거래 이력이 전혀 없는 신규 주소로, 실제 [...]",
+    "topic": "blockchain_identity",
+    "topic_label": "🔗 블록체인 신원·자산관리",
+    "summary": "[블록미디어 명정선 기자] 미국 최대 디지털자산 거래소 코인베이스(Coinbase)에서 2억3000만달러(약 3200억원) 규모의 비트코인(BTC)이 소유주가 확",
+    "thumbnail": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/12/20261207-172642.webp",
+    "score": 3.089,
+    "engagement": 0,
+    "matched_keywords": [
+      "블록체인"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "한화생명, 설계사 영업 돕는 ‘FP AI 비서’ 도입… 24시간 상담·고객관리 지원",
+    "url": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51284",
+    "source": "스마트타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-08T14:04:02+00:00",
+    "raw_excerpt": "[스마트타임스]한화생명이 보험설계사(FP)의 현장 영업과 고객관리를 실시간으로 지원하는 인공지능(AI) 기반 업무지원 서비스 ‘FP AI 비서’를 8일 공식 오픈했다고 밝혔다.‘FP AI 비서’는 설계사가 일상적인 대화처럼 질문하면 고객 발굴부터 계약 체결, 사후관리까지 영업 전 과정에 필요한 정보를 즉시 찾아 답변해 주는 서비스다. 그동안 상담 중 예기치 못한 질문이 나올 때마다 지점이나 담당 부서에 문의하고 약관을 일일이 찾아봐야 했던 설계사의 업무 비효율을 획기적으로 줄이는 데 초점을 맞췄다.가장 큰 특징은 고객의 실제 보험계",
+    "topic": "personal_ai_agent",
+    "topic_label": "🧑‍💼 개인 AI 에이전트 · 금융비서",
+    "summary": "[스마트타임스]한화생명이 보험설계사(FP)의 현장 영업과 고객관리를 실시간으로 지원하는 인공지능(AI) 기반 업무지원 서비스 ‘FP AI 비서’를 8일 공식 오픈",
+    "thumbnail": "https://cdn.smarttimes.co.kr/news/thumbnail/202612/51284_50610_349_v150.jpg",
+    "score": 2.833,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai 비서"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  }
+]
