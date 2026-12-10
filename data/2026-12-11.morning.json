@@ -1,0 +1,636 @@
+[
+  {
+    "title": "Honoring human rights defenders",
+    "url": "https://openai.com/index/honoring-human-rights-defenders",
+    "source": "OpenAI News",
+    "source_type": "rss",
+    "published_at": "2026-12-10T14:00:00+00:00",
+    "raw_excerpt": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn",
+    "thumbnail": "https://images.ctfassets.net/kftzwdyauwt9/Xdmtv5tdXIocz3bPm5yfj/5edcd08c885e9947fdc6349dfeedd7a9/honoring-human-rights-defenders-social.png?w=1600&h=900&fit=fill",
+    "score": 7.108,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "openai"
+    ],
+    "source_weight": 1.3,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+    "url": "https://latent.space/p/lovable/",
+    "source": "Latent Space (swyx)",
+    "source_type": "substack",
+    "published_at": "2026-12-10T21:51:50+00:00",
+    "raw_excerpt": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to c",
+    "thumbnail": "https://i.ytimg.com/vi/BSh9_j5MtOA/maxresdefault.jpg",
+    "score": 6.772,
+    "engagement": 0,
+    "matched_keywords": [
+      "vibe coding"
+    ],
+    "source_weight": 1.3,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "The HomeView s first big update lets you chat with AI assistants like ChatGPT and Claude",
+    "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+    "source": "The Verge",
+    "source_type": "rss",
+    "published_at": "2026-12-10T21:59:56+00:00",
+    "raw_excerpt": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected [ ]",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&strip=all&crop=0%2C15.095986038394%2C100%2C69.808027923211&w=1200",
+    "score": 6.717,
+    "engagement": 0,
+    "matched_keywords": [
+      "claude",
+      "gemini",
+      "chatgpt"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Reconstructing molecular structures with AI",
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "source": "OpenAI News",
+    "source_type": "rss",
+    "published_at": "2026-12-10T08:00:00+00:00",
+    "raw_excerpt": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6",
+    "thumbnail": "https://images.ctfassets.net/kftzwdyauwt9/5cpdDuGFAF9RnbxGAmqKTr/daaa9e353a4e501bd6f036d2f6834bab/reconstructing-molecular-structures-with-ai-social.png?w=1600&h=900&fit=fill",
+    "score": 6.62,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "openai"
+    ],
+    "source_weight": 1.3,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+    "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+    "source": "The Decoder",
+    "source_type": "rss",
+    "published_at": "2026-12-10T20:20:21+00:00",
+    "raw_excerpt": "Anthropic is dropping the waitlist for Claude Duet, its proactive AI work agent, and launching it in more than 150 countries. The app runs on Claude Opus 5.5, includes its own cloud browser, and connects to more than 15,000 integrations. Users in the European Economic Area, the UK, and Switzerland are still left out for now. The article Anthropic officially launches Claude Duet in more than 150 countries without a waitlist appeared first on The Decoder .",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "Anthropic is dropping the waitlist for Claude Duet, its proactive AI work agent, and launc",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/claude_duet_logos.png",
+    "score": 6.45,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "anthropic"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Investing in San Francisco",
+    "url": "https://openai.com/index/investing-in-san-francisco-housing",
+    "source": "OpenAI News",
+    "source_type": "rss",
+    "published_at": "2026-12-10T15:00:00+00:00",
+    "raw_excerpt": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal",
+    "thumbnail": "https://images.ctfassets.net/kftzwdyauwt9/5jEQZpUot57PqIUPJZOgCH/be3a1a57c4721b9ad05cb7de89fe6d33/investing-in-san-francisco-social.png?w=1600&h=900&fit=fill",
+    "score": 6.214,
+    "engagement": 0,
+    "matched_keywords": [
+      "openai"
+    ],
+    "source_weight": 1.3,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+    "url": "https://latent.space/p/decision-models-security/",
+    "source": "Latent Space (swyx)",
+    "source_type": "substack",
+    "published_at": "2026-12-10T14:00:00+00:00",
+    "raw_excerpt": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool",
+    "thumbnail": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/c2d2a8ca-0e5c-4db1-8d0b-e7a58f190048/decision-models-feature.png?t=1796853088",
+    "score": 6.133,
+    "engagement": 0,
+    "matched_keywords": [
+      "gemini"
+    ],
+    "source_weight": 1.3,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Additional privacy information for Australian users",
+    "url": "https://openai.com/policies/au-privacy-information",
+    "source": "OpenAI News",
+    "source_type": "rss",
+    "published_at": "2026-12-10T12:00:00+00:00",
+    "raw_excerpt": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and",
+    "thumbnail": "https://images.ctfassets.net/kftzwdyauwt9/1t85Yg4rJ9rVTzbqKfwkbw/9f15e6f25f6d43706fd5f488d952889b/au-privacy-information-social.png?w=1600&h=900&fit=fill",
+    "score": 5.97,
+    "engagement": 0,
+    "matched_keywords": [
+      "privacy"
+    ],
+    "source_weight": 1.3,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "GeniosAI as Lloyds veteran Derek Whigham as senior security advisor",
+    "url": "https://www.finextra.com/pressarticle/111942/geniosai-as-lloyds-veteran-derek-whigham-as-senior-security-advisor?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "source_type": "rss",
+    "published_at": "2026-12-10T18:15:00+00:00",
+    "raw_excerpt": "As financial organizations face increasing security and governance concerns, geniosAI, the financial intelligence platform that transforms how institutions analyze, decide, and build on their expertise, today announced the appointment of Derek Whigham as Senior Security Advisor to guide how the company meets the security, risk, and regulatory expectations of banks and financial institutions across the United States and Europe.",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "As financial organizations face increasing security and governance concerns, geniosAI, the",
+    "thumbnail": "",
+    "score": 5.733,
+    "engagement": 0,
+    "matched_keywords": [
+      "regulatory",
+      "governance"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+    "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+    "source": "The Decoder",
+    "source_type": "rss",
+    "published_at": "2026-12-10T20:55:33+00:00",
+    "raw_excerpt": "Google has released Gemini Transcribe 1 and Gemini Transcribe Live 1, two speech recognition models that are faster, more accurate, and up to 36 percent cheaper than their predecessors. The live model ranks third on Artificial Analysis's streaming benchmark, with its word error rate down to 2.58 percent. The article Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors appeared first on The Decoder .",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "Google has released Gemini Transcribe 1 and Gemini Transcribe Live 1, two speech recogniti",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/04/google_gemini_optical_trick.png",
+    "score": 5.665,
+    "engagement": 0,
+    "matched_keywords": [
+      "gemini"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "yes! you can turn this off by selecting the following checkbox in settings: settings > privacy and security > ask apps and sites not to show my account to logge",
+    "url": "https://bsky.app/profile/bsky.app/post/3n4dna47nzk2g",
+    "source": "Bluesky @bsky.app",
+    "source_type": "bluesky",
+    "published_at": "2026-12-10T19:44:02.134000+00:00",
+    "raw_excerpt": "yes! you can turn this off by selecting the following checkbox in settings: settings > privacy and security > ask apps and sites not to show my account to logged out users",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "yes! you can turn this off by selecting the following checkbox in settings: settings > pri",
+    "thumbnail": "https://cdn.bsky.app/img/avatar_thumbnail/plain/did:plc:z72i7hdynmk6r22z27h6tvur/bafkreihwihm6kpd6zuwhhlro75p5qks5qtrcu55jp3gddbfjsieiv7wuka",
+    "score": 5.438,
+    "engagement": 29,
+    "matched_keywords": [
+      "privacy"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Amazon Plans Mobile Devices for Alexa Agent Starting in 2027",
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/amazon-plans-mobile-devices-for-alexa-agent-starting-in-2027/",
+    "source": "PYMNTS",
+    "source_type": "rss",
+    "published_at": "2026-12-10T19:26:58+00:00",
+    "raw_excerpt": "Amazon is developing a range of mobile devices for release starting in 2027 to bring a more autonomous, agentic AI version of Alexa outside the home, Bloomberg reported Thursday (Dec. 10). Speaking on Bloomberg’s Power On podcast, Senior Vice President Panos Panay said the company’s hardware unit is planning “a whole slew of new devices” [ ] The post Amazon Plans Mobile Devices for Alexa Agent Starting in 2027 appeared first on PYMNTS.com .",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "Amazon is developing a range of mobile devices for release starting in 2027 to bring a mor",
+    "thumbnail": "https://www.pymnts.com/wp-content/uploads/2026/11/Amazon.jpeg?w=457",
+    "score": 5.227,
+    "engagement": 0,
+    "matched_keywords": [
+      "agentic",
+      "agentic ai"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Sovra adds MoneyGram Ramps on Solana to expand cash access",
+    "url": "https://www.finextra.com/pressarticle/111943/sovra-adds-moneygram-ramps-on-solana-to-expand-cash-access?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "source_type": "rss",
+    "published_at": "2026-12-10T18:17:00+00:00",
+    "raw_excerpt": "Sovra, a self-custodial digital wallet built for the Middle East and North Africa (MENA) and its diaspora, today announced an integration with MoneyGram, one of the world’s leading global payments networks, that will enable its users to cash out their stablecoin balance for local currency at participating MoneyGram locations.",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "Sovra, a self-custodial digital wallet built for the Middle East and North Africa (MENA) a",
+    "thumbnail": "",
+    "score": 4.985,
+    "engagement": 0,
+    "matched_keywords": [
+      "stablecoin"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "오픈AI, AI 에이전트 16개로 자동차 설계 개선…공기저항 9.3% 감소",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218296",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-10T18:12:02+00:00",
+    "raw_excerpt": "오픈AI가 AI 에이전트 16개를 협업시켜 마쓰다 자동차의 공기저항을 9.3% 줄이는 설계안을 시뮬레이션에서 찾아냈다. 범용 AI의 추론과 코딩, 도구 활용 능력을 자동차 설계에 적용한 사례로, 첨단 모델의 활용 범위가 전문 엔지니어링으로 넓어지고 있다.오픈AI는 9일(현지시간) 마쓰다의 공기역학·충돌 안전팀과 진행한 공동 연구 결과를 공개했다. 엔지니어들이 사용하는 설계·해석 도구를 AI에 연결해 설계안 작성부터 시뮬레이션, 결과 분석과 수정까지 반복하도록 했다.공기역학 연구는 그릴과 보닛 사이를 연결하는 전면 패널의 형태를 바꾸",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "오픈AI가 AI 에이전트 16개를 협업시켜 마쓰다 자동차의 공기저항을 9.3% 줄이는 설계안을 시뮬레이션에서 찾아냈다. 범용 AI의 추론과 코딩, 도구 활용 능력",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/218296_222875_5223.png",
+    "score": 4.966,
+    "engagement": 0,
+    "matched_keywords": [
+      "에이전트",
+      "ai 에이전트"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "BillingPlatform lands on AWS Marketplace",
+    "url": "https://www.finextra.com/pressarticle/111938/billingplatform-lands-on-aws-marketplace?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "source_type": "rss",
+    "published_at": "2026-12-10T15:41:00+00:00",
+    "raw_excerpt": "BillingPlatform, the leader in hybrid monetization for global enterprises, today announced that BP Billing, its AI-native billing and monetization solution, is now available through AWS Marketplace, a digital catalog and commerce platform that makes it easy for customers to find, compare and immediately start using the software and services that run on Amazon Web Services, Inc. (AWS).",
+    "topic": "ai_native",
+    "topic_label": "🧬 AI Native",
+    "summary": "BillingPlatform, the leader in hybrid monetization for global enterprises, today announced",
+    "thumbnail": "",
+    "score": 4.823,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai-native"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "메타 '뮤즈' 상륙에 AI 비서 경쟁 본격화...승부는 '서비스 연동'",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218299",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-10T14:56:08+00:00",
+    "raw_excerpt": "메타가 개인 AI 에이전트 '뮤즈(Muse)'를 국내에 정식 출시하면서 AI 비서 시장의 선점 경쟁이 시작됐다.세밑 국내 AI 에이전트 시장은 한국인 창업자가 세운 미국 소재 스타트업의 '피클', 오픈AI의 '닷츠', 그리고 오는 15일 출시를 앞둔 대국민 AI 서비스 '모두의 AI'까지 가세한 국경 없는 전쟁을 예고하고 있다.초기 승부의 관건은 기술력보다 서비스 연동에서 갈릴 전망이다. 쇼핑·금융·여행·교통 등 다양한 생활 밀착형 서비스 플랫폼 기업들이 외부 AI 접근 허용과 제한을 선별적으로 취하며 각자의 셈법을 취하고 있기 때",
+    "topic": "personal_ai_agent",
+    "topic_label": "🧑‍💼 개인 AI 에이전트 · 금융비서",
+    "summary": "메타가 개인 AI 에이전트 '뮤즈(Muse)'를 국내에 정식 출시하면서 AI 비서 시장의 선점 경쟁이 시작됐다.세밑 국내 AI 에이전트 시장은 한국인 창업자가 세",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/218299_222856_5849.png",
+    "score": 4.789,
+    "engagement": 0,
+    "matched_keywords": [
+      "뮤즈",
+      "ai 비서"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+    "url": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "source_type": "rss",
+    "published_at": "2026-12-10T21:29:16+00:00",
+    "raw_excerpt": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI.",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emer",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GPW490JE9G8CZKG0W3KFVE/hi-top-10-most-famous-computer-programmers-of-all-time-quantum-computing-microsoft.png",
+    "score": 4.667,
+    "engagement": 0,
+    "matched_keywords": [
+      "quantum"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Ethereum weighs greater power for large validators to counter quantum threats",
+    "url": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "source_type": "rss",
+    "published_at": "2026-12-10T20:52:35+00:00",
+    "raw_excerpt": "Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role.",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major s",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GKD3EWT2T5H3P2GJEKG8JE/hi-what-is-the-ethereum-price-testnet-a-beginners-guide.png",
+    "score": 4.633,
+    "engagement": 0,
+    "matched_keywords": [
+      "quantum"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
+    "url": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "source_type": "rss",
+    "published_at": "2026-12-10T19:01:26+00:00",
+    "raw_excerpt": "The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the network’s oldest wallets vulnerable.",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "The crypto security firm plans to unveil its Bitcoin integration proposal within a week, b",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M71XK0AKCR5VV61ST5J6AGKW/cold-wallet-1.jpg",
+    "score": 4.528,
+    "engagement": 0,
+    "matched_keywords": [
+      "quantum"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
+    "url": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "source_type": "rss",
+    "published_at": "2026-12-10T17:56:41+00:00",
+    "raw_excerpt": "The proposed venue would allow publicly traded companies to control whether and how their shares are tokenized while preserving investors’ shareholder rights.",
+    "topic": "blockchain_identity",
+    "topic_label": "🔗 블록체인 신원·자산관리",
+    "summary": "The proposed venue would allow publicly traded companies to control whether and how their",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GFTTJ6M9FYG90MY5QXWYEZ/hi-crypto-goes-for-nasdaq.png",
+    "score": 4.468,
+    "engagement": 0,
+    "matched_keywords": [
+      "tokenization"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+    "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+    "source": "Hugging Face Blog",
+    "source_type": "rss",
+    "published_at": "2026-12-10T09:18:08+00:00",
+    "raw_excerpt": "",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+    "thumbnail": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/UlkIoHF8utiV_2uPcieKD.gif",
+    "score": 4.424,
+    "engagement": 0,
+    "matched_keywords": [
+      "gpu"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
+    "url": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "source_type": "rss",
+    "published_at": "2026-12-10T13:20:33+00:00",
+    "raw_excerpt": "The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first.",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "The Ethereum Kernel identifies what it takes to keep the network running, how much that wo",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2T7NKWN03KJ6ZDTP8T7YWSJ/hi-ethereum-classic-under-the-regulatory-spotlight.jpg",
+    "score": 4.209,
+    "engagement": 0,
+    "matched_keywords": [
+      "funding"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "순다르 피차이 CEO, “제미나이가 아는 것에서 행동하는 것으로 요구 변화”...기업용 제미나이 에이전트 전 세계로 확대",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43126",
+    "source": "인공지능신문",
+    "source_type": "rss",
+    "published_at": "2026-12-10T09:31:03+00:00",
+    "raw_excerpt": "구글이 기업용 인공지능 시장의 경쟁 구도를 개별 AI 모델 중심에서 실제 업무를 수행하는 에이전틱 AI 플랫폼 중심으로 확장한다. 기업의 데이터와 업무 시스템을 연결해 복합적인 업무를 자율적으로 수행하는 제미나이 에이전트를 전 세계에 확대하고, 오픈AI와 앤트로픽의 프런티어 AI 모델까지 자사 플랫폼에 통합한다.순다르 피차이(Sundar Pichai) 구글·알파벳 최고경영자(CEO)는 9일(현지시간) 공식 블로그를 통해 기업용 제미나이 에이전트(Gemini Agent for Business)의 글로벌 확대와 새로운 업무 자동화 기능",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "구글이 기업용 인공지능 시장의 경쟁 구도를 개별 AI 모델 중심에서 실제 업무를 수행하는 에이전틱 AI 플랫폼 중심으로 확장한다. 기업의 데이터와 업무 시스템을",
+    "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/43126_64706_3036_v150.jpg",
+    "score": 4.15,
+    "engagement": 0,
+    "matched_keywords": [
+      "에이전트",
+      "에이전틱"
+    ],
+    "source_weight": 1.2,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "Visualizing Code Helps a Lot",
+    "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-10T20:24:57+00:00",
+    "raw_excerpt": "Article URL: https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot Comments URL: https://news.ycombinator.com/item?id=50843876 Points: 60 # Comments: 39",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+    "thumbnail": "https://www.robimoller.com/blog/images/20261210-8629d0fb047048d9b9b5b74510ee2b5d.jpg",
+    "score": 4.095,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "MyTcl Is a Tcl/Tk IDE",
+    "url": "https://wiki.tcl-lang.org/page/MyTcl+2",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-10T20:06:35+00:00",
+    "raw_excerpt": "Article URL: https://wiki.tcl-lang.org/page/MyTcl+2 Comments URL: https://news.ycombinator.com/item?id=50843623 Points: 56 # Comments: 10",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://wiki.tcl-lang.org/page/MyTcl+2 Comments URL: https://news.ycombinator",
+    "thumbnail": "",
+    "score": 4.08,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "German restaurant serves up the full grandma experience",
+    "url": "https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-10T20:05:21+00:00",
+    "raw_excerpt": "Article URL: https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9 Comments URL: https://news.ycombinator.com/item?id=50843600 Points: 49 # Comments: 18",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc0",
+    "thumbnail": "",
+    "score": 4.078,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "수십억 들여 AI 도입해도 성과가 제자리인 이유와 해법",
+    "url": "https://zdnet.co.kr/view/?no=20261210182524",
+    "source": "ZDNet Korea",
+    "source_type": "rss",
+    "published_at": "2026-12-10T09:33:52+00:00",
+    "raw_excerpt": "[지디넷코리아]기업들의 인공지능 전환(AX)이 가속화하고 있지만 정작 현장에서 실질적인 성과를 거두는 데 어려움을 겪는 기업들이 적지 않다. 막대한 비용을 들여 AI 시스템을 구축하고도 유지보수에 어려움을 겪거나 구성원들의 참여를 이끌어내지 못해 기존 업무 방식으로 회귀하는 사례가 발생하고 있어서다.이에 기업 내부의 지식과 데이터를 체계적으로 관리할 수 있는 기술적 기반을 마련하는 동시에 경영진과 조직 구성원들의 역할을 재정립해야 한다는 지적이 나온다.데이원컴퍼니는 10일 서울 강남구 패스트파이브 선릉센트럴점에서 기업의 AI 전환 과정에서 발생한 실패 사례와 교훈을 공유하는 ‘AX FAILURE CON’을 개최했다.이날 행사에서는 황현태 DAY1 AX 총괄과 이강민 데이원컴퍼니 최고AI책임자(CAIO)가 연사로 나서 기업 AI 시스템 구축 과정에서 발생하는 기술적 문제와 조직 내부의 저항, 경영진의 역할 등을 소개했다.황현태 총괄은 최근 기업들이 주목하고 있는 ‘온톨로지(Ontology)’ 구축 과정에서 발생하는 문제를 소개했다.온톨로지는 기업 내부의 데이터와 지식, 업무 규칙 등의 관계를 정의해 AI가 기업 고유의 업무 맥락을 이해하도록 돕는 기술이다. 미국 데이터 분석 기업 팔란티어의 핵심 기술로 알려지면서 국내 기업들의 관심도 높아지고 있다.문제는 구축 이후 유지보수다. 기업의 조직 구조와 업무 방식, 제품 정보 등이 지속적으로",
+    "topic": "enterprise_ai",
+    "topic_label": "🏢 기업의 AI 도입 & 업무 변화",
+    "summary": "[지디넷코리아]기업들의 인공지능 전환(AX)이 가속화하고 있지만 정작 현장에서 실질적인 성과를 거두는 데 어려움을 겪는 기업들이 적지 않다. 막대한 비용을 들여",
+    "thumbnail": "https://image.zdnet.co.kr/2026/12/10/8ad3718340c564d4de159fd781119ac0.jpg",
+    "score": 4.014,
+    "engagement": 0,
+    "matched_keywords": [
+      "조직",
+      "현장",
+      "ax",
+      "ai 도입"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "37kg 로봇이 1.4톤 자동차를 끌면 벌어지는 일",
+    "url": "https://www.etnews.com/20261209000286",
+    "source": "전자신문 ICT",
+    "source_type": "rss",
+    "published_at": "2026-12-10T21:00:00+00:00",
+    "raw_excerpt": "자신보다 약 39배 무거운 자동차를 끄는 휴머노이드 로봇이 화제입니다. 지난 7일(현지시간) 중국 관영 신화통신은 무게 37.15kg의 휴머노이드 로봇이 1434kg에 달하는 자동차를 끌고 9.92m를 이동하는 영상을 공개했습니다. 로봇에는 중국 로봇 기술기업 싱위안즈(XYZ)와 베이징 인공지능연구원이 공동 개발한 전신 제어 기술 '토르(Thor)'가 적용됐습니다. 이 기술은 강화학습을 기반으로 외부에서 가해지는 힘에 따라 몸의 기울기와 무게중",
+    "topic": "physical_ai",
+    "topic_label": "🦾 피지컬 AI (Physical AI)",
+    "summary": "자신보다 약 39배 무거운 자동차를 끄는 휴머노이드 로봇이 화제입니다. 지난 7일(현지시간) 중국 관영 신화통신은 무게 37.15kg의 휴머노이드 로봇이 1434",
+    "thumbnail": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.ec641f4a1daf449785b1f9868209e455_P1.jpg",
+    "score": 3.937,
+    "engagement": 0,
+    "matched_keywords": [
+      "휴머노이드",
+      "휴머노이드 로봇"
+    ],
+    "source_weight": 1.0,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "Hong Kong passes crypto tax break, courting funds and family offices",
+    "url": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "source_type": "rss",
+    "published_at": "2026-12-10T03:03:46+00:00",
+    "raw_excerpt": "The legislation comes as Hong Kong’s single-family office sector has grown 25% in two years to an estimated 3,384 firms.",
+    "topic": "blockchain_identity",
+    "topic_label": "🔗 블록체인 신원·자산관리",
+    "summary": "The legislation comes as Hong Kong’s single-family office sector has grown 25% in two year",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ETWPKJQ2FRZR8YE55J9WRH/hong-kong-bridge-2.jpg",
+    "score": 3.631,
+    "engagement": 0,
+    "matched_keywords": [
+      "family office"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "어렵게 찾아 채용한 인재가 금세 떠나는 이유",
+    "url": "https://zdnet.co.kr/view/?no=20261210213625",
+    "source": "ZDNet Korea",
+    "source_type": "rss",
+    "published_at": "2026-12-10T22:30:01+00:00",
+    "raw_excerpt": "[지디넷코리아]'HR을 부탁해'는 일과 사람에 대한 고민을 가진 이 시대 직장인 모두를 위한 기획 연재물입니다. 다방면에서 활약 중인 HR 전문가들이 인적자원 관련 최신 트렌드와 인사이트를 전달합니다.[편집자 주]지난 2회차에서는 스킬 키워드와 AI로 숨은 인재를 찾아내는 방법을 살펴봤다.하지만 어렵게 찾아낸 인재가 제안을 수락하고 입사했다고 해서 채용이 끝난 것은 아니다. HR이 정말 아프게 느끼는 순간은 그 인재가 몇 달 만에 퇴사를 통보할 때다.수치로 보면 이는 특정 기업만의 문제가 아니다. 글로벌 HR 컨설팅 기업 콘페리가 인용한 채용 솔루션 기업 엠플로이의 데이터에 따르면, 입사 3개월 뒤에도 회사에 남아 있는 신규 입사자의 비율은 2024년 93.9%에서 2025년 84.6%로 크게 떨어졌다. 신규 입사자 100명 중 15명이 석 달을 채우지 못하고 떠난 셈이다.퇴사 사유를 들여다보면 해법의 방향이 보인다. 미국 채용 플랫폼 잡바이트의 조사에서도 입사 90일 안에 회사를 떠난 사람들이 꼽은 가장 큰 이유는 '실제 업무가 기대했던 것과 달랐다'(43%)였고, '조직문화가 맞지 않았다'(32%)가 그 뒤를 이었다. 연봉이나 복지 이전에, 입사 전 기대했던 일과 조직의 모습이 입사 후 마주한 현실과 달랐다는 뜻이다.결국 조기퇴사는 채용 이후가 아니라 채용 이전, 회사가 자신을 어떻게 보여 줬는가에서 이미 시작된다.이 간극을 좁히",
+    "topic": "enterprise_ai",
+    "topic_label": "🏢 기업의 AI 도입 & 업무 변화",
+    "summary": "[지디넷코리아]'HR을 부탁해'는 일과 사람에 대한 고민을 가진 이 시대 직장인 모두를 위한 기획 연재물입니다. 다방면에서 활약 중인 HR 전문가들이 인적자원 관",
+    "thumbnail": "https://image.zdnet.co.kr/2026/12/10/e38fd8ef5179f748c85e72cac59e2d8f.jpg",
+    "score": 3.149,
+    "engagement": 0,
+    "matched_keywords": [
+      "조직"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "HP 기기 관리 도구 WXP, AI 도입으로 영역 확장",
+    "url": "https://zdnet.co.kr/view/?no=20261210211125",
+    "source": "ZDNet Korea",
+    "source_type": "rss",
+    "published_at": "2026-12-10T21:00:02+00:00",
+    "raw_excerpt": "[지디넷코리아][시애틀(미국)=권봉석 기자] \"HP는 매년 3000만 대의 기기를 파는 회사다. 그런데 기기만 판매할 뿐 해당 기기에서 무슨 일이 일어나는 지 모르고 있었다. 하드웨어와 소프트웨어를 결합해 상태를 실시간으로 파악하는 시도가 필요하다\"고 생각했다.9일(현지시간) 오후 각국 기자단과 만난 파이살 마수드 HP 디지털 솔루션 부문 수석부사장이 이렇게 설명했다.파이살 마수드 수석부사장은 PC와 프린터, 복합기 등 HP의 종합 기기 관리 솔루션 '워크포스 익스피리언스 플랫폼(WXP)' 개발 초기부터 관여한 당사자다.그는 \"테슬라 차에 문제가 생겼을 때 앱으로 문제를 해결하는 것처럼 수천~수만 명이 근무하는 기업이라면 문제 진단부터 해결까지 원격으로 해결할 수 있어야 한다\"고 강조했다.WXP는 HP PC를 포함해 다양한 제조사 하드웨어를 지원한다. 파이살 마수드 수석부사장은 \"고객사가 모든 장비를 한 제조사 제품으로 통일하는 경우는 거의 없다. 한 브랜드만 지원하는 것은 고객 요구사항을 외면하는 것\"이라고 설명했다.이어 \"HP 제품에서 더 많은 데이터를 확보할 수 있지만, 고객이 어떤 브랜드의 하드웨어를 사용하든 지원하는 것이 기본 원칙\"이라고 덧붙였다.WXP의 차별점으로는 지원 기기의 범위와 데이터 수집 역량을 꼽았다. 파이살 마수드 부사장은 \"HP 기기에서는 펌웨어 단계에서부터 데이터를 수집할 수 있고 다른 제조사 제품에서도 ",
+    "topic": "enterprise_ai",
+    "topic_label": "🏢 기업의 AI 도입 & 업무 변화",
+    "summary": "[지디넷코리아][시애틀(미국)=권봉석 기자] \"HP는 매년 3000만 대의 기기를 파는 회사다. 그런데 기기만 판매할 뿐 해당 기기에서 무슨 일이 일어나는 지 모",
+    "thumbnail": "https://image.zdnet.co.kr/2026/12/10/f26c39ab53d08e972bcc8a336317f983.jpg",
+    "score": 3.093,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai 도입"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  }
+]
