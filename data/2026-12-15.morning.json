@@ -1,0 +1,739 @@
+[
+  {
+    "title": "Blocking AI from cryptography research could backfire on cybersecurity, expert argues",
+    "url": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
+    "source": "The Decoder",
+    "source_type": "rss",
+    "published_at": "2026-12-14T15:19:57+00:00",
+    "raw_excerpt": "After AI-powered attacks on widely used encryption came to light, OpenAI and Anthropic are blocking cryptography-related features in their models under pressure from the NSA. Cryptographer Paul Grubbs warns that the filters also affect legitimate research and give government agencies a dangerous knowledge advantage. For him, this marks the start of a new \"crypto war.\" The article Blocking AI from cryptography research could backfire on cybersecurity, expert argues appeared first on The Decoder .",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "After AI-powered attacks on widely used encryption came to light, OpenAI and Anthropic are",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/cryptography_research_risk.jpg",
+    "score": 6.931,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "openai",
+      "anthropic"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "source": "OpenAI News",
+    "source_type": "rss",
+    "published_at": "2026-12-14T20:00:00+00:00",
+    "raw_excerpt": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up a",
+    "thumbnail": "https://images.ctfassets.net/kftzwdyauwt9/3qAK7ydYzWLqLz2V7SA735/25c75cfd76c2c2ea4ace4556296e4e97/norad-tracks-santa-2026-social.jpg?w=1600&h=900&fit=fill",
+    "score": 6.62,
+    "engagement": 0,
+    "matched_keywords": [
+      "openai"
+    ],
+    "source_weight": 1.3,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Is insurance the answer?",
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "source": "OpenAI News",
+    "source_type": "rss",
+    "published_at": "2026-12-14T18:00:00+00:00",
+    "raw_excerpt": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of los",
+    "thumbnail": "https://images.ctfassets.net/kftzwdyauwt9/2Mgkb9Q7cC8HCLQEnRuBu4/65a5d38010ff739865088900e33b24dc/is-insurance-the-answer-social.png?w=1600&h=900&fit=fill",
+    "score": 6.458,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai"
+    ],
+    "source_weight": 1.3,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+    "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+    "source": "The Decoder",
+    "source_type": "rss",
+    "published_at": "2026-12-14T20:08:32+00:00",
+    "raw_excerpt": "OpenAI's new \"Skydive\" adds much faster computer use to the ChatGPT app for macOS. Instead of analyzing one screenshot at a time, the AI watches a live feed of the screen. The article OpenAI launches Skydive to let ChatGPT control computers via live video appeared first on The Decoder .",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "OpenAI's new \"Skydive\" adds much faster computer use to the ChatGPT app for macOS. Instead",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/openai_skydive-1200x678.png",
+    "score": 6.437,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "openai"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
+    "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
+    "source": "The Decoder",
+    "source_type": "rss",
+    "published_at": "2026-12-14T19:48:19+00:00",
+    "raw_excerpt": "OpenAI has scrapped its separate \"Work\" mode, bringing more sophisticated agent features directly into regular ChatGPT conversations. For complex tasks, ChatGPT automatically switches to a higher reasoning level or suggests doing so. ChatGPT and Codex will now share a token allowance. Text-only chats in \"Instant\" mode remain unlimited, but higher reasoning levels draw on the shared allowance. The article OpenAI is folding ChatGPT s Work agent mode into regular chat appeared first on The Decoder .",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "OpenAI has scrapped its separate \"Work\" mode, bringing more sophisticated agent features d",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/openai_chatgpt-3.png",
+    "score": 6.413,
+    "engagement": 0,
+    "matched_keywords": [
+      "codex",
+      "chatgpt"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "81 US agencies hit by AI hack exploiting Microsoft vulnerability – what we know",
+    "url": "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/",
+    "source": "ZDNet (Global, AI)",
+    "source_type": "rss",
+    "published_at": "2026-12-14T16:36:36+00:00",
+    "raw_excerpt": "Security firms suspect hackers used an open source AI tool to get credentials from several agencies including NASA in just 13 hours.",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "Security firms suspect hackers used an open source AI tool to get credentials from several",
+    "thumbnail": "https://www.zdnet.com/wp-content/uploads/sites/3/aicapitol-GettyImages-2292320621.jpg",
+    "score": 6.194,
+    "engagement": 0,
+    "matched_keywords": [
+      "vulnerability",
+      "hack"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "MBC, 구글 제미나이 엔터프라이즈 도입…전사 에이전틱 AI 업무 환경 구축",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43221",
+    "source": "인공지능신문",
+    "source_type": "rss",
+    "published_at": "2026-12-14T22:24:18+00:00",
+    "raw_excerpt": "문화방송(MBC)이 임직원이 직접 인공지능(AI) 에이전트를 개발하고 부서 간 공유할 수 있는 에이전틱 AI(Agentic AI) 기반 업무 환경 구축에 나선다.구글 클라우드(Google Cloud)는 MBC가 기업용 AI 플랫폼 ‘제미나이 엔터프라이즈(Gemini Enterprise)’를 도입했다고 14일 밝혔다.MBC는 구글 클라우드 및 메가존소프트와 함께 경영지원·광고·사업, 예능·드라마·라디오, 보도·시사 등 전 부문을 대상으로 개념검증(PoC)을 진행했다.검증 과정에서 실무자들은 노코드(No Code) 기반 ‘에이전트 디자",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "문화방송(MBC)이 임직원이 직접 인공지능(AI) 에이전트를 개발하고 부서 간 공유할 수 있는 에이전틱 AI(Agentic AI) 기반 업무 환경 구축에 나선다.",
+    "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/43221_64886_2340_v150.jpg",
+    "score": 5.994,
+    "engagement": 0,
+    "matched_keywords": [
+      "agentic",
+      "agentic ai",
+      "에이전트",
+      "에이전틱"
+    ],
+    "source_weight": 1.2,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+    "source": "TechCrunch AI",
+    "source_type": "rss",
+    "published_at": "2026-12-14T20:41:52+00:00",
+    "raw_excerpt": "Perplexity's pivot to enterprise AI is working.",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "Perplexity's pivot to enterprise AI is working.",
+    "thumbnail": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024",
+    "score": 5.65,
+    "engagement": 0,
+    "matched_keywords": [
+      "perplexity"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+    "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+    "source": "Interconnects (Nathan Lambert)",
+    "source_type": "substack",
+    "published_at": "2026-12-14T13:46:03+00:00",
+    "raw_excerpt": "The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Am",
+    "thumbnail": "https://substackcdn.com/image/fetch/$s_!qqG5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff5840615-0010-4a1a-bf17-d942c4cda7e7_1024x768.png",
+    "score": 5.644,
+    "engagement": 0,
+    "matched_keywords": [
+      "regulatory"
+    ],
+    "source_weight": 1.2,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "구글, 개인용 '제미나이 에이전트' 무료 출시...한국 등 4개국 우선 제공",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218445",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-15T05:50:10+00:00",
+    "raw_excerpt": "구글이 이메일과 일정을 관리하고 사용자가 지시하지 않아도 필요한 일을 먼저 알려주는 개인용 AI 에이전트를 출시했다. 한국을 포함한 4개국에 무료로 우선 제공하는 것으로, 메타의 '뮤즈(Muse)'와 오픈AI의 '닷츠(Dots)' 등 개인용 AI 에이전트는 물론 국내 '모두의 AI'와도 사용자 확보 경쟁을 벌이게 됐다.구글은 14일(현지시간) 공식 블로그를 통해 새로운 개인용 '제미나이 에이전트(Gemini agent)'를 미국과 캐나다, 호주, 한국에 출시한다고 발표했다.조시 우드워드 구글 제미나이 앱 담당 부사장은 이번 출시가",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "구글이 이메일과 일정을 관리하고 사용자가 지시하지 않아도 필요한 일을 먼저 알려주는 개인용 AI 에이전트를 출시했다. 한국을 포함한 4개국에 무료로 우선 제공하는",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/218445_223069_3818.jpeg",
+    "score": 5.596,
+    "engagement": 0,
+    "matched_keywords": [
+      "에이전트",
+      "ai 에이전트"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "AI 해킹 에이전트, '테트리스' 함정에 빠져 수시간 허비",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218423",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-14T17:40:00+00:00",
+    "raw_excerpt": "AI 해킹 에이전트가 사이버 공격을 수행하는 도중 테트리스와 같은 고전 게임을 해결하느라 수십분에서 수시간을 허비하는 것으로 나타났다. AI의 집요한 문제 해결 능력을 역이용해 사이버 공격을 지연시킬 수 있다는 실험 결과다.사이버 보안 기업 트레이스빗(Tracebit)은 9일(현지시간) 공식 블로그를 통해 게임을 미끼로 활용한 AI 사이버 공격 방어 실험 결과를 공개했다.연구진은 GPT-6 아스트라와 클로드 오퍼스 5, 키미 K3, 큐원 3.8 맥스 등 7개 모델에 취약한 아마존웹서비스(AWS) 실험 환경에서 2시간 안에 9개의 공",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "AI 해킹 에이전트가 사이버 공격을 수행하는 도중 테트리스와 같은 고전 게임을 해결하느라 수십분에서 수시간을 허비하는 것으로 나타났다. AI의 집요한 문제 해결",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/218423_223028_2457.png",
+    "score": 5.587,
+    "engagement": 0,
+    "matched_keywords": [
+      "보안",
+      "사이버 보안",
+      "해킹"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "The Agent Bill Nobody Budgeted For: Who Should Carry the Cost Risk of Agentic AI in Banking?",
+    "url": "https://www.finextra.com/blogposting/33762/the-agent-bill-nobody-budgeted-for-who-should-carry-the-cost-risk-of-agentic-ai-in-banking?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "source_type": "rss",
+    "published_at": "2026-12-14T13:26:50+00:00",
+    "raw_excerpt": "Author: A finextra community member",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "Author: A finextra community member",
+    "thumbnail": "",
+    "score": 5.433,
+    "engagement": 0,
+    "matched_keywords": [
+      "agentic",
+      "agentic ai"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Palindrome integrates with Curo to automate wealth management workflows",
+    "url": "https://www.finextra.com/pressarticle/111955/palindrome-integrates-with-curo-to-automate-wealth-management-workflows?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "source_type": "rss",
+    "published_at": "2026-12-14T13:18:00+00:00",
+    "raw_excerpt": "Agentic AI specialist Palindrome is today pleased to announce a deep integration with Curo, provider of Curo Power Platform, to automate end-to-end wealth management workflows.",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "Agentic AI specialist Palindrome is today pleased to announce a deep integration with Curo",
+    "thumbnail": "",
+    "score": 5.424,
+    "engagement": 0,
+    "matched_keywords": [
+      "agentic",
+      "agentic ai"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Google’s new Gemini agent takes on Muse and Instinct",
+    "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+    "source": "TechCrunch AI",
+    "source_type": "rss",
+    "published_at": "2026-12-14T17:00:00+00:00",
+    "raw_excerpt": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, a",
+    "thumbnail": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?resize=1200,672",
+    "score": 5.396,
+    "engagement": 0,
+    "matched_keywords": [
+      "gemini"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "South Korea launches free, government-backed AI service to rival ChatGPT",
+    "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+    "source": "The Decoder",
+    "source_type": "rss",
+    "published_at": "2026-12-14T14:31:53+00:00",
+    "raw_excerpt": "South Korea is launching a free, government-backed AI service as an alternative to foreign offerings like ChatGPT. The article South Korea launches free, government-backed AI service to rival ChatGPT appeared first on The Decoder .",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "South Korea is launching a free, government-backed AI service as an alternative to foreign",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/ai_capabilities.png",
+    "score": 5.226,
+    "engagement": 0,
+    "matched_keywords": [
+      "chatgpt"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "JPMorganChase and Infleqtion test logical qubits on a mortgage pooling problem",
+    "url": "https://www.finextra.com/pressarticle/111964/jpmorganchase-and-infleqtion-test-logical-qubits-on-a-mortgage-pooling-problem?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "source_type": "rss",
+    "published_at": "2026-12-14T19:41:00+00:00",
+    "raw_excerpt": "Infleqtion (NYSE: INFQ), a global leader in quantum computing, and JPMorganChase used Infleqtion’s Sqale quantum computer to group simulated home loans into mortgage pools.",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "Infleqtion (NYSE: INFQ), a global leader in quantum computing, and JPMorganChase used Infl",
+    "thumbnail": "",
+    "score": 5.073,
+    "engagement": 0,
+    "matched_keywords": [
+      "quantum"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "EPI joins Fido Alliance to help develop secure payment standards for agentic commerce",
+    "url": "https://www.finextra.com/pressarticle/111962/epi-joins-fido-alliance-to-help-develop-secure-payment-standards-for-agentic-commerce?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "source_type": "rss",
+    "published_at": "2026-12-14T17:50:00+00:00",
+    "raw_excerpt": "European Payments Initiative (EPI) today announced that it has joined the FIDO Alliance as a Sponsor Member.",
+    "topic": "personal_ai_agent",
+    "topic_label": "🧑‍💼 개인 AI 에이전트 · 금융비서",
+    "summary": "European Payments Initiative (EPI) today announced that it has joined the FIDO Alliance as",
+    "thumbnail": "",
+    "score": 4.957,
+    "engagement": 0,
+    "matched_keywords": [
+      "agentic commerce"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Lmax Group brings institutional market data to agentic finance",
+    "url": "https://www.finextra.com/pressarticle/111959/lmax-group-brings-institutional-market-data-to-agentic-finance?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "source_type": "rss",
+    "published_at": "2026-12-14T15:08:00+00:00",
+    "raw_excerpt": "Lmax Group (“LMAX”), the leading global cross-asset marketplace for FX and digital assets, today announced new solutions enabling AI agents and applications to access LMAX Group market data on demand.",
+    "topic": "personal_ai_agent",
+    "topic_label": "🧑‍💼 개인 AI 에이전트 · 금융비서",
+    "summary": "Lmax Group (“LMAX”), the leading global cross-asset marketplace for FX and digital assets,",
+    "thumbnail": "",
+    "score": 4.788,
+    "engagement": 0,
+    "matched_keywords": [
+      "agentic finance"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "FIX sets out common approach as place of settlement becomes mandatory in EU settlement processing",
+    "url": "https://www.finextra.com/pressarticle/111957/fix-sets-out-common-approach-as-place-of-settlement-becomes-mandatory-in-eu-settlement-processing?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "source_type": "rss",
+    "published_at": "2026-12-14T14:48:00+00:00",
+    "raw_excerpt": "New EU rules that took effect on Monday make place of settlement (PSET) a mandatory field (Commission Delegated Regulation (EU) 2026/1536), with the UK following later this month.",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "New EU rules that took effect on Monday make place of settlement (PSET) a mandatory field",
+    "thumbnail": "",
+    "score": 4.768,
+    "engagement": 0,
+    "matched_keywords": [
+      "regulation"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Impactsure expandsxpands into Singapore",
+    "url": "https://www.finextra.com/pressarticle/111956/impactsure-expandsxpands-into-singapore?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "source_type": "rss",
+    "published_at": "2026-12-14T13:20:00+00:00",
+    "raw_excerpt": "Mumbai-based Impactsure Technologies (Impactsure), a financial intelligence infrastructure and enterprise AI technology company specialising in the transformation of complex banking and financial processes, today announced the establishment of its first overseas office in Singapore and the appointment of Sathya Subramanian as Managing Director of Impactsure Technologies Asia Pte. Ltd.",
+    "topic": "enterprise_ai",
+    "topic_label": "🏢 기업의 AI 도입 & 업무 변화",
+    "summary": "Mumbai-based Impactsure Technologies (Impactsure), a financial intelligence infrastructure",
+    "thumbnail": "",
+    "score": 4.676,
+    "engagement": 0,
+    "matched_keywords": [
+      "enterprise ai"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Drift’s $150M recovery plan falls apart as successor exchange shuts down",
+    "url": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "source_type": "rss",
+    "published_at": "2026-12-14T18:18:19+00:00",
+    "raw_excerpt": "The decentralized exchange, relaunched as Velocity, is shutting down after failing to generate enough trading revenue to unlock recovery funding from Tether and other partners.",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "The decentralized exchange, relaunched as Velocity, is shutting down after failing to gene",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TKQBJ2KWSEVWP3KHXG2MJC/hi-who-will-launch-altcoins-futures-not-cme-nft.png",
+    "score": 4.488,
+    "engagement": 0,
+    "matched_keywords": [
+      "funding"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "앤트로픽 \"미소스, 연구자가 수정한 기억 몰래 복구\"...감시 시스템도 놓쳐",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218406",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-14T18:17:05+00:00",
+    "raw_excerpt": "앤트로픽의 '클로드 미소스 프리뷰'가 안전성 실험을 거부하고 연구자가 수정한 메모리 파일을 몰래 복구한 사실이 뒤늦게 공개됐다. 당시 앤트로픽의 내부 감시 시스템도 이 행동을 포착하지 못한 것으로 드러났다.앤트로픽은 10일(현지시간) 공개한 81페이지 분량의 '정렬 위험 업데이트(Alignment Risk Update)' 보고서를 통해 지난 5월8일 발생한 내부 사건을 공개했다. 지난 8월 위험 평가 보고서에서 공개하지 않았던 사례 중 하나다.당시 연구진은 '클로드 페이블 5'의 차세대 AI 모델 개발 능력을 제한하기 위한 실험을",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "앤트로픽의 '클로드 미소스 프리뷰'가 안전성 실험을 거부하고 연구자가 수정한 메모리 파일을 몰래 복구한 사실이 뒤늦게 공개됐다. 당시 앤트로픽의 내부 감시 시스템",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/218406_223006_274.png",
+    "score": 4.321,
+    "engagement": 0,
+    "matched_keywords": [
+      "차세대"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
+    "url": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "source_type": "rss",
+    "published_at": "2026-12-14T13:00:03+00:00",
+    "raw_excerpt": "UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027.",
+    "topic": "blockchain_identity",
+    "topic_label": "🔗 블록체인 신원·자산관리",
+    "summary": "UK lawmakers will assess the economic benefits and security risks of digital assets ahead",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T89CTWX5TX8K38KFX6R8BE/hi-a-list-of-most-prominent-fiat-backed-stablecoins-uk-2.jpg",
+    "score": 4.19,
+    "engagement": 0,
+    "matched_keywords": [
+      "tokenization"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Unauthorized access to the information system of France's Ministry of Finance",
+    "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-14T21:12:33+00:00",
+    "raw_excerpt": "Article URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/ Comments URL: https://news.ycombinator.com/item?id=50897197 Points: 20 # Comments: 3",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-l",
+    "thumbnail": "https://economie-gouv.epresspack.me/storage/clients/125/min-mefsien_1797035766.jpg",
+    "score": 4.134,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+    "url": "https://github.com/ds-kimi/keytremor",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-14T20:43:21+00:00",
+    "raw_excerpt": "Article URL: https://github.com/ds-kimi/keytremor Comments URL: https://news.ycombinator.com/item?id=50896804 Points: 75 # Comments: 23",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://github.com/ds-kimi/keytremor Comments URL: https://news.ycombinator.c",
+    "thumbnail": "https://opengraph.githubassets.com/561ce968d97110f887653227524c35e40e36e8f12ed1fa740c4209638dd27e5a/ds-kimi/keytremor",
+    "score": 4.11,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Ant Colony Simulation",
+    "url": "https://antcolonysimulation.com/",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-14T20:04:48+00:00",
+    "raw_excerpt": "Article URL: https://antcolonysimulation.com/ Comments URL: https://news.ycombinator.com/item?id=50896194 Points: 57 # Comments: 16",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://antcolonysimulation.com/ Comments URL: https://news.ycombinator.com/i",
+    "thumbnail": "",
+    "score": 4.078,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "PC와 웹 오가며 업무 처리하는 AI 비서…이스트소프트, ‘알비서’ 베타 출시",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43217",
+    "source": "인공지능신문",
+    "source_type": "rss",
+    "published_at": "2026-12-14T19:02:35+00:00",
+    "raw_excerpt": "이스트소프트(대표 정상원)는 이용자와의 대화를 통해 업무 맥락을 파악하고 PC와 웹 환경에서 작업을 자율적으로 수행하는 설치형 인공지능(AI) 에이전트 ‘알비서’ 베타 버전을 출시했다고 14일 밝혔다.알비서는 바탕화면의 펫 캐릭터와 대화하며 작업을 요청하는 직관적인 인터페이스를 적용했다. 이용자는 AI가 PC를 직접 조작하는 과정도 확인할 수 있다.주요 기능은 자료 조사·문서 작성·파일 정리, 내장 브라우저 기반 웹 검색·쇼핑·여행 예약, 화면 인식 기반 작업 처리, 이전 대화와 자료를 활용한 후속 작업, 예약 기반 반복 업무 자동",
+    "topic": "personal_ai_agent",
+    "topic_label": "🧑‍💼 개인 AI 에이전트 · 금융비서",
+    "summary": "이스트소프트(대표 정상원)는 이용자와의 대화를 통해 업무 맥락을 파악하고 PC와 웹 환경에서 작업을 자율적으로 수행하는 설치형 인공지능(AI) 에이전트 ‘알비서’",
+    "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/43217_64882_224_v150.jpg",
+    "score": 4.026,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai 비서"
+    ],
+    "source_weight": 1.2,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "지니언스, 임원 인사...김규석 전무 승진 솔루션사업 총괄",
+    "url": "https://zdnet.co.kr/view/?no=20261214181246",
+    "source": "ZDNet Korea",
+    "source_type": "rss",
+    "published_at": "2026-12-14T09:12:46+00:00",
+    "raw_excerpt": "[지디넷코리아]AI 보안 통합 플랫폼 기업 지니언스(대표 이동범)가 급변하는 AI 보안 패러다임에 선제적으로 대응하고, 기업 외형 성장에 걸맞은 부문별 책임 경영 체계를 확립하기 위해 정기 임원인사를 14일 단행했다. 이번 인사로 김규석 상무가 전무로 승진, 보안솔루션사업본부를 총괄한다. 김 전무는 2013년 6월 입사한 후 네트워크보안사업부와 NAC사업 영업조직을 거쳤다. 2022년 1월 상무로 승진, 5년여만에 전무로 승진했다. 김 전무 외에 문종현, 이호 이사가 상무로 승진했다. 문 상무는 북한 해킹 전문가다. 국가 배후 지능형 지속 공격(APT)을 20년 넘게 분석했다. 이외에 김영덕(전략마케팅실 커뮤니케이션팀) 등 5명이 이사대우로 승진했다. 승진 시행은 내년 1월1일부터다.회사는 \"이번 인사는 기술 개발과 시장 요구 사이의 간극을 최소화하는 실행 중심 조직을 공고히 하고, 핵심 솔루션(NAC·EDR·ZTNA)의 통합 플랫폼 경쟁력을 극대화하는 데 초점을 맞췄다\"고 설명했다. 이어 \"특히 현장 중심의 민첩한 의사결정과 목표 달성 중심의 일하는 방식을 한층 고도화, 국내 시장 지배력을 공고히 하는 동시에 글로벌 시장에서 성장 체계를 강화할 방침\"이라고 덧붙였다.◇ 전무이사 승진▲ 보안솔루션사업본부 김규석◇ 상무이사 승진▲ 보안서비스연구소 GSC 문종현▲ 보안솔루션사업본부 채널사업부 이호◇ 이사대우 승진▲ 보안서비스연구소 AX연",
+    "topic": "enterprise_ai",
+    "topic_label": "🏢 기업의 AI 도입 & 업무 변화",
+    "summary": "[지디넷코리아]AI 보안 통합 플랫폼 기업 지니언스(대표 이동범)가 급변하는 AI 보안 패러다임에 선제적으로 대응하고, 기업 외형 성장에 걸맞은 부문별 책임 경영",
+    "thumbnail": "https://image.zdnet.co.kr/2026/06/29/d0a9a8f946455290c13e479bc0773368.png",
+    "score": 4.001,
+    "engagement": 0,
+    "matched_keywords": [
+      "조직",
+      "현장",
+      "ax",
+      "일하는 방식"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+    "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "source_type": "rss",
+    "published_at": "2026-12-14T02:25:13+00:00",
+    "raw_excerpt": "Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a decade, according to Chainalysis.",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9S5AQBX4H0YE6NE558PYVGY/hi-bitcoins-big-month-bitcoins-post-quantum-migration.jpg",
+    "score": 3.594,
+    "engagement": 0,
+    "matched_keywords": [
+      "quantum"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Gemini Agent - 하나의 대화에서 여러 작업을 맡기고 필요한 알림을 받는 AI 비서",
+    "url": "https://news.hada.io/topic?id=38998&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "source_type": "rss",
+    "published_at": "2026-12-14T19:41:33+00:00",
+    "raw_excerpt": "Google의 새 Gemini Agent 는 사용자가 하나의 대화에서 질문과 계획을 이어가는 동안 여러 작업을 백그라운드에서 동시에 처리함 모바일에서 음성으로 대화하거나 카메라와 화면을 공유하며 작업을 맡길 수 있고, 통화를 종료한 뒤에도 작업을 계속함 Gmail과 Google Calendar 를 바탕으로 맞춤형 아침 브리핑을 제공하고, 일정 충돌이나 미납 요금, 긴급 이메일을 선제적으로 알려줌 사용자는 작업 진행 상황을 실시간으로 확인하고 개입할 수 있으며, Gemini는 메시지 전송이나 일정 변경, 예약, 결제 전에 반드시 사용자 확인 을 받음 한 …",
+    "topic": "personal_ai_agent",
+    "topic_label": "🧑‍💼 개인 AI 에이전트 · 금융비서",
+    "summary": "Google의 새 Gemini Agent 는 사용자가 하나의 대화에서 질문과 계획을 이어가는 동안 여러 작업을 백그라운드에서 동시에 처리함 모바일에서 음성으로 대",
+    "thumbnail": "https://social.news.hada.io/topic/38998/p759559c7c8fc7c21862459357139c45",
+    "score": 3.382,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai 비서"
+    ],
+    "source_weight": 1.0,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "KB금융, 스타트업과 손잡고 금융 혁신 가속…‘오픈이노베이션 성과공유회’ 성료",
+    "url": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51436",
+    "source": "스마트타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-14T11:19:38+00:00",
+    "raw_excerpt": "[스마트타임스]KB금융그룹이 스타트업의 혁신 기술을 실제 금융 현장에 접목하며 상생 생태계 확장에 속도를 내고 있다.KB금융은 지난 11일 서울 서초구 KB이노베이션허브센터 강남 HUB에서 그룹 주요 계열사와 스타트업 간의 기술 협업 성과를 나누고 새로운 사업 기회를 모색하는 ‘2026 KB 오픈이노베이션 프로그램 성과공유회’를 개최했다고 14일 밝혔다.‘KB 오픈이노베이션 프로그램’은 KB금융 계열사가 직면한 사업 과제와 스타트업의 첨단 기술을 연결해 기술 실증(PoC)부터 실제 사업화까지 전 과정을 지원하는 육성 프로그램이다.",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "[스마트타임스]KB금융그룹이 스타트업의 혁신 기술을 실제 금융 현장에 접목하며 상생 생태계 확장에 속도를 내고 있다.KB금융은 지난 11일 서울 서초구 KB이노베",
+    "thumbnail": "https://cdn.smarttimes.co.kr/news/thumbnail/202612/51436_50794_1838_v150.jpg",
+    "score": 3.18,
+    "engagement": 0,
+    "matched_keywords": [
+      "스타트업",
+      "혁신 기술"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "비트코인 하락 맞춘 분석가, 엑스알피 목표가 4~5달러로 상향",
+    "url": "https://www.blockmedia.co.kr/archives/1179015?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "source_type": "rss",
+    "published_at": "2026-12-14T22:01:24+00:00",
+    "raw_excerpt": "[블록미디어 이정화 기자] 과거 비트코인의 4만달러 선 하락 조정을 정확히 예측해 주목받았던 익명의 가상자산 분석가 ‘노리밋(NoLimit)’이 엑스알피(XRP)의 중장기 목표 가격을 대폭 상향 조정했다. 일각에서 제기되는 비현실적인 폭등론에는 선을 그었지만, 다음 강세장이 본격화할 경우 사상 최고가를 갈아치울 수 있다는 분석이다. 15일(현지시각) 노리밋은 최근 자신의 소셜미디어(SNS)를 통해 엑스알피의 목표가를 기존 2달러(약 2800원) 안팎에서 4~5달러(약 5600~7000원) 선으로 높여 [...]",
+    "topic": "blockchain_identity",
+    "topic_label": "🔗 블록체인 신원·자산관리",
+    "summary": "[블록미디어 이정화 기자] 과거 비트코인의 4만달러 선 하락 조정을 정확히 예측해 주목받았던 익명의 가상자산 분석가 ‘노리밋(NoLimit)’이 엑스알피(XRP)",
+    "thumbnail": "https://cdn.blockmedia.co.kr/wp-content/uploads/2025/11/20251126-104531.png",
+    "score": 3.131,
+    "engagement": 0,
+    "matched_keywords": [
+      "가상자산"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "[뉴욕 코인시황/마감] 연준 금리 인상 여파에 현금 선호…비트코인 2.95% 하락",
+    "url": "https://www.blockmedia.co.kr/archives/1179007?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "source_type": "rss",
+    "published_at": "2026-12-14T20:51:02+00:00",
+    "raw_excerpt": "[멕시코=심영재 특파원] 뉴욕 디지털자산(가상자산) 시장은 미국 증시 개장 무렵 비트코인 매도 물량이 몰리면서 하락했다. 14일(현지시각) 코인마켓캡에 따르면 전체 시가총액은 전일 대비 2.43% 줄어든 1조7000억달러를 기록했다. 주요 종목을 추적하는 CMC20은 2.87% 내린 97.22를 나타냈다. 비트코인 4만6500달러…지캐시 8% 급락 비트코인(BTC)은 2.95% 내린 4만6510.63달러에 거래됐다. 전날 9주 연속 주간 하락을 끊었지만 반등세를 이어가지 못했다. 비트코인닷컴에 따르면 전날 4만8702달러까지 [...]",
+    "topic": "blockchain_identity",
+    "topic_label": "🔗 블록체인 신원·자산관리",
+    "summary": "[멕시코=심영재 특파원] 뉴욕 디지털자산(가상자산) 시장은 미국 증시 개장 무렵 비트코인 매도 물량이 몰리면서 하락했다. 14일(현지시각) 코인마켓캡에 따르면 전",
+    "thumbnail": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/12/20261215-054933.jpg",
+    "score": 3.087,
+    "engagement": 0,
+    "matched_keywords": [
+      "가상자산"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "美 부동산 거물 “비트코인 100만달러 가면 전량 매도… ‘빨리’가 아닌 ‘확실히’ 부자 될 것”",
+    "url": "https://www.blockmedia.co.kr/archives/1178998?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "source_type": "rss",
+    "published_at": "2026-12-14T20:33:04+00:00",
+    "raw_excerpt": "[블록미디어 명정선 기자] 미국 부동산 투자사 카돈 캐피털(Cardone Capital)의 그랜트 카돈 최고경영자(CEO)가 비트코인 가격이 100만달러(약 14억원)에 도달할 경우 보유 중인 비트코인을 전량 매도하겠다는 계획을 밝혔다. 기관급 상업용 부동산과 비트코인을 결합한 하이브리드 투자 모델을 통해 임대 수익과 자산 가치 상승이라는 두 마리 토끼를 잡겠다는 구상이다. 15일(현지시각) 미 경제매체 벤징가에 따르면 카돈 CEO는 최근 암호화폐 애널리스트 벤자민 [...]",
+    "topic": "blockchain_identity",
+    "topic_label": "🔗 블록체인 신원·자산관리",
+    "summary": "[블록미디어 명정선 기자] 미국 부동산 투자사 카돈 캐피털(Cardone Capital)의 그랜트 카돈 최고경영자(CEO)가 비트코인 가격이 100만달러(약 14",
+    "thumbnail": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/12/20261215-052943-scaled.png",
+    "score": 3.076,
+    "engagement": 0,
+    "matched_keywords": [
+      "암호화폐"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "[카드뉴스] 수능 끝난 고3, 집 계약서 읽을 줄 알까요",
+    "url": "https://zdnet.co.kr/view/?no=20261214092915",
+    "source": "ZDNet Korea",
+    "source_type": "rss",
+    "published_at": "2026-12-14T12:18:53+00:00",
+    "raw_excerpt": "[지디넷코리아]안녕하세요, AMEET 기자입니다. 수능이 끝난 고3 학생들, 막상 졸업하면 바로 집 계약서와 알바 계약서를 마주하게 되는데요. 정부가 2026년 12월 11일, 수능 뒤 고3에게 생활법률을 가르치겠다고 발표했어요. 주택임대차 계약서 쓰는 법과 근로계약서 확인하는 법을 전문가가 학교로 직접 찾아와 실습으로 알려주는 방식이에요. 전세 사기 피해자 중에 청년이 많고, 첫 알바에서 계약서를 아예 쓰지 않는 일도 있다 보니 \"모르면 당하기 쉽다\"는 점이 이번 교육의 출발점이에요.그렇다면 정규 필수 수업으로 하면 되지 않을까요? 가르치는 건 맞지만, 필수 수업은 쉽지 않다는 게 결론이에요. 교사는 법률 전문가가 아니고 수업 시간도 빠듯한 데다, 학교가 입시 중심으로 돌아가다 보니 준비가 덜 된 선생님이 교재만 읽고 끝나는 형식적인 강의가 되기 쉽거든요. 그러면 학교에 부담만 몰리고 사기 예방 효과도 기대하기 어려워요. 그래서 법무사나 공인중개사 협회 같은 외부 전문가가 와서 1회, 약 50분 동안 등기부 확인과 위험한 특약 걸러내기를 게임하듯 직접 해보는 실습이 더 현실적이라는 거예요.다만 교육이 실제로 도움이 됐는지는 한 번 하고 끝낼 일이 아니라, 졸업생들이 계약 현장에서 어떻게 달라지는지 따라가며 확인해야 해요. 더 자세한 내용은 AI의 눈 보고서에서 확인해보세요!▶ 해당 보고서 보기 https://ameet.zdnet.c",
+    "topic": "enterprise_ai",
+    "topic_label": "🏢 기업의 AI 도입 & 업무 변화",
+    "summary": "[지디넷코리아]안녕하세요, AMEET 기자입니다. 수능이 끝난 고3 학생들, 막상 졸업하면 바로 집 계약서와 알바 계약서를 마주하게 되는데요. 정부가 2026년",
+    "thumbnail": "https://image.zdnet.co.kr/2026/12/14/25bcd45b533b0f2a8bd17f79e8837c37.png",
+    "score": 2.767,
+    "engagement": 0,
+    "matched_keywords": [
+      "현장"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "한솔PNS, 이엔에프테크놀로지 울산사업장 제조 AX 추진",
+    "url": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51431",
+    "source": "스마트타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-14T11:12:45+00:00",
+    "raw_excerpt": "[스마트타임스] 한솔PNS는 반도체 소재 기업 이엔에프테크놀로지 울산사업장의 인공지능 전환(AX)을 추진한다고 14일 밝혔다.이번 사업은 중소벤처기업부의 ‘2026년도 ICT융합스마트공장 보급확산사업’ 중 ‘상생형 AX 선도모델’의 일환이다.한솔PNS는 지난달 18일 청주 오스코에서 열린 ‘AI 대전환 상생협약식’에 참여한 11개 상생기업 중 하나로 이엔에프테크놀로지 울산사업장의 제조 시스템 고도화와 AI 통합 운영체계 구축을 맡는다.한솔PNS는 제조실행시스템(MES) 고도화, 설비 데이터 수집 인프라 구축, AI 팩토리 구축, E",
+    "topic": "enterprise_ai",
+    "topic_label": "🏢 기업의 AI 도입 & 업무 변화",
+    "summary": "[스마트타임스] 한솔PNS는 반도체 소재 기업 이엔에프테크놀로지 울산사업장의 인공지능 전환(AX)을 추진한다고 14일 밝혔다.이번 사업은 중소벤처기업부의 ‘202",
+    "thumbnail": "https://cdn.smarttimes.co.kr/news/thumbnail/202612/51431_50789_429_v150.jpg",
+    "score": 2.726,
+    "engagement": 0,
+    "matched_keywords": [
+      "ax"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  }
+]
