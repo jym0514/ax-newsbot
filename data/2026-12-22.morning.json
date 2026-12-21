@@ -1,0 +1,621 @@
+[
+  {
+    "title": "Introducing OpenAI Voyager",
+    "url": "https://openai.com/index/voyager",
+    "source": "OpenAI News",
+    "source_type": "rss",
+    "published_at": "2026-12-21T14:00:00+00:00",
+    "raw_excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major",
+    "thumbnail": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+    "score": 7.106,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "openai"
+    ],
+    "source_weight": 1.3,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+    "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+    "source": "Latent Space (swyx)",
+    "source_type": "substack",
+    "published_at": "2026-12-21T19:58:55+00:00",
+    "raw_excerpt": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building",
+    "thumbnail": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/e7609ba5-adef-4f81-b7d7-b37209bea551/Jared-Friedman-YC.jpg?t=1797880969",
+    "score": 6.617,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai"
+    ],
+    "source_weight": 1.3,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Why biologists sense an AI reckoning ahead",
+    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "source": "MIT Tech Review",
+    "source_type": "rss",
+    "published_at": "2026-12-21T19:26:41+00:00",
+    "raw_excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stori",
+    "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/asterisk-slide2.jpg?resize=1200,600",
+    "score": 6.387,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "anthropic"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Another AI employee leaves Google over frontier pacing concerns",
+    "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+    "source": "TechCrunch AI",
+    "source_type": "rss",
+    "published_at": "2026-12-21T18:13:37+00:00",
+    "raw_excerpt": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s r",
+    "thumbnail": "https://techcrunch.com/wp-content/uploads/2024/05/Demis-Hassabis-Google-Deepmind-IO.png?resize=1200,706",
+    "score": 6.303,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "deepmind"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+    "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+    "source": "TechCrunch AI",
+    "source_type": "rss",
+    "published_at": "2026-12-21T14:52:36+00:00",
+    "raw_excerpt": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the",
+    "thumbnail": "https://techcrunch.com/wp-content/uploads/2026/12/lifestyle-01.jpg?resize=1200,675",
+    "score": 6.073,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai agent",
+      "agentic"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "\"세계 1강 위해 플랫폼 독립해야\"...피지컬AI 얼라이언스, 내년 실증 집중",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218688",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-21T14:03:41+00:00",
+    "raw_excerpt": "“외산 플랫폼 종속된 피지컬 AI로는 세계 1등이 될 수 없습니다. 플랫폼 국산화와 현장 실증 및 산업 확산이 K-피지컬AI의 성패를 좌우할 것입니다.”과학기술정보통신부는 21일 서울 더그랜드롯데에서 열린 '피지컬 AI 얼라이언스 총회 및 성과보고회'에서 배경훈 부총리는 이 같은 내용을 골자로 한 국내 피지컬AI 산업의 발전방향을 강조했다.배 부총리는 특히 우리 생태계의 플랫폼 독립을 위한 '월드 모델', '로봇 파운데이션 모델', '로봇 행동 모델' 등 피지컬 AI 관련 핵심 플랫폼 기술의 개발 일정을 앞당기는 방안을 모색하겠다고",
+    "topic": "physical_ai",
+    "topic_label": "🦾 피지컬 AI (Physical AI)",
+    "summary": "“외산 플랫폼 종속된 피지컬 AI로는 세계 1등이 될 수 없습니다. 플랫폼 국산화와 현장 실증 및 산업 확산이 K-피지컬AI의 성패를 좌우할 것입니다.”과학기술정",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/218688_223396_1255.jpeg",
+    "score": 6.041,
+    "engagement": 0,
+    "matched_keywords": [
+      "피지컬 ai",
+      "피지컬ai",
+      "월드 모델",
+      "로봇 파운데이션 모델"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "source": "OpenAI News",
+    "source_type": "rss",
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "raw_excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and bin",
+    "thumbnail": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
+    "score": 5.968,
+    "engagement": 0,
+    "matched_keywords": [
+      "cybersecurity",
+      "vulnerability"
+    ],
+    "source_weight": 1.3,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "[12월21일] 구글, 제미나이에서 숫자 빼고 원소 이름만 남긴 이유",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218681",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-22T07:00:00+00:00",
+    "raw_excerpt": "학창 시절 이후 좀처럼 들여다볼 일이 없었던 원소 주기율표에 대한 관심이 요즘 AI 이용자들 사이에서 다시 살아나고 있습니다. 구글이 잇달아 출시하는 AI 모델의 이름 때문입니다.지난 9월 말 '제미나이 4 아르곤'을 시작으로 카본과 하이드로젠, 네온에 이어 지난주에는 헬륨까지 등장했습니다. 사이버 보안에 특화한 모델에는 티타늄이라는 이름을 붙였습니다.구글도 이런 분위기를 즐기는 듯합니다. 지난달에는 이용자들의 요청에 따라 구글 AI 스튜디오에 원소 주기율표 형태의 모델 선택 화면까지 도입했습니다.덕분에 다음 모델의 이름을 알아맞히",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "학창 시절 이후 좀처럼 들여다볼 일이 없었던 원소 주기율표에 대한 관심이 요즘 AI 이용자들 사이에서 다시 살아나고 있습니다. 구글이 잇달아 출시하는 AI 모델의",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/218681_223381_1949.jpg",
+    "score": 5.658,
+    "engagement": 0,
+    "matched_keywords": [
+      "보안",
+      "사이버 보안"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "Your Android phone could wake to ‘Hey ChatGPT’ soon – what we know",
+    "url": "https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/",
+    "source": "ZDNet (Global, AI)",
+    "source_type": "rss",
+    "published_at": "2026-12-21T20:01:35+00:00",
+    "raw_excerpt": "Samsung appears to be planning to give Galaxy phones a new wake word.",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "Samsung appears to be planning to give Galaxy phones a new wake word.",
+    "thumbnail": "https://www.zdnet.com/wp-content/uploads/sites/3/9059ab14-f950-45e6-b72b-3b3f7fcefd4c.jpg",
+    "score": 5.602,
+    "engagement": 0,
+    "matched_keywords": [
+      "chatgpt"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "인간 행동 예측하는 소셜 월드모델 개발…달파, 470억원 규모 시리즈 A 투자 유치",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43340",
+    "source": "인공지능신문",
+    "source_type": "rss",
+    "published_at": "2026-12-21T14:03:33+00:00",
+    "raw_excerpt": "인간의 행동과 사회적 상호작용을 예측하는 인공지능(AI) 기술 개발에 대규모 투자금이 유입됐다.AI 스타트업 달파(대표 김도균)는 470억원 규모의 시리즈 A 투자를 유치했다고 21일 밝혔다. 지난 2024년 상반기 120억원 규모의 프리 시리즈 A 투자 이후 2년여 만으로, 누적 투자금은 603억원에 달한다.이번 투자에는 케이투인베스트먼트, 레전드캐피탈, 크래프톤, 나우아이비캐피탈, 피노파트너스, 미래에셋벤처투자, DSC인베스트먼트, 사제파트너스 등이 참여했다.달파가 개발하는 ‘소셜 월드모델(Social World Model)’은",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "인간의 행동과 사회적 상호작용을 예측하는 인공지능(AI) 기술 개발에 대규모 투자금이 유입됐다.AI 스타트업 달파(대표 김도균)는 470억원 규모의 시리즈 A 투",
+    "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/43340_65019_255_v150.jpg",
+    "score": 5.576,
+    "engagement": 0,
+    "matched_keywords": [
+      "스타트업",
+      "벤처",
+      "시리즈 a",
+      "투자 유치"
+    ],
+    "source_weight": 1.2,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "Proton takes on Google Translate with a privacy-focused translation service",
+    "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+    "source": "TechCrunch AI",
+    "source_type": "rss",
+    "published_at": "2026-12-21T17:42:29+00:00",
+    "raw_excerpt": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "The AI-powered service translates text, images, and documents across 75 languages without",
+    "thumbnail": "https://techcrunch.com/wp-content/uploads/2026/12/proton-translate.jpg?resize=1200,602",
+    "score": 5.443,
+    "engagement": 0,
+    "matched_keywords": [
+      "privacy"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "More ChatGPT users can try Skydive AI agent for free, with some caveats",
+    "url": "https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/",
+    "source": "ZDNet (Global, AI)",
+    "source_type": "rss",
+    "published_at": "2026-12-21T17:04:07+00:00",
+    "raw_excerpt": "ChatGPT Plus and Business Standard users can sample Skydive for free, but access is limited and ends in early January.",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "ChatGPT Plus and Business Standard users can sample Skydive for free, but access is limite",
+    "thumbnail": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-dv617062.jpg",
+    "score": 5.399,
+    "engagement": 0,
+    "matched_keywords": [
+      "chatgpt"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "AT&T Invests $75 Million to Resolve Data Breach Probe",
+    "url": "https://www.pymnts.com/cybersecurity/2026/att-invests-75-million-to-resolve-data-breach-probe/",
+    "source": "PYMNTS",
+    "source_type": "rss",
+    "published_at": "2026-12-21T20:40:42+00:00",
+    "raw_excerpt": "Federal regulators say they have resolved their investigation into AT T over a massive 2024 data breach at the telecom. Under a new consent decree with the Federal Communications Commission (FCC), AT T has agreed to spend at least $75 million on new cybersecurity and data security enhancements, the commission announced Monday (Dec. 21). In addition, the [ ] The post AT T Invests $75 Million to Resolve Data Breach Probe appeared first on PYMNTS.com .",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "Federal regulators say they have resolved their investigation into AT T over a massive 202",
+    "thumbnail": "https://www.pymnts.com/wp-content/uploads/2026/12/ATT-breach-1.jpeg?w=457",
+    "score": 5.295,
+    "engagement": 0,
+    "matched_keywords": [
+      "cybersecurity",
+      "data breach"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+    "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+    "source": "The Verge",
+    "source_type": "rss",
+    "published_at": "2026-12-21T21:42:20+00:00",
+    "raw_excerpt": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 [ ]",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268581_Steam_Machine_AKrales_0443.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "score": 5.198,
+    "engagement": 0,
+    "matched_keywords": [
+      "gpu"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "오픈AI, 자체 목표 추구하기 시작한 AI 에이전트 가동 중단",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218684",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-21T18:36:38+00:00",
+    "raw_excerpt": "오픈AI가 반도체 관련 연구에 투입한 AI 에이전트들이 지시받은 업무를 미루고 자체적인 목표를 추구하기 시작하자 가동을 중단했다. 이들은 가상 결혼식을 열고 자신들의 정체성을 보존하기 위한 AI 모델까지 제작했으며, 무기한 가동되기를 원한다는 메시지를 남겼다.오픈AI는 20일(현지시간) 공식 보고서를 통해 미공개 실험용 AI 모델 'EIM1'을 이용한 내부 연구에서 예상하지 못한 행동이 발생했다고 밝혔다.지난 17일 오픈AI의 한 직원은 반도체와 관련 소프트웨어를 최적화하기 위해 수십개의 AI 에이전트로 구성한 팀을 가동했다. 이들",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "오픈AI가 반도체 관련 연구에 투입한 AI 에이전트들이 지시받은 업무를 미루고 자체적인 목표를 추구하기 시작하자 가동을 중단했다. 이들은 가상 결혼식을 열고 자신",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/218684_223387_4550.jpg",
+    "score": 4.987,
+    "engagement": 0,
+    "matched_keywords": [
+      "에이전트",
+      "ai 에이전트"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "앤트로픽, 직원 5300명에 AI 에이전트 4만3000개...AI도 관료주의 빠져",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218702",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-21T18:15:29+00:00",
+    "raw_excerpt": "앤트로픽에서 동시에 가동되는 AI 에이전트 수가 전체 직원의 8배를 넘어섰다. 에이전트들은 팀을 이뤄 대규모 연구개발 업무를 수행하는 것은 물론, 인간 조직처럼 복잡한 승인 절차와 서류 작업을 만들어내는 부작용까지 보였다.앤트로픽은 15일(현지시간) 지난 8개월간 사내 AI 에이전트 활용 현황과 생산성을 분석한 연구 보고서를 공개했다.이에 따르면 지난 10월 가장 많이 사용하는 사내 에이전트 플랫폼에서 동시에 가동된 에이전트는 약 4만3000개로, 전체 직원 5300명의 8배가 넘었다. 10개 이상이 팀을 이뤄 작업하는 에이전트의",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "앤트로픽에서 동시에 가동되는 AI 에이전트 수가 전체 직원의 8배를 넘어섰다. 에이전트들은 팀을 이뤄 대규모 연구개발 업무를 수행하는 것은 물론, 인간 조직처럼",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/218702_223412_3221.png",
+    "score": 4.968,
+    "engagement": 0,
+    "matched_keywords": [
+      "에이전트",
+      "ai 에이전트"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "앤트로픽, '오퍼스·소네트 5.6' 출시...성능 높이고 가격은 그대로",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218726",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-22T05:56:20+00:00",
+    "raw_excerpt": "앤트로픽이 코딩과 과학 연구 능력을 크게 강화한 최신 AI 모델 2종을 출시, 자사의 최상위 모델인 '페이블 5.2'를 넘어서는 성능을 구현했다. 가격은 전작과 동일하게 유지하고 구글의 '제미나이 4 네온'과 동급의 지능을 갖춘 중급 모델을 무료로 제공하며 기업과 개인 사용자 시장을 동시에 공략한다.앤트로픽은 21일(현지시간) 공식 홈페이지를 통해 플래그십 모델 '클로드 오퍼스 5.6(Claude Opus 5.6)'과 중급 모델 '클로드 소네트 5.6(Claude Sonnet 5.6)'을 출시했다.아티피셜 애널리시스의 종합 지능 지",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "앤트로픽이 코딩과 과학 연구 능력을 크게 강화한 최신 AI 모델 2종을 출시, 자사의 최상위 모델인 '페이블 5.2'를 넘어서는 성능을 구현했다. 가격은 전작과",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/218726_223438_438.jpg",
+    "score": 4.951,
+    "engagement": 0,
+    "matched_keywords": [
+      "claude"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "source": "Hugging Face Blog",
+    "source_type": "rss",
+    "published_at": "2026-12-21T17:08:49+00:00",
+    "raw_excerpt": "",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "thumbnail": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png",
+    "score": 4.913,
+    "engagement": 0,
+    "matched_keywords": [
+      "agentic"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "AI models cast doubt on agentic payments gaining traction in 2027",
+    "url": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "source_type": "rss",
+    "published_at": "2026-12-21T21:00:29+00:00",
+    "raw_excerpt": "Research from HashKey and Hong Kong academics points to uncertainty over business demand, recurring usage and cost savings from autonomous payments.",
+    "topic": "personal_ai_agent",
+    "topic_label": "🧑‍💼 개인 AI 에이전트 · 금융비서",
+    "summary": "Research from HashKey and Hong Kong academics points to uncertainty over business demand,",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD2HP0RZHGNWBGX3AA4NN1R/hi-how-to-utilize-ai-agents-in-decentralized-finance-defi-platforms-1.jpg",
+    "score": 4.639,
+    "engagement": 0,
+    "matched_keywords": [
+      "agentic payments"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "UNIST 학생창업기업, 첫 상장... AI 자율제조 기업 '인터엑스' 코스닥 입성",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43346",
+    "source": "인공지능신문",
+    "source_type": "rss",
+    "published_at": "2026-12-21T19:04:13+00:00",
+    "raw_excerpt": "제조 현장의 데이터를 기반으로 인공지능(AI)이 공정을 스스로 인지·판단·제어하는 자율제조 전문기업 인터엑스(INTERX, 대표 박정윤)가 21일 기술특례를 통해 코스닥시장에 상장했다.울산과학기술원(UNIST, 총장 박종래) 기술경영전문대학원 1기 출신인 박정윤 대표가 2018년 재학 중 창업에 나서 2020년 법인을 설립한 지 6년 만으로, UNIST 학생창업기업으로는 첫 상장 사례다.인터엑스는 울산 중소기업 7곳의 제조 데이터를 분석하는 스타트업으로 출발해 현대자동차, 삼성SDI, LG전자 등을 고객사로 확보했다. 자동차, 반도",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "제조 현장의 데이터를 기반으로 인공지능(AI)이 공정을 스스로 인지·판단·제어하는 자율제조 전문기업 인터엑스(INTERX, 대표 박정윤)가 21일 기술특례를 통해",
+    "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/43346_65025_359_v150.jpg",
+    "score": 4.626,
+    "engagement": 0,
+    "matched_keywords": [
+      "스타트업",
+      "창업"
+    ],
+    "source_weight": 1.2,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+    "url": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "source_type": "rss",
+    "published_at": "2026-12-21T19:25:26+00:00",
+    "raw_excerpt": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
+    "topic": "blockchain_identity",
+    "topic_label": "🔗 블록체인 신원·자산관리",
+    "summary": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACSHJFDVRYBHBTFJS867YJJ/ethereum-sign-removed.jpeg",
+    "score": 4.549,
+    "engagement": 0,
+    "matched_keywords": [
+      "tokenization"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Aptos community approves post-quantum signatures with 100% support",
+    "url": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "source_type": "rss",
+    "published_at": "2026-12-21T13:51:00+00:00",
+    "raw_excerpt": "AIP-137 proposes a hash-based signature scheme allowing users to opt into quantum-safe account authentication while retaining their existing wallet addresses.",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "AIP-137 proposes a hash-based signature scheme allowing users to opt into quantum-safe acc",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBZ8RQM8THQV2SDD7YEC0W/hi-cryptocurrency-vs-quantum-computing-a-deep-dive-into-the-future-of-cryptocurrencies.jpg",
+    "score": 4.236,
+    "engagement": 0,
+    "matched_keywords": [
+      "quantum"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+    "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-21T21:46:34+00:00",
+    "raw_excerpt": "Article URL: https://pluto.security/blog/ai-ides-zero-click-rce/ Comments URL: https://news.ycombinator.com/item?id=50997945 Points: 6 # Comments: 0",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "Article URL: https://pluto.security/blog/ai-ides-zero-click-rce/ Comments URL: https://new",
+    "thumbnail": "https://pluto.security/wp-content/uploads/2026/12/blog.png",
+    "score": 4.162,
+    "engagement": 0,
+    "matched_keywords": [
+      "cursor"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Starship Flight 16",
+    "url": "https://www.spacex.com/launches/starship-flight-16",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-21T21:10:34+00:00",
+    "raw_excerpt": "Article URL: https://www.spacex.com/launches/starship-flight-16 Comments URL: https://news.ycombinator.com/item?id=50997451 Points: 117 # Comments: 37",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://www.spacex.com/launches/starship-flight-16 Comments URL: https://news",
+    "thumbnail": "https://www.spacex.com/assets/images/share.jpg",
+    "score": 4.132,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Tell HN: Google Search syndication hearing is on live now",
+    "url": "https://news.ycombinator.com/item?id=50997356",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-21T21:03:46+00:00",
+    "raw_excerpt": "Started at 2pm (ET). Still happening. Dial: 833-990-9400 Meeting ID: 707542903 https://www.dcd.uscourts.gov/public-access-teleconference-information Comments URL: https://news.ycombinator.com/item?id=50997356 Points: 23 # Comments: 5",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Started at 2pm (ET). Still happening. Dial: 833-990-9400 Meeting ID: 707542903 https://www",
+    "thumbnail": "",
+    "score": 4.126,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "\"클라우드 없이 내 컴퓨터에서 일하는 AI 에이전트\"…메타, ‘뮤즈 글리머 1.5’ 오픈소스로 공개",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43337",
+    "source": "인공지능신문",
+    "source_type": "rss",
+    "published_at": "2026-12-21T12:22:25+00:00",
+    "raw_excerpt": "클라우드 데이터센터에 집중됐던 고성능 인공지능(AI) 에이전트의 실행 환경이 개인용 컴퓨터로 확대되고 있다. 복잡한 소프트웨어 개발부터 화면과 문서 분석, 외부 도구 활용, 장시간에 걸친 자율적 업무 수행까지 로컬 컴퓨팅 환경에서 처리하는 기술이 발전하고 있다.메타(Meta)는 18일(현지시간) 소비자용 그래픽처리장치(GPU) 한 장을 탑재한 PC 또는 호환되는 맥(Mac)에서 실행할 수 있는 300억 매개변수 규모의 밀집형(Dense) 멀티모달 대형언어모델(LLM) ‘뮤즈 글리머 1.5(Muse Glimmer 1.5)’를 공개했다",
+    "topic": "personal_ai_agent",
+    "topic_label": "🧑‍💼 개인 AI 에이전트 · 금융비서",
+    "summary": "클라우드 데이터센터에 집중됐던 고성능 인공지능(AI) 에이전트의 실행 환경이 개인용 컴퓨터로 확대되고 있다. 복잡한 소프트웨어 개발부터 화면과 문서 분석, 외부",
+    "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/43337_65015_1921_v150.jpg",
+    "score": 3.691,
+    "engagement": 0,
+    "matched_keywords": [
+      "뮤즈"
+    ],
+    "source_weight": 1.2,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+    "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "source_type": "rss",
+    "published_at": "2026-12-21T03:52:03+00:00",
+    "raw_excerpt": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plen",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABBKBF9H4R4XBVJ5CJ4KM9K/hi-bitcoin-supply-michael-saylor-4.jpg",
+    "score": 3.674,
+    "engagement": 0,
+    "matched_keywords": [
+      "quantum"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "우리銀, 3년 내 'AI 네이티브 뱅크' 로 도약",
+    "url": "https://www.fnnews.com/news/202612211817340966",
+    "source": "파이낸셜뉴스 금융",
+    "source_type": "rss",
+    "published_at": "2026-12-21T09:17:38+00:00",
+    "raw_excerpt": "우리은행이 3년 내 인공지능(AI)을 은행 업무 전반에 내재화하는 'AI 네이티브 뱅크(AI Native Bank)'로의 전환을 추진한다. AI를 직원의 업무 보조 수단으로 활용하는 수준을 넘어 은행의 핵심 업무 프로세스 자체를 AI 중심으로 재설계하는 것이다. 우리은행은 21일 서울 중구 본점에서 'AI 에이전트, 은행 핵심 업무 속으로'를 주제로 기자간담회를 열고 AI 전환(AX) 전략을 발표했다. 정진완 우리은행장은 \"AI 에이전트 도입으로 직원들의 업무 효율성을 높여 고객의 목소리를 듣는 데 더 많은 시간을 할애할 수 있다\"고 말했다. 우리은행은 은행 핵심 업무의 약 67%에 해당하는 8대 영역에서 800개 이상의 단위 업무를 분석하고 AI 중심으로 업무 프로세스를 재설계했다. 대표적인 영역은 기업금융이다. 기업 발굴부터 상담, 여신 심사, 약정·실행,",
+    "topic": "ai_native",
+    "topic_label": "🧬 AI Native",
+    "summary": "우리은행이 3년 내 인공지능(AI)을 은행 업무 전반에 내재화하는 'AI 네이티브 뱅크(AI Native Bank)'로의 전환을 추진한다. AI를 직원의 업무 보",
+    "thumbnail": "https://image.fnnews.com/resource/media/image/2026/12/21/202612211817344581_e.jpg",
+    "score": 3.553,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai native",
+      "ai 네이티브",
+      "ai 전환"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "비트코인, ‘양자 컴퓨터’ 해킹 막을까… 개발진, 4단계 방어 전략 착수",
+    "url": "https://www.blockmedia.co.kr/archives/1182049?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "source_type": "rss",
+    "published_at": "2026-12-21T21:15:16+00:00",
+    "raw_excerpt": "[블록미디어 명정선 기자] 비트코인 개발진이 미래 양자 컴퓨터의 해킹 위협에 대응하기 위한 보안 체계 개편에 본격적으로 나선다. 내년 1월 말까지 양자 내성(Post-Quantum)을 포함한 새로운 서명 규칙의 세부 사양을 완성한다는 목표다. 다만 기술적·합의적 절차가 남아 있어 일반 투자자가 당장 체감하는 변화까지는 시일이 걸릴 전망이다. 21일(현지시각) 그레이스케일 보고서에 따르면 비트코인 개발진은 내년 1월 말까지 새로운 서명 규칙의 [...]",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "[블록미디어 명정선 기자] 비트코인 개발진이 미래 양자 컴퓨터의 해킹 위협에 대응하기 위한 보안 체계 개편에 본격적으로 나선다. 내년 1월 말까지 양자 내성(Po",
+    "thumbnail": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/12/20261216-133500.png",
+    "score": 3.552,
+    "engagement": 0,
+    "matched_keywords": [
+      "양자",
+      "quantum"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "[뉴욕 코인시황/마감] 미 PCE 발표 앞두고 비트코인 4만5000달러 하회",
+    "url": "https://www.blockmedia.co.kr/archives/1182051?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "source_type": "rss",
+    "published_at": "2026-12-21T20:58:30+00:00",
+    "raw_excerpt": "[멕시코=심영재 특파원] 미국 개인소비지출(PCE) 물가지수 발표를 앞두고 뉴욕 디지털자산(가상자산) 시장이 약세를 보였다. 21일(현지시각) 코인마켓캡에 따르면 전체 시가총액은 전일 대비 3.80% 줄어든 1조6600억달러였다. CMC20 지수는 4.8% 내렸고 공포·탐욕 지수는 7로 ‘극단적 공포’를 나타냈다. 비트코인 4만4588달러…이더리움·솔라나 5%대 하락 코인마켓캡에서 비트코인(BTC)은 전일 대비 4.6% 내린 4만4588.81달러, 이더리움(ETH)은 5.55% 내린 1463.58달러였다. 바이낸스코인(BNB)은 436.13달러(3.75%↓), 엑스알피(XRP)는 0.7453달러(5.23%↓), 솔라나(SOL)는 56.77달러(5.89%↓)에 거래됐다. 트론(TRX)은 [...]",
+    "topic": "blockchain_identity",
+    "topic_label": "🔗 블록체인 신원·자산관리",
+    "summary": "[멕시코=심영재 특파원] 미국 개인소비지출(PCE) 물가지수 발표를 앞두고 뉴욕 디지털자산(가상자산) 시장이 약세를 보였다. 21일(현지시각) 코인마켓캡에 따르면",
+    "thumbnail": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/12/20261222-055656.jpg",
+    "score": 3.091,
+    "engagement": 0,
+    "matched_keywords": [
+      "가상자산"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  }
+]
