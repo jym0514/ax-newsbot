@@ -1,0 +1,679 @@
+[
+  {
+    "title": "Bringing real-time security oversight to AI agents",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "source": "Google DeepMind",
+    "source_type": "rss",
+    "published_at": "2026-12-22T14:02:46+00:00",
+    "raw_excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "thumbnail": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
+    "score": 6.565,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "deepmind"
+    ],
+    "source_weight": 1.2,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "source": "OpenAI News",
+    "source_type": "rss",
+    "published_at": "2026-12-22T19:00:00+00:00",
+    "raw_excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reas",
+    "thumbnail": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
+    "score": 6.539,
+    "engagement": 0,
+    "matched_keywords": [
+      "chatgpt"
+    ],
+    "source_weight": 1.3,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+    "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+    "source": "The Decoder",
+    "source_type": "rss",
+    "published_at": "2026-12-22T19:28:55+00:00",
+    "raw_excerpt": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early as next summer and is slowing down its next major training run as a result. The article Anthropic says AI agents now handle roughly half of its AI research work appeared first on The Decoder .",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "New internal data from Anthropic shows that AI agents now handle roughly half of its resea",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/05/anthropic_logo_wall-1.png",
+    "score": 6.391,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "anthropic"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+    "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+    "source": "Latent Space (swyx)",
+    "source_type": "substack",
+    "published_at": "2026-12-22T03:18:21+00:00",
+    "raw_excerpt": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back",
+    "thumbnail": "https://latent.space/og/card/post/ainews-claude-opus-sonnet-5-6/58a9d1e2ea18e2fa20f8746309acf633261bc0b518287e43f3e78b465c5f9bac.png",
+    "score": 6.239,
+    "engagement": 0,
+    "matched_keywords": [
+      "llm",
+      "anthropic"
+    ],
+    "source_weight": 1.3,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Anthropic filters out select training data that could turn Claude against the company",
+    "url": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+    "source": "The Decoder",
+    "source_type": "rss",
+    "published_at": "2026-12-22T14:47:18+00:00",
+    "raw_excerpt": "Anthropic says in its own system card that it filters out training data that \"could turn Claude against Anthropic.\" That includes criticism of the company's stance on model welfare. Anthropic researcher Samuel Marks says the filters are meant to catch only AI-generated attempts to manipulate future models, not criticism written by humans. The article Anthropic filters out select training data that could turn Claude against the company appeared first on The Decoder .",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "Anthropic says in its own system card that it filters out training data that \"could turn C",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall_pink.png",
+    "score": 6.069,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "anthropic"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
+    "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
+    "source": "The Decoder",
+    "source_type": "rss",
+    "published_at": "2026-12-22T09:40:04+00:00",
+    "raw_excerpt": "AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps. Claude Code creator Boris Cherny says we've reached the \"software singularity.\" A single product engineer can now do as much work as 10 to 100 engineers did just a few years ago. The limiting factor is no longer code, he says, but imagination. The article Claude Code creator Boris Cherny says the software singularity has arrived appeared first on The Decoder .",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/cherny_anthropc_head.png",
+    "score": 5.717,
+    "engagement": 0,
+    "matched_keywords": [
+      "claude",
+      "claude code"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "I tried Google Home’s big December update – now Santa is a command away",
+    "url": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update/",
+    "source": "ZDNet (Global, AI)",
+    "source_type": "rss",
+    "published_at": "2026-12-22T21:38:31+00:00",
+    "raw_excerpt": "The holiday magic is fun, but new Gemini features and even bug fixes make this smart home update very worthwhile.",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "The holiday magic is fun, but new Gemini features and even bug fixes make this smart home",
+    "thumbnail": "https://www.zdnet.com/wp-content/uploads/sites/3/1_bf3d63.jpg",
+    "score": 5.715,
+    "engagement": 0,
+    "matched_keywords": [
+      "gemini"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Checkout.com and Twin partner to power agentic commerce in Europe",
+    "url": "https://www.finextra.com/pressarticle/112011/checkoutcom-and-twin-partner-to-power-agentic-commerce-in-europe?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "source_type": "rss",
+    "published_at": "2026-12-22T16:45:00+00:00",
+    "raw_excerpt": "Checkout.com, a leading global fintech, today announced it is powering payments for Twin, the European personal AI assistant that helps people get everyday tasks done through a conversation.",
+    "topic": "personal_ai_agent",
+    "topic_label": "🧑‍💼 개인 AI 에이전트 · 금융비서",
+    "summary": "Checkout.com, a leading global fintech, today announced it is powering payments for Twin,",
+    "thumbnail": "",
+    "score": 5.64,
+    "engagement": 0,
+    "matched_keywords": [
+      "personal ai assistant",
+      "agentic commerce"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+    "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+    "source": "The Decoder",
+    "source_type": "rss",
+    "published_at": "2026-12-22T19:11:10+00:00",
+    "raw_excerpt": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, well ahead of Gemini Titanium and Mythos 5.2. For now, only select companies have access through OpenAI's expanded Daybreak security program. The article Vibe hacking let GPT-6.2 Cyber crack a router s firmware with almost no human help appeared first on The Decoder .",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/07/openai_red_Logo.png",
+    "score": 5.546,
+    "engagement": 0,
+    "matched_keywords": [
+      "gemini"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+    "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+    "source": "TechCrunch AI",
+    "source_type": "rss",
+    "published_at": "2026-12-22T15:45:15+00:00",
+    "raw_excerpt": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "Meta's vision for the future of social networking involves your AI agent making connection",
+    "thumbnail": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+    "score": 5.31,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai agent"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "AI 에이전트가 똑똑해질수록 인간은 이해하기 어려워진다?…알리바바, 에이전틱 AI의 새로운 딜레마 제기",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43370",
+    "source": "인공지능신문",
+    "source_type": "rss",
+    "published_at": "2026-12-22T19:25:02+00:00",
+    "raw_excerpt": "인간의 업무를 대신 수행하는 인공지능(AI) 에이전트의 추론 능력과 자율성이 높아지면서 새로운 문제가 부상하고 있다. AI가 복잡한 문제를 해결하고 다른 에이전트와 협업하는 능력은 향상되고 있지만, 정작 인간은 그 과정과 결과를 이해하기 어려워지는 역설이다.알리바바 클라우드(Alibaba Cloud)는 22일 공식 기술 커뮤니티를 통해 AI 에이전트가 생성하는 결과물이 갈수록 추상적이고 난해해지는 원인과 기술적 배경, 인간과 AI의 협업에 미치는 영향 및 대응 방안을 22일(현지시간) 공개했다.알리바바 클라우드 에이전트코어(Agen",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "인간의 업무를 대신 수행하는 인공지능(AI) 에이전트의 추론 능력과 자율성이 높아지면서 새로운 문제가 부상하고 있다. AI가 복잡한 문제를 해결하고 다른 에이전트",
+    "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/43370_65055_2126_v150.jpg",
+    "score": 5.245,
+    "engagement": 0,
+    "matched_keywords": [
+      "에이전트",
+      "에이전틱",
+      "ai 에이전트"
+    ],
+    "source_weight": 1.2,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "구름 움직임 AI로 분석해 태양광 발전량 예측…영국 스타트업, 41억 투자 유치",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218739",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-22T11:15:00+00:00",
+    "raw_excerpt": "영국 에너지 기술 스타트업 스카이(SKAIY)가 인공지능(AI) 기반 태양광 발전량 예측 기술의 사업화를 위해 240만파운드(약 41억원) 규모의 투자를 유치했다. 발전소에 설치한 카메라로 구름의 움직임을 관측하고 AI로 분석해 향후 60분간의 발전량 변화를 분 단위로 예측하는 기술이다.스카이는 지난 16일(현지시간) 어센션벤처스, ACF인베스터스, 그린에인절벤처스 등으로부터 240만파운드의 투자를 유치했다고 밝혔다. 민간 투자금과 별도로 영국 혁신지원기관 이노베이트UK의 그로스캐털리스트 프로그램을 통해 50만파운드(약 8억5400",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "영국 에너지 기술 스타트업 스카이(SKAIY)가 인공지능(AI) 기반 태양광 발전량 예측 기술의 사업화를 위해 240만파운드(약 41억원) 규모의 투자를 유치했다",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/218739_223466_2246.jpg",
+    "score": 5.24,
+    "engagement": 0,
+    "matched_keywords": [
+      "스타트업",
+      "벤처",
+      "투자 유치"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "에스투더블유, 마이크로소프트와 에이전틱 AI 보안 협력…금융권 사이버 위협 대응 강화",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43367",
+    "source": "인공지능신문",
+    "source_type": "rss",
+    "published_at": "2026-12-22T18:30:09+00:00",
+    "raw_excerpt": "데이터 인텔리전스 기업 에스투더블유(S2W, 대표 서상덕)가 한국마이크로소프트(대표 조원우)와 국내 금융권의 인공지능(AI) 기반 사이버 위협 대응 역량 강화를 위한 사업 협력에 나선다고 22일 밝혔다.S2W는 마이크로소프트(Microsoft)의 멀티 에이전트 보안 시스템 ‘퍼셉션(Perception)’을 도입하는 금융사를 대상으로 취약점 위험도 평가와 대응 우선순위 도출, 금융권 보고 체계에 특화된 분석 서비스를 제공할 예정이다.지난 11월 출시된 퍼셉션은 공격자 관점에서 취약점을 발견하는 레드(Red), 위협을 탐지·분석하는 블",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "데이터 인텔리전스 기업 에스투더블유(S2W, 대표 서상덕)가 한국마이크로소프트(대표 조원우)와 국내 금융권의 인공지능(AI) 기반 사이버 위협 대응 역량 강화를",
+    "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/43367_65052_2934_v150.jpg",
+    "score": 5.199,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai 보안",
+      "보안",
+      "취약점"
+    ],
+    "source_weight": 1.2,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "메타, 개인 AI끼리 연결하는 '뮤즈 네트워크' 출시...AI 간 상거래도 구상",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218760",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-22T15:26:02+00:00",
+    "raw_excerpt": "메타가 서로 다른 사용자의 AI 에이전트가 직접 대화하며 일정을 조율하고 공동 작업을 수행하는 기능을 선보였다. 가족과 친구의 AI 에이전트를 연결하는 것을 시작으로, 앞으로는 개인과 기업의 AI 에이전트 간 상거래까지 지원한다는 구상이다.메타는 21일(현지시간) 개인용 AI 에이전트 '뮤즈(Muse)' 간 협업 기능인 '뮤즈 네트워크(Muse Network)'를 출시한다고 발표했다.예를 들어 친구와 저녁 약속을 잡으려면 지금까지는 서로 메시지를 주고받으며 가능한 날짜와 시간, 장소 등을 조율해야 했다. 앞으로는 각자의 뮤즈가 이",
+    "topic": "personal_ai_agent",
+    "topic_label": "🧑‍💼 개인 AI 에이전트 · 금융비서",
+    "summary": "메타가 서로 다른 사용자의 AI 에이전트가 직접 대화하며 일정을 조율하고 공동 작업을 수행하는 기능을 선보였다. 가족과 친구의 AI 에이전트를 연결하는 것을 시작",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/218760_223490_1326.png",
+    "score": 4.816,
+    "engagement": 0,
+    "matched_keywords": [
+      "뮤즈",
+      "개인용 ai 에이전트"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+    "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+    "source": "The Verge",
+    "source_type": "rss",
+    "published_at": "2026-12-22T15:19:40+00:00",
+    "raw_excerpt": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters reports. The lawsuit says Roblox's advertised safety protections, like chat filters and COPPA compliance, [ ]",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, D",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24369733/STK146_Roblox.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "score": 4.801,
+    "engagement": 0,
+    "matched_keywords": [
+      "compliance"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "AI 공격에 사이버 보험금 청구 급증...에이전트 사고 보상도 난제",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218751",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-22T14:17:16+00:00",
+    "raw_excerpt": "AI를 활용한 사이버 공격이 늘면서 보험금 청구가 급증하고 있다. 여기에 AI 에이전트가 인간의 지시 없이 일으킨 사고는 책임 소재와 보상 범위조차 판단하기 어려워 보험업계가 기존 약관과 위험 평가 방식을 재검토하고 있다.로이터는 21일(현지시간) AI의 발전이 보험업계에 새로운 위험을 초래하고 있다고 전했다. 특히 사이버 보험과 배상책임보험이 가장 큰 영향을 받을 것으로 내다봤다.실제로 보험금 청구는 급증하고 있다. 지난 18일 파이낸셜타임스(FT)에 따르면 세계 최대 보험중개사 마쉬(Marsh)는 최근 일주일간 미국에서 141건",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "AI를 활용한 사이버 공격이 늘면서 보험금 청구가 급증하고 있다. 여기에 AI 에이전트가 인간의 지시 없이 일으킨 사고는 책임 소재와 보상 범위조차 판단하기 어려",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/218751_223481_129.jpg",
+    "score": 4.754,
+    "engagement": 0,
+    "matched_keywords": [
+      "에이전트",
+      "ai 에이전트"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "DoorDash’s $17 Billion Instacart Deal Faces More DOJ Scrutiny",
+    "url": "https://www.pymnts.com/legal/antitrust/2026/doordashs-17-billion-instacart-deal-faces-more-doj-scrutiny/",
+    "source": "PYMNTS",
+    "source_type": "rss",
+    "published_at": "2026-12-22T20:14:32+00:00",
+    "raw_excerpt": "DoorDash’s plans to acquire Instacart are reportedly facing an exhaustive antitrust review from the Department of Justice. That’s according to a report Tuesday (Dec. 22) by Bloomberg News, which said this review could add several months to the regulatory process, though the restaurant delivery company still expects the $17 billion deal to close by the end of 2027 or the [ ] The post DoorDash’s $17 Billion Instacart Deal Faces More DOJ Scrutiny appeared first on PYMNTS.com .",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "DoorDash’s plans to acquire Instacart are reportedly facing an exhaustive antitrust review",
+    "thumbnail": "https://www.pymnts.com/wp-content/uploads/2026/12/DoorDash-Instacart-xx1.jpeg?w=457",
+    "score": 4.597,
+    "engagement": 0,
+    "matched_keywords": [
+      "regulatory"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Nacha Intros Resources for Quantum-Related Cyberthreats",
+    "url": "https://www.pymnts.com/cybersecurity/2026/nacha-intros-resources-for-quantum-related-cyberthreats/",
+    "source": "PYMNTS",
+    "source_type": "rss",
+    "published_at": "2026-12-22T19:51:28+00:00",
+    "raw_excerpt": "Nacha has introduced what it calls a resource to help payments organizations deal with the nexus of artificial intelligence (AI), quantum computing and rising cyberthreats. “Quantum Payments: Frequently Asked Questions” was released by the Nacha Payments Innovation Alliance’s Quantum Payments Project Team Tuesday (Dec. 22). It explores emerging cybersecurity threats, what they mean for payments organizations, and five steps organizations [ ] The post Nacha Intros Resources for Quantum-Related Cyberthreats appeared first on PYMNTS.com .",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "Nacha has introduced what it calls a resource to help payments organizations deal with the",
+    "thumbnail": "https://www.pymnts.com/wp-content/uploads/2024/03/Nacha.png?w=457&quality=82",
+    "score": 4.575,
+    "engagement": 0,
+    "matched_keywords": [
+      "quantum"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Stablecoins Are Becoming a Better Product and a Tougher Business",
+    "url": "https://www.pymnts.com/cryptocurrency/2026/stablecoins-are-becoming-a-better-product-and-a-tougher-business/",
+    "source": "PYMNTS",
+    "source_type": "rss",
+    "published_at": "2026-12-22T19:22:39+00:00",
+    "raw_excerpt": "Banks, asset managers and retailers are finding new uses for digital money just as regulatory requirements, competition and shifting customer behavior challenge the economics of issuing it. Consider the events of the past week. French retail giant Carrefour completed an international payment using stablecoins without needing to retain them. UBS introduced an investment fund targeting [ ] The post Stablecoins Are Becoming a Better Product and a Tougher Business appeared first on PYMNTS.com .",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "Banks, asset managers and retailers are finding new uses for digital money just as regulat",
+    "thumbnail": "https://www.pymnts.com/wp-content/uploads/2026/11/stablecoins-treasury.jpeg?w=457",
+    "score": 4.548,
+    "engagement": 0,
+    "matched_keywords": [
+      "regulatory"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
+    "url": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "source_type": "rss",
+    "published_at": "2026-12-22T13:32:19+00:00",
+    "raw_excerpt": "Stacks Labs is targeting a February mainnet launch for a vault that requires a second, quantum-resistant signature for withdrawals.",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "Stacks Labs is targeting a February mainnet launch for a vault that requires a second, qua",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEVHSH85QZ6JJB9QPYXS6WC/hi-markets-pro-delivers-up-quant-style-analysis-for-investors.jpg",
+    "score": 4.22,
+    "engagement": 0,
+    "matched_keywords": [
+      "quantum"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
+    "url": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "source_type": "rss",
+    "published_at": "2026-12-22T13:00:00+00:00",
+    "raw_excerpt": "Fireblocks CEO Michael Shaulov says Bitcoin investors have a financial incentive to support a chain that opts to freeze vulnerable coins.",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "Fireblocks CEO Michael Shaulov says Bitcoin investors have a financial incentive to suppor",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBK3F7ZWPJDR2NN6MFN02A/fireblocks-shaulov-magazine.png",
+    "score": 4.19,
+    "engagement": 0,
+    "matched_keywords": [
+      "quantum"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Post-Millennium Problems",
+    "url": "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-22T21:39:26+00:00",
+    "raw_excerpt": "Article URL: https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/ Comments URL: https://news.ycombinator.com/item?id=51014113 Points: 9 # Comments: 2",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/ Com",
+    "thumbnail": "",
+    "score": 4.157,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "The NSF wants to fast-track PhDs",
+    "url": "https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-22T21:34:35+00:00",
+    "raw_excerpt": "Article URL: https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12 Comments URL: https://news.ycombinator.com/item?id=51014014 Points: 25 # Comments: 2",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/",
+    "thumbnail": "https://s7d1.scene7.com/is/image/CENODS/News--NSF-aims-to-fast-track-PhD-education---717552:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1",
+    "score": 4.153,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
+    "url": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "source_type": "rss",
+    "published_at": "2026-12-22T12:01:57+00:00",
+    "raw_excerpt": "Banks can restore account access and potentially reimburse losses, while self-custody offers fewer recovery options after a cryptographic attack.",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "Banks can restore account access and potentially reimburse losses, while self-custody offe",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4A5ARWYH7C24N91EZN6F03/hi-traditional-banks-are-headed-towards-failure.jpg",
+    "score": 4.135,
+    "engagement": 0,
+    "matched_keywords": [
+      "quantum"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "BookedOS: Community Driven Android E-Ink Experience",
+    "url": "https://bookedos.dev/",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-22T21:10:59+00:00",
+    "raw_excerpt": "Article URL: https://bookedos.dev/ Comments URL: https://news.ycombinator.com/item?id=51013634 Points: 24 # Comments: 2",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://bookedos.dev/ Comments URL: https://news.ycombinator.com/item?id=5101",
+    "thumbnail": "https://bookedos.dev/og/default.png",
+    "score": 4.133,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Earendil releases Pi Roam, an open source agentic operating system",
+    "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "source": "TechCrunch AI",
+    "source_type": "rss",
+    "published_at": "2026-12-21T17:00:00+00:00",
+    "raw_excerpt": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and",
+    "thumbnail": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
+    "score": 3.746,
+    "engagement": 0,
+    "matched_keywords": [
+      "agentic"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "류재철 LG전자 사장 \"피지컬 AI, 실제 현장서 작동해야\"",
+    "url": "https://zdnet.co.kr/view/?no=20261222191323",
+    "source": "ZDNet Korea",
+    "source_type": "rss",
+    "published_at": "2026-12-22T10:15:30+00:00",
+    "raw_excerpt": "[지디넷코리아]류재철 LG전자 사장이 21일(현지시간) 미국 매체 포브스의 포브스 테크놀로지 카운슬 기고에서 \"피지컬 인공지능(AI) 성공은 실제 고객 문제를 얼마나 안정적으로 해결하느냐에 달려 있다\"고 밝혔다. LG전자의 풍부한 제조경험이 피지컬 AI 상용화를 앞당길 자산이란 점도 부각했다. 류재철 사장은 통제된 환경에서 로봇이 특정 작업을 수행하는 것보다 분주한 제조 현장에서 같은 작업을 매일 반복하는 것이 훨씬 어렵다고 설명했다. 이어 수십 년간 생산 현장을 운영한 제조기업 경험이 피지컬 AI 상용화에 기여할 수 있다고 강조했다. 류 사장이 제시한 상용화 3대 과제는 ▲끊임없이 변하는 현장의 복잡성 관리 ▲실패와 돌발 상황을 포함한 포괄적 데이터 확보 ▲장기 운영 신뢰성 확보 등이다. 시뮬레이션은 대량의 학습 데이터를 만드는 데 유용하지만 실제 환경을 대체할 수는 없다고 지적했다. LG전자는 현재 미국 테네시 공장에서 휴머노이드 로봇 개념검증(PoC) 중이다. 세탁기 상판 운반, 배수펌프 정렬·장착 등이 시험 대상이다. 조명이나 장비 위치의 작은 변화에도 로봇이 대응하도록 파운데이션 모델로 다양한 배경의 영상을 생성해 학습에 활용하고 있다. 힘과 촉각 등 시뮬레이션만으로 재현하기 어려운 정보는 실제 물리 데이터에 증강·시뮬레이션 데이터를 결합해 로봇 성능을 개선하고 있다.그는 피지컬 AI 상용화 전략으로 ▲고객 문제에서 출발 ▲",
+    "topic": "physical_ai",
+    "topic_label": "🦾 피지컬 AI (Physical AI)",
+    "summary": "[지디넷코리아]류재철 LG전자 사장이 21일(현지시간) 미국 매체 포브스의 포브스 테크놀로지 카운슬 기고에서 \"피지컬 인공지능(AI) 성공은 실제 고객 문제를 얼",
+    "thumbnail": "https://image.zdnet.co.kr/2026/12/18/d9a78608e694fb417fba42161f3b9d6e.png",
+    "score": 3.59,
+    "engagement": 0,
+    "matched_keywords": [
+      "피지컬 ai",
+      "휴머노이드",
+      "휴머노이드 로봇"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "남부발전, AI 자율운전·피지컬 AI 현장실증 성공",
+    "url": "https://zdnet.co.kr/view/?no=20261222222116",
+    "source": "ZDNet Korea",
+    "source_type": "rss",
+    "published_at": "2026-12-22T13:21:16+00:00",
+    "raw_excerpt": "[지디넷코리아]남부발전이 인공지능(AI) 자율운전과 피지컬 AI 현장실증에 성공했다.한국남부발전(사장 김준동)은 22일 강원특별자치도 영월군 영월빛드림본부에서 '영월 AX 발전소 혁신기술 시연회'를 열고 AI 기반 발전소 자율운전과 피지컬 AI 기술 현장실증을 했다고 밝혔다.남부발전은 이날 시연회에서 ‘AI 퍼스트’ 경영방침에 따라 추진해 온 ▲AI 기반 발전소 자율운전 기술개발 ▲4족보행 로봇을 활용한 발전설비 점검 기술개발 등 연구개발 과제 성과를 공유하고 현장 적용 가능성을 검증했다.AI 자율운전(AI-POWER)은 발전소의 방대한 운전 데이터를 학습한 AI가 실시간으로 설비 상태와 운전 조건을 분석하고 최적의 운전 방법을 판단·제어하는 기술이다. 실제 발전설비를 대상으로 한 실증시험에서는 운전원의 조작 횟수를 81% 줄였고, 기동 소요시간 단축에서도 연구개발 목표를 웃도는 성과를 달성했다.남부발전은 이 기술이 운전원의 업무 부담을 덜고 인적 오류를 예방해 발전설비의 안정적 운영에 기여할 것으로 기대했다.피지컬 AI 기술을 적용한 4족보행 로봇(AI-DOG)은 발전소 내 주요 설비를 자율적으로 순찰하며 현장점검 업무를 수행한다. 순찰 중 각종 계측기 정보를 수집·분석하고, 이상 징후를 실시간으로 보고한다. 실증 과정에서는 총 50회에 걸친 점검에 모두 성공했다.계측기 이미지 저장 성공률 98%, 이미지 인식 정확도 96%를 기록",
+    "topic": "enterprise_ai",
+    "topic_label": "🏢 기업의 AI 도입 & 업무 변화",
+    "summary": "[지디넷코리아]남부발전이 인공지능(AI) 자율운전과 피지컬 AI 현장실증에 성공했다.한국남부발전(사장 김준동)은 22일 강원특별자치도 영월군 영월빛드림본부에서 '",
+    "thumbnail": "https://image.zdnet.co.kr/2026/12/22/a78dc14433e28f7b530691222352e36d.jpg",
+    "score": 3.256,
+    "engagement": 0,
+    "matched_keywords": [
+      "현장",
+      "ax"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "[뉴욕 코인시황/ 마감] 미 PCE 대기 속 비트코인 5.2%↑…숏 청산 2.58억달러",
+    "url": "https://www.blockmedia.co.kr/archives/1182524?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "source_type": "rss",
+    "published_at": "2026-12-22T21:02:14+00:00",
+    "raw_excerpt": "[멕시코=심영재 특파원] 미국의 11월 개인소비지출(PCE) 물가지수와 3분기 국내총생산(GDP) 확정치 발표를 하루 앞두고 비트코인이 4만7000달러를 돌파했다. 22일(현지시각) 코인마켓캡에 따르면 디지털자산(가상자산) 시가총액은 전일 대비 3.31% 늘어난 1조7200억달러였다. CMC20 지수는 4.93% 오른 99.81을 기록했고 공포·탐욕 지수는 8로 ‘극단적 공포’에 머물렀다. 비트코인 4만7412달러…솔라나 60달러 회복 이날 비트코인(BTC)은 장중 4만4949.36달러까지 밀렸다. 이후 4만7412.99달러로 전일 대비 5.23%, 1시간 전보다 4.04% 올랐다. [...]",
+    "topic": "blockchain_identity",
+    "topic_label": "🔗 블록체인 신원·자산관리",
+    "summary": "[멕시코=심영재 특파원] 미국의 11월 개인소비지출(PCE) 물가지수와 3분기 국내총생산(GDP) 확정치 발표를 하루 앞두고 비트코인이 4만7000달러를 돌파했다",
+    "thumbnail": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/12/20261223-063519.jpg",
+    "score": 3.095,
+    "engagement": 0,
+    "matched_keywords": [
+      "가상자산"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "더 싼 곳 두고 공식몰 고른 AI 비서…플래티어가 본 선택 기준",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=682147",
+    "source": "블로터",
+    "source_type": "rss",
+    "published_at": "2026-12-22T18:16:41+00:00",
+    "raw_excerpt": "국내 쇼핑몰 대부분은 소비자를 대신해 물건을 고르는 인공지능(AI) 비서에게 배송 예정일과 반품비를 제대로 알려주지 못하는 것으로 나타났다. 상품 화면까지 확인한 쇼핑몰 45곳 중 두 정보를 모두 글자로 바로 읽을 수 있는 곳은 1곳이었다.에이전틱 커머스(AI가 상품 검색부터 구매까지 대신하는 상거래) 기업 플래티어는 22일 이런 내용을 담은 '국내 쇼핑몰 에이전틱 커머스 준비도 조사 2026·2차'를 공개했다. 조사는 이달 9일부터 19일까지 국내 쇼핑몰 100곳을 대상으로 진행했다. 자체 진단 에이전트로 상품 화면을 측정했다.",
+    "topic": "personal_ai_agent",
+    "topic_label": "🧑‍💼 개인 AI 에이전트 · 금융비서",
+    "summary": "국내 쇼핑몰 대부분은 소비자를 대신해 물건을 고르는 인공지능(AI) 비서에게 배송 예정일과 반품비를 제대로 알려주지 못하는 것으로 나타났다. 상품 화면까지 확인한",
+    "thumbnail": "https://cdn.bloter.net/news/thumbnail/202612/682147_298131_753_v150.jpg",
+    "score": 2.991,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai 비서"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "\"적 대신 동맹\"…KT·LG유플, SKT와 달리 피클에 손 내민 이유",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=682106",
+    "source": "블로터",
+    "source_type": "rss",
+    "published_at": "2026-12-22T16:06:46+00:00",
+    "raw_excerpt": "고객센터의 인공지능(AI) 대리 상담에 제동을 걸었던 KT와 LG유플러스가 AI 비서 '피클'과 손잡고 외부 AI에 자사 인프라와 서비스를 연결하는 사업에 나섰다. AI가 이용자 대신 전화를 걸고 예약·구매까지 처리하는 사례가 늘자 외부 AI가 자사 인프라와 서비스를 이용하는 범위를 정하고 그 과정에서 발생하는 통화와 거래를 새로운 사업 기회로 삼으려는 모양새다.KT와 LG유플러스는 22일 피클과 각각 AI 사업 협력을 위한 업무협약을 체결했다. 과학기술정보통신부가 피클과 이동통신 3사, 플랫폼 업체를 처음 한자리에 모은 지 18일",
+    "topic": "personal_ai_agent",
+    "topic_label": "🧑‍💼 개인 AI 에이전트 · 금융비서",
+    "summary": "고객센터의 인공지능(AI) 대리 상담에 제동을 걸었던 KT와 LG유플러스가 AI 비서 '피클'과 손잡고 외부 AI에 자사 인프라와 서비스를 연결하는 사업에 나섰다",
+    "thumbnail": "https://cdn.bloter.net/news/thumbnail/202612/682106_298084_1922_v150.jpg",
+    "score": 2.91,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai 비서"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "[국립경국대 AX대학원 출범] '경북형 AI 전환(AX) 인재 양성' 닻 올렸다",
+    "url": "https://www.etnews.com/20261221000348",
+    "source": "전자신문 ICT",
+    "source_type": "rss",
+    "published_at": "2026-12-22T06:00:00+00:00",
+    "raw_excerpt": "국립경국대학교가 지역 산업과 공공 부문의 인공지능 전환(AX)을 선도할 전문 인력 양성의 거점으로 공식 닻을 올렸다. 특히 국내 유일 인공지능혁신대학원(AX대학원)으로서 국가 균형발전과 지역 산업 체질 개선의 분수령이 될 전망이다. 국립경국대학교(총장 정태주)는 22일 스탠포드호텔 안동 2층 스탠포드홀에서 '인공지능혁신대학원(AX대학원)' 공식 출범식을 개최하고 본격적인 운영에 돌입했다고 밝혔다. 국립경국대 AX대학원이 주최한 이날 행사에는 과",
+    "topic": "enterprise_ai",
+    "topic_label": "🏢 기업의 AI 도입 & 업무 변화",
+    "summary": "국립경국대학교가 지역 산업과 공공 부문의 인공지능 전환(AX)을 선도할 전문 인력 양성의 거점으로 공식 닻을 올렸다. 특히 국내 유일 인공지능혁신대학원(AX대학원",
+    "thumbnail": "https://img.etnews.com/news/article/2026/12/22/news-p.v1.20261222.ba76ffd5472642309c8ddbbe3db8589e_P1.png",
+    "score": 2.812,
+    "engagement": 0,
+    "matched_keywords": [
+      "ax"
+    ],
+    "source_weight": 1.0,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "[경남이노베이션아카데미] 제조산업 현장이 요구하는 피지컬 AI 인재 양성 거점으로",
+    "url": "https://www.etnews.com/20261222000153",
+    "source": "전자신문 ICT",
+    "source_type": "rss",
+    "published_at": "2026-12-22T05:00:00+00:00",
+    "raw_excerpt": "과학기술정보통신부와 정보통신기획평가원(IITP)의 지원으로 경상남도와 경남테크노파크가 12월 10일 경남 창원시 경남대학교 제5공학관에 정식으로 문을 연 '경남이노베이션아카데미'는 제조 강국 대한민국의 피지컬 AI 인재 양성 거점이 될 것으로 기대를 모은다. 경남은 정밀기계, 조선, 방위산업, 원전, 우주항공 등 우리나라 주력 산업이 집적된 지역이다. 풍부한 제조 인프라와 산업 데이터를 갖추고 있지만, AI 기술을 실제 현장에 적용하기 위해서는",
+    "topic": "enterprise_ai",
+    "topic_label": "🏢 기업의 AI 도입 & 업무 변화",
+    "summary": "과학기술정보통신부와 정보통신기획평가원(IITP)의 지원으로 경상남도와 경남테크노파크가 12월 10일 경남 창원시 경남대학교 제5공학관에 정식으로 문을 연 '경남이",
+    "thumbnail": "https://img.etnews.com/news/article/2026/12/22/news-p.v1.20261222.0a4a285358f1426c81f43dcf1122f0fe_P1.jpg",
+    "score": 2.77,
+    "engagement": 0,
+    "matched_keywords": [
+      "현장"
+    ],
+    "source_weight": 1.0,
+    "region": "domestic",
+    "slot": "morning"
+  }
+]
