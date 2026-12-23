@@ -1,0 +1,599 @@
+[
+  {
+    "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+    "url": "https://latent.space/p/openai-agentic-modes/",
+    "source": "Latent Space (swyx)",
+    "source_type": "substack",
+    "published_at": "2026-12-23T15:00:00+00:00",
+    "raw_excerpt": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of i",
+    "thumbnail": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/c82ab807-9f3b-4fc2-b768-ea09a82c36b3/openai-interactions-feature2.png?t=1798026180",
+    "score": 7.189,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "openai"
+    ],
+    "source_weight": 1.3,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+    "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+    "source": "The Decoder",
+    "source_type": "rss",
+    "published_at": "2026-12-23T20:23:10+00:00",
+    "raw_excerpt": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargon, and enforce self-made rules on humans. Even Anthropic struggles to keep tabs on its own \"shadow company.\" The article Anthropic s shadow company of AI agents shows just how weird the future of work could get appeared first on The Decoder .",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_agents-1200x678.png",
+    "score": 6.453,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "anthropic"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "source": "TechCrunch AI",
+    "source_type": "rss",
+    "published_at": "2026-12-23T18:51:10+00:00",
+    "raw_excerpt": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agent",
+    "thumbnail": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800",
+    "score": 6.348,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "anthropic"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Cheaper AI Agents Put Pressure on Premium Models to Prove Their Worth",
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/cheaper-ai-agents-put-pressure-premium-models-prove-their-worth/",
+    "source": "PYMNTS",
+    "source_type": "rss",
+    "published_at": "2026-12-23T21:36:10+00:00",
+    "raw_excerpt": "In the last week, Anthropic released a new version of its flagship Opus model and showed it working through financial documents. OpenAI put its newest frontier model behind an invitation and gave its voice model live video. Google shipped a workhorse model for multi-agent workloads. Open-weight providers matched with computer use releases of their own. [ ] The post Cheaper AI Agents Put Pressure on Premium Models to Prove Their Worth appeared first on PYMNTS.com .",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "In the last week, Anthropic released a new version of its flagship Opus model and showed i",
+    "thumbnail": "https://www.pymnts.com/wp-content/uploads/2026/12/AI-agents-open-weight-models.jpeg?w=457",
+    "score": 6.024,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "openai",
+      "anthropic"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "\"휴머노이드 400대, 5분마다 집단학습!\"…피규어AI, 실세계 강화학습 시설 ‘더 루프’ 공개",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43400",
+    "source": "인공지능신문",
+    "source_type": "rss",
+    "published_at": "2026-12-23T19:08:25+00:00",
+    "raw_excerpt": "한 대의 휴머노이드가 경험한 성공과 실패를 수백 대의 로봇이 공유하고, 이를 기반으로 개선된 인공지능(AI) 모델을 전체 로봇에 다시 배포하는 대규모 피지컬 AI 학습체계가 등장했다. 인간처럼 시행착오를 통해 학습하면서도 개별 경험을 집단의 지능으로 확장하는 새로운 로봇 학습 방식이다.미국 휴머노이드 로봇 기업 피규어AI(Figure AI)는 22일(현지시간) 실제 물리적 환경에서 대규모 로봇 집단의 강화학습(RL)을 연구하는 시설 ‘더 루프(The Loop)’를 공개했다. 피규어AI는 동종 연구시설 가운데 세계 최대 규모라고 설명",
+    "topic": "physical_ai",
+    "topic_label": "🦾 피지컬 AI (Physical AI)",
+    "summary": "한 대의 휴머노이드가 경험한 성공과 실패를 수백 대의 로봇이 공유하고, 이를 기반으로 개선된 인공지능(AI) 모델을 전체 로봇에 다시 배포하는 대규모 피지컬 AI",
+    "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/43400_65089_582_v150.jpg",
+    "score": 5.831,
+    "engagement": 0,
+    "matched_keywords": [
+      "피지컬 ai",
+      "휴머노이드",
+      "휴머노이드 로봇",
+      "figure ai"
+    ],
+    "source_weight": 1.2,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "source": "TechCrunch AI",
+    "source_type": "rss",
+    "published_at": "2026-12-23T22:19:38+00:00",
+    "raw_excerpt": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+    "thumbnail": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
+    "score": 5.762,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai safety"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "휴머노이드와 로보택시의 만남…현대차그룹, 피지컬 AI 생태계 선보인다",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43396",
+    "source": "인공지능신문",
+    "source_type": "rss",
+    "published_at": "2026-12-23T14:37:54+00:00",
+    "raw_excerpt": "현대자동차그룹이 휴머노이드 로봇과 무인 자율주행차를 통해 서로 다른 영역에서 구현되는 피지컬 AI 기술 역량을 선보인다.현대차그룹은 모셔널(Motional)의 아이오닉5 기반 로보택시와 보스턴다이나믹스(Boston Dynamics)의 휴머노이드 로봇 ‘아틀라스(Atlas)’가 함께 등장하는 티저 영상을 23일 공개했다.‘최고의 로봇은 최고의 로보택시를 알아본다’를 주제로 제작된 영상에는 아틀라스가 로보택시 내부를 살피고 안전벨트 착용 여부를 확인한 뒤 차량 문을 닫고 출발하는 로보택시를 배웅하는 모습이 담겼다(아래). 휴머노이드의",
+    "topic": "physical_ai",
+    "topic_label": "🦾 피지컬 AI (Physical AI)",
+    "summary": "현대자동차그룹이 휴머노이드 로봇과 무인 자율주행차를 통해 서로 다른 영역에서 구현되는 피지컬 AI 기술 역량을 선보인다.현대차그룹은 모셔널(Motional)의 아",
+    "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/43396_65084_3522_v150.jpg",
+    "score": 5.606,
+    "engagement": 0,
+    "matched_keywords": [
+      "피지컬 ai",
+      "휴머노이드",
+      "휴머노이드 로봇",
+      "boston dynamics"
+    ],
+    "source_weight": 1.2,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "딥시크 V4.1 플래시, 사이버 공격 평가 1위...오픈 모델도 공격 능력 급상승",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218818",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-23T17:09:52+00:00",
+    "raw_excerpt": "딥시크의 오픈웨이트 AI 모델이 사이버 공격 능력을 측정한 새로운 벤치마크에서 1위를 차지했다. 주요 AI 기업들이 강력한 사이버 보안 모델의 접근을 제한하고 있지만, 누구나 내려받을 수 있는 오픈 모델도 상당한 공격 능력을 갖춘 것으로 나타났다.미국 사이버 보안 스타트업 소트풀 랩(Thoughtful Lab)이 공개한 평가 지표 사이버워벤치(CyberWarBench)에 따르면, 딥시크의 'V4.1 플래시 1214'는 공격 능력 평가에서 100점 만점에 33.43점을 기록해 1위를 차지했다. 알리바바의 '큐원4 맥스'는 28.22점",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "딥시크의 오픈웨이트 AI 모델이 사이버 공격 능력을 측정한 새로운 벤치마크에서 1위를 차지했다. 주요 AI 기업들이 강력한 사이버 보안 모델의 접근을 제한하고 있",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/218818_223571_5429.jpg",
+    "score": 4.91,
+    "engagement": 0,
+    "matched_keywords": [
+      "보안",
+      "사이버 보안"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "AI로 해킹 빨라지는데…韓, 보안 패치 기한·책임 명문화 시급",
+    "url": "https://www.etnews.com/20261223000326",
+    "source": "전자신문 ICT",
+    "source_type": "rss",
+    "published_at": "2026-12-23T20:01:00+00:00",
+    "raw_excerpt": "미국과 대만이 공공부문을 중심으로 보안 취약점 위험도별 조치 기한을 명문화했다. 일본·영국은 민간기업의 보안 수준을 평가하는 과정에서 패치 기한 준수 여부를 확인하기로 했다. 인공지능(AI) 발달로 취약점 발견부터 실제 해킹까지 걸리는 시간이 짧아지면서다. 우리나라도 취약점 위험도별로 구체적인 조치 기한을 마련하고, 소프트웨어(SW) 제조사와 이용 기업의 책임을 명확히 해야 한다는 지적이 나온다. 보안업계에 따르면 국내 정보보호 및 개인정보보호",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "미국과 대만이 공공부문을 중심으로 보안 취약점 위험도별 조치 기한을 명문화했다. 일본·영국은 민간기업의 보안 수준을 평가하는 과정에서 패치 기한 준수 여부를 확인",
+    "thumbnail": "",
+    "score": 4.896,
+    "engagement": 0,
+    "matched_keywords": [
+      "보안",
+      "취약점",
+      "해킹",
+      "개인정보"
+    ],
+    "source_weight": 1.0,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "South Korea’s Kakao Pay explores won-backed stablecoin with Coinbase",
+    "url": "https://www.finextra.com/newsarticle/48923/south-koreas-kakao-pay-explores-won-backed-stablecoin-with-coinbase?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "source_type": "rss",
+    "published_at": "2026-12-23T16:23:00+00:00",
+    "raw_excerpt": "Kakao Pay has partnered with the US cryptocurrency exchange to develop a won-backed stablecoin, Reuters reported.",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "Kakao Pay has partnered with the US cryptocurrency exchange to develop a won-backed stable",
+    "thumbnail": "",
+    "score": 4.867,
+    "engagement": 0,
+    "matched_keywords": [
+      "stablecoin"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Claude is refusing to do a ton of math now",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+    "source": "The Verge",
+    "source_type": "rss",
+    "published_at": "2026-12-23T15:13:22+00:00",
+    "raw_excerpt": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards [ ]",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intel",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "score": 4.794,
+    "engagement": 0,
+    "matched_keywords": [
+      "claude"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "현대차그룹, CES 앞두고 아틀라스·로보택시 티저 영상 공개",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218784",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-23T11:57:06+00:00",
+    "raw_excerpt": "현대차그룹이 휴머노이드 로봇 ‘아틀라스’와 무인 로보택시를 한 화면에 담은 영상으로 CES 2027 마케팅에 시동을 걸었다.현대차그룹은 모셔널의 아이오닉5 기반 로보택시와 보스턴다이내믹스의 아틀라스가 등장하는 티저 영상을 공개했다고 23일 밝혔다. 티저 영상은 ‘최고의 로봇은 최고의 로보택시를 알아본다(The Best Robot Knows the Best Robotaxi)’는 주제로 CES 기간 펼칠 모셔널 로보택시 캠페인을 앞두고 제작됐다.영상 속 로보택시 운전석에는 사람 대신 의문의 물체가 앉아 있다. 아틀라스는 차 안을 살펴",
+    "topic": "physical_ai",
+    "topic_label": "🦾 피지컬 AI (Physical AI)",
+    "summary": "현대차그룹이 휴머노이드 로봇 ‘아틀라스’와 무인 로보택시를 한 화면에 담은 영상으로 CES 2027 마케팅에 시동을 걸었다.현대차그룹은 모셔널의 아이오닉5 기반",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/218784_223529_4418.jpg",
+    "score": 4.628,
+    "engagement": 0,
+    "matched_keywords": [
+      "휴머노이드",
+      "휴머노이드 로봇"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "Congress Urges Banks to Update Encryption Technology",
+    "url": "https://www.pymnts.com/news/banking/2026/congress-urges-banks-to-update-encryption-technology/",
+    "source": "PYMNTS",
+    "source_type": "rss",
+    "published_at": "2026-12-23T20:14:55+00:00",
+    "raw_excerpt": "Congressional leaders are urging the financial services industry to accelerate its transition to a new generation of encryption technology. In a letter issued Tuesday (Dec. 22), the leaders of the House Financial Services and Intelligence committees called on financial institutions to begin immediately transitioning to post-quantum cryptography, an approach aimed at protecting sensitive information against future advances in quantum computing. “As [ ] The post Congress Urges Banks to Update Encryption Technology appeared first on PYMNTS.com .",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "Congressional leaders are urging the financial services industry to accelerate its transit",
+    "thumbnail": "https://www.pymnts.com/wp-content/uploads/2026/11/cryptography-security-encryption.jpeg?w=457",
+    "score": 4.597,
+    "engagement": 0,
+    "matched_keywords": [
+      "quantum"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Ironies of Automation [pdf]",
+    "url": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-23T21:53:41+00:00",
+    "raw_excerpt": "Article URL: https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf Comments URL: https://news.ycombinator.com/item?id=51029408 Points: 7 # Comments: 1",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf Comments URL",
+    "thumbnail": "",
+    "score": 4.169,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+    "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "source_type": "rss",
+    "published_at": "2026-12-23T12:30:44+00:00",
+    "raw_excerpt": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller v",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHA991RHARM1NMFXDAV615Q/hi-what-is-ethereum-encryption-1.jpg",
+    "score": 4.162,
+    "engagement": 0,
+    "matched_keywords": [
+      "quantum"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+    "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-23T21:18:15+00:00",
+    "raw_excerpt": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 11 # Comments: 0",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a",
+    "thumbnail": "",
+    "score": 4.139,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Exercise does not cause Atrial Fibrillation in men",
+    "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-23T21:04:41+00:00",
+    "raw_excerpt": "Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/ Comments URL: https://news.ycombinator.com/item?id=51028871 Points: 23 # Comments: 13",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fib",
+    "thumbnail": "",
+    "score": 4.128,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Paged Out Issue #10 [pdf]",
+    "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-23T20:57:30+00:00",
+    "raw_excerpt": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 58 # Comments: 2",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://ne",
+    "thumbnail": "",
+    "score": 4.122,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Perplexity for Engineering",
+    "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-23T20:41:53+00:00",
+    "raw_excerpt": "Article URL: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering Comments URL: https://news.ycombinator.com/item?id=51028620 Points: 18 # Comments: 8",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "Article URL: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering Com",
+    "thumbnail": "",
+    "score": 4.109,
+    "engagement": 0,
+    "matched_keywords": [
+      "perplexity"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "How to survive a merry little crypto interrogation this Christmas",
+    "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "source_type": "rss",
+    "published_at": "2026-12-23T11:00:00+00:00",
+    "raw_excerpt": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling.",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZCJXJZ4SC8WRHWW4S0X9SH/christmas-dinner-questions-family.png",
+    "score": 4.077,
+    "engagement": 0,
+    "matched_keywords": [
+      "quantum"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "로봇 400대가 함께 배운다…24시간 설거지하는 '훈련시설'",
+    "url": "https://www.etnews.com/20261223000385",
+    "source": "전자신문 ICT",
+    "source_type": "rss",
+    "published_at": "2026-12-23T21:00:00+00:00",
+    "raw_excerpt": "수백 대의 휴머노이드 로봇이 한곳에 모여 설거지를 배우는 시설이 공개됐습니다. 미국 로봇 스타트업 피규어 AI는 지난 22일(현지시간) 로봇들이 실제 환경에서 작업 데이터를 공유하며 학습하는 연구시설 '더 루프'를 공개했습니다. 이곳에는 휴머노이드 로봇 400대가 배치돼 있습니다. 로봇들은 이 공간에서 설거지를 하고 식기세척기에 그릇을 넣는 작업을 반복합니다. 로봇들이 작업하며 수집한 데이터는 5분마다 한곳으로 모입니다. 회사 측은 이 데이터를",
+    "topic": "physical_ai",
+    "topic_label": "🦾 피지컬 AI (Physical AI)",
+    "summary": "수백 대의 휴머노이드 로봇이 한곳에 모여 설거지를 배우는 시설이 공개됐습니다. 미국 로봇 스타트업 피규어 AI는 지난 22일(현지시간) 로봇들이 실제 환경에서 작",
+    "thumbnail": "https://img.etnews.com/news/article/2026/12/23/news-p.v1.20261223.4c1a7f69294247318d7ed95d4903b591_P1.jpg",
+    "score": 3.937,
+    "engagement": 0,
+    "matched_keywords": [
+      "휴머노이드",
+      "휴머노이드 로봇"
+    ],
+    "source_weight": 1.0,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "Amazon has partnered with Instinct to bring agentic commerce into shopping",
+    "url": "https://www.finextra.com/newsarticle/48922/amazon-has-partnered-with-instinct-to-bring-agentic-commerce-into-shopping?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "source_type": "rss",
+    "published_at": "2026-12-22T17:16:00+00:00",
+    "raw_excerpt": "US Amazon shoppers will offered shopping assistance via iMessage and RCS from Alexa for Shopping on Instinct.",
+    "topic": "personal_ai_agent",
+    "topic_label": "🧑‍💼 개인 AI 에이전트 · 금융비서",
+    "summary": "US Amazon shoppers will offered shopping assistance via iMessage and RCS from Alexa for Sh",
+    "thumbnail": "",
+    "score": 3.422,
+    "engagement": 0,
+    "matched_keywords": [
+      "agentic commerce"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "한국나노기술원, 국산 '8인치 에피소재' GaN 전력반도체로 제작·검증",
+    "url": "https://www.etnews.com/20261220000088",
+    "source": "전자신문 ICT",
+    "source_type": "rss",
+    "published_at": "2026-12-23T19:00:00+00:00",
+    "raw_excerpt": "데이터센터 전력 손실을 줄이고 로봇 구동장치를 작게 만드는 데 활용되는 반도체가 국산 소재로 구현됐다. 한국나노기술원(원장 변대석)은 화합물반도체 소재기업 웨이브로드(대표 송준오)와 협력해 국산 8인치 질화갈륨(GaN) 에피웨이퍼로 차단전압 1000볼트(V) 이상, 온저항 0.36옴(Ω)을 갖춘 전력반도체를 개발했다고 23일 밝혔다. 웨이브로드의 소재에 기술원의 소자·제조공정 기술을 적용해 실제 반도체를 제작하고 성능을 검증했다. GaN 전력반",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "데이터센터 전력 손실을 줄이고 로봇 구동장치를 작게 만드는 데 활용되는 반도체가 국산 소재로 구현됐다. 한국나노기술원(원장 변대석)은 화합물반도체 소재기업 웨이브",
+    "thumbnail": "https://img.etnews.com/news/article/2026/12/20/news-p.v1.20261220.3b86b504e2bb474188d0ce7256320e35_P1.png",
+    "score": 3.353,
+    "engagement": 0,
+    "matched_keywords": [
+      "반도체"
+    ],
+    "source_weight": 1.0,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "Anthropic, Claude 5.6부터 JSON 스키마 준수를 보장하지 않고 실패한 응답에도 과금한다고 발표",
+    "url": "https://news.hada.io/topic?id=39572&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "source_type": "rss",
+    "published_at": "2026-12-23T17:37:27+00:00",
+    "raw_excerpt": "Anthropic이 Claude 5.6부터 API의 구조화 출력 기능에서 지정한 JSON 스키마 준수 보장 을 철회함 Anthropic API를 직접 호출하면 스키마를 지키지 못해도 요청은 성공으로 처리되며, 공식 SDK가 자동으로 재시도하지 않아 앱에서 응답마다 실패 여부를 확인해야 함 스키마를 지키지 못한 응답에도 요금이 부과 되며, Claude가 JSON 출력이나 도구 호출 전에 생성했지만 API로 반환하지 않은 텍스트에도 요금이 부과될 수 있음 반환되지 않는 토큰도 응답 한도에 포함돼 Anthropic은 출력이 중간에 잘리지 않도록 max_tokens 를 기존의 약 …",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "Anthropic이 Claude 5.6부터 API의 구조화 출력 기능에서 지정한 JSON 스키마 준수 보장 을 철회함 Anthropic API를 직접 호출하면 스",
+    "thumbnail": "https://social.news.hada.io/topic/39572/p149792debc16fb403328bdda3bbc98f",
+    "score": 3.296,
+    "engagement": 0,
+    "matched_keywords": [
+      "claude"
+    ],
+    "source_weight": 1.0,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "민주당 조사 앞두고 ‘손절’… UAE, 트럼프 일가 ‘월드리버티’ 지분 49% 전량 기부(종합)",
+    "url": "https://www.blockmedia.co.kr/archives/1183129?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "source_type": "rss",
+    "published_at": "2026-12-23T22:03:57+00:00",
+    "raw_excerpt": "[블록미디어 명정선 기자] 아랍에미리트(UAE) 측 투자자들이 도널드 트럼프 미국 대통령과 그의 아들들이 공동 설립한 가상자산 기업의 지분을 전량 처분하고 자선단체에 기부했다. 내년 1월 민주당이 의회 주도권을 쥐고 트럼프 일가의 가상자산 사업에 대한 대대적인 조사에 착수하기 직전에 나온 결정이다. 24일(현지시각) 블룸버그통신과 월스트리트저널(WSJ) 등에 따르면 UAE 연계 투자자들은 트럼프 일가가 설립한 가상자산 기업 ‘월드 리버티 파이낸셜(World Liberty [...]",
+    "topic": "blockchain_identity",
+    "topic_label": "🔗 블록체인 신원·자산관리",
+    "summary": "[블록미디어 명정선 기자] 아랍에미리트(UAE) 측 투자자들이 도널드 트럼프 미국 대통령과 그의 아들들이 공동 설립한 가상자산 기업의 지분을 전량 처분하고 자선단",
+    "thumbnail": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/12/20261224-060928-scaled.png",
+    "score": 3.133,
+    "engagement": 0,
+    "matched_keywords": [
+      "가상자산"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "SC, 7000명 감원 추진 속 디지털자산 은행 5위권 눈앞",
+    "url": "https://www.blockmedia.co.kr/archives/1183113?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "source_type": "rss",
+    "published_at": "2026-12-23T20:23:36+00:00",
+    "raw_excerpt": "[멕시코=심영재 특파원] 스탠다드차타드(SC)가 2030년까지 7000명이 넘는 인력을 줄일 계획인 가운데 디지털자산(가상자산) 사업을 확대하고 있다. 비트코인과 이더리움 시범 거래에 이어 수탁 사업을 넓히면서 디지털자산 서비스를 제공하는 은행 순위에서 5위권 진입을 눈앞에 뒀다. 23일(현지시각) 비인크립토에 따르면 SC는 이 매체의 ‘비인크립토 100 라이브 인덱스’에서 22일 만에 5위 은행과의 점수 격차를 약 90% 좁혔다. 이 지수는 SC와 경쟁 은행 [...]",
+    "topic": "blockchain_identity",
+    "topic_label": "🔗 블록체인 신원·자산관리",
+    "summary": "[멕시코=심영재 특파원] 스탠다드차타드(SC)가 2030년까지 7000명이 넘는 인력을 줄일 계획인 가운데 디지털자산(가상자산) 사업을 확대하고 있다. 비트코인과",
+    "thumbnail": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/06/20260616-070533-scaled.jpg",
+    "score": 3.07,
+    "engagement": 0,
+    "matched_keywords": [
+      "가상자산"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "IPTV 직접채널 허용·약관 신고 개선…방미통위 유료방송 발전방안 공개",
+    "url": "https://www.etnews.com/20261223000456",
+    "source": "전자신문 ICT",
+    "source_type": "rss",
+    "published_at": "2026-12-23T09:20:00+00:00",
+    "raw_excerpt": "방송미디어통신위원회가 IPTV의 직접사용채널 허용과 종합유선방송사업자(SO) 지역채널의 IPTV 재송신 허용을 검토한다. 시청데이터 활용과 방송 분야 AI 전환을 위한 지원책을 마련하고, 이용약관 신고도 간소화할 예정이다. 방미통위는 23일 제60차 전체회의에서 이같은 내용의 '유료방송미디어 경쟁력 강화방안'을 보고했다. 방안은 △미래 성장 기반 확충 △중소방송 경쟁력 강화 및 제도적 안전망 마련 △규제 합리화를 3대 전략으로 제시했다. 방미통",
+    "topic": "ai_native",
+    "topic_label": "🧬 AI Native",
+    "summary": "방송미디어통신위원회가 IPTV의 직접사용채널 허용과 종합유선방송사업자(SO) 지역채널의 IPTV 재송신 허용을 검토한다. 시청데이터 활용과 방송 분야 AI 전환을",
+    "thumbnail": "https://img.etnews.com/news/article/2026/12/16/news-p.v1.20261216.2208429153f94099a15184265f98af4a_P1.jpg",
+    "score": 2.951,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai 전환"
+    ],
+    "source_weight": 1.0,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "[제조 AX, 무엇을 믿고 도입할 것인가]재계약·사후관리까지 봐야",
+    "url": "https://www.etnews.com/20261223000251",
+    "source": "전자신문 ICT",
+    "source_type": "rss",
+    "published_at": "2026-12-23T08:35:00+00:00",
+    "raw_excerpt": "제조 인공지능 전환(AX) 공급기업을 검증할 제도가 필요하다는 데 수요기업과 공급기업, 시험인증기관, 지원기관이 의견을 같이한다. 기업 규모나 구축 건수보다 업종·공정 이해도와 도입 뒤 성과를 봐야 한다는 점에서도 시각이 비슷하다. 하지만 인증이 새 규제나 중복 부담이 되지 않아야 한다는 주문도 나왔다. 23일 서울 여의도 국회의원회관에서 열린 제조 AX 인증 정책토론회의 패널토론은 강병모 R D전략기획단 MD가 좌장을 맡았다. 토론회는 권향엽",
+    "topic": "enterprise_ai",
+    "topic_label": "🏢 기업의 AI 도입 & 업무 변화",
+    "summary": "제조 인공지능 전환(AX) 공급기업을 검증할 제도가 필요하다는 데 수요기업과 공급기업, 시험인증기관, 지원기관이 의견을 같이한다. 기업 규모나 구축 건수보다 업종",
+    "thumbnail": "https://img.etnews.com/news/article/2026/12/23/news-p.v1.20261223.8969d4f992364ac0afd8ecbd36ef141f_P1.jpg",
+    "score": 2.919,
+    "engagement": 0,
+    "matched_keywords": [
+      "ax"
+    ],
+    "source_weight": 1.0,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "신한금융, KB증권·안랩 출신에 신설 조직 맡겨",
+    "url": "https://www.fnnews.com/news/202612231733510573",
+    "source": "파이낸셜뉴스 금융",
+    "source_type": "rss",
+    "published_at": "2026-12-23T09:24:05+00:00",
+    "raw_excerpt": "[파이낸셜뉴스] 신한금융지주가 새해를 앞두고 자본시장과 정보보호 전담 조직을 신설하고 두 조직의 수장을 모두 외부에서 수혈했다. 자본시장 경쟁력을 높이는 동시에 금융권의 잇단 해킹 사고에 대응해 그룹 차원의 정보보호 역량을 강화한다는 구상이다. 23일 신한금융지주는 재무부문 내 기존 사업지원파트를 자본시장파트와 원신한파트로 분리하는 내용의 조직개편을 단행했다. 이와 함께 정보보호파트와 산하 인공지능(AI) 보안연구센터도 신설했다. 자본시장파트는 자산관리(WM)와 기업투자금융(CIB), 퇴직연금 등 핵심 사업의 성장 과제를 발굴하는 역할을 맡는다. 원신한파트는 자회사간 협업을 극대화하기 위해 신설한 조직이다. 고객기반 확대를 위해 자회사별 고객접점을 연결하고, 특화 상품과 서비스를 연계한다는 구상이다. 금융",
+    "topic": "enterprise_ai",
+    "topic_label": "🏢 기업의 AI 도입 & 업무 변화",
+    "summary": "[파이낸셜뉴스] 신한금융지주가 새해를 앞두고 자본시장과 정보보호 전담 조직을 신설하고 두 조직의 수장을 모두 외부에서 수혈했다. 자본시장 경쟁력을 높이는 동시에",
+    "thumbnail": "https://image.fnnews.com/resource/media/image/2026/12/23/202612231728053829_e.jpg",
+    "score": 2.658,
+    "engagement": 0,
+    "matched_keywords": [
+      "조직"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  }
+]
