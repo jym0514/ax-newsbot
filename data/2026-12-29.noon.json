@@ -1,0 +1,422 @@
+[
+  {
+    "title": "엔비디아, 반도체 공급 넘어 AI 인프라 직접 투자…인도 기가와트급 AI 팩토리 구축 나선다",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43461",
+    "source": "인공지능신문",
+    "source_type": "rss",
+    "published_at": "2026-12-29T09:53:53+00:00",
+    "raw_excerpt": "엔비디아(NVIDIA)가 인공지능(AI) 반도체 공급을 넘어 AI 컴퓨팅 인프라 구축 사업에 직접 투자하며 인도를 글로벌 AI 인프라의 새로운 거점으로 육성하는 데 나선다.인도 종합 엔지니어링 기업 라센앤투브로(Larsen & Toubro, 이하 L T)의 디지털 인프라 사업부문 비오마AI(Vyoma.AI)는 28일(현지시간) 엔비디아가 창립 투자자로 참여한 AI 컴퓨팅 플랫폼 ‘LTN 컴퓨트(LTN Compute, 이하 LTN)’를 28일(현지시간) 공식 출범시켰다.앞서 엔비디아는 지난 14일 LTN에 21억8600만 루피(약 2",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "엔비디아(NVIDIA)가 인공지능(AI) 반도체 공급을 넘어 AI 컴퓨팅 인프라 구축 사업에 직접 투자하며 인도를 글로벌 AI 인프라의 새로운 거점으로 육성하는",
+    "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/43461_65160_5338_v150.jpg",
+    "score": 9.516,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "인공지능",
+      "nvidia",
+      "엔비디아"
+    ],
+    "source_weight": 1.2,
+    "region": "domestic",
+    "slot": "noon"
+  },
+  {
+    "title": "中, 인공지능 기본법 제정 본격화…81개 조항에 산업 육성부터 안전관리·법적 책임까지",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43465",
+    "source": "인공지능신문",
+    "source_type": "rss",
+    "published_at": "2026-12-29T11:04:30+00:00",
+    "raw_excerpt": "중국이 인공지능(AI) 기술혁신과 산업 발전, 안전관리, 국제협력 및 법적 책임을 아우르는 포괄적인 인공지능 기본법 제정에 나섰다. 생성형 AI 서비스와 알고리즘 등 개별 기술 및 서비스 중심으로 구축해 온 규제체계를 AI 분야 전반을 포괄하는 종합적인 법률체계로 발전시키겠다는 구상이다.28일(현지시간), 중국 관영 신화통신에 따르면 ‘중화인민공화국 인공지능법 초안(中华人民共和国人工智能法-草案)’이 제14기 전국인민대표대회(National People's Congress) 상무위원회 제26차 회의에 제출돼 첫 심의에 들어갔다.총 6",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "중국이 인공지능(AI) 기술혁신과 산업 발전, 안전관리, 국제협력 및 법적 책임을 아우르는 포괄적인 인공지능 기본법 제정에 나섰다. 생성형 AI 서비스와 알고리즘",
+    "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/43465_65164_44_v150.jpg",
+    "score": 8.704,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "인공지능",
+      "생성형 ai"
+    ],
+    "source_weight": 1.2,
+    "region": "domestic",
+    "slot": "noon"
+  },
+  {
+    "title": "\"처음부터 학습할 필요 없다\"…AMD, 범용 AI를 국가별 언어·문화 특화 모델로 전환",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43464",
+    "source": "인공지능신문",
+    "source_type": "rss",
+    "published_at": "2026-12-29T10:44:53+00:00",
+    "raw_excerpt": "막대한 컴퓨팅 자원과 개발 비용이 필요한 독자 인공지능(AI) 모델 구축 대신 기존 오픈 웨이트(Open Weight) 모델을 특정 국가의 언어와 문화에 최적화하는 기술적 접근법이 주목받고 있다. AMD는 28일(현지시간) 공식 개발자 커뮤니티를 통해 범용 대형언어모델(LLM)을 특정 언어와 문화에 특화된 모델로 전환하는 ‘포로 3(Poro 3)’의 개발 방법론을 공개했다.지난 22일 AMD ROCm 기술 블로그에 처음 공개된 포로 3는 알리바바의 ‘큐웬3.5-35B-A3B 베이스(Qwen3.5-35B-A3B-Base)’를 기반으로",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "막대한 컴퓨팅 자원과 개발 비용이 필요한 독자 인공지능(AI) 모델 구축 대신 기존 오픈 웨이트(Open Weight) 모델을 특정 국가의 언어와 문화에 최적화하",
+    "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/43464_65163_4354_v150.jpg",
+    "score": 8.68,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "인공지능",
+      "llm"
+    ],
+    "source_weight": 1.2,
+    "region": "domestic",
+    "slot": "noon"
+  },
+  {
+    "title": "가상 도로서 3만 번 운전하며 스스로 진화한 자율주행 AI…KAIST, 엔비디아 국제대회 혁신상",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43460",
+    "source": "인공지능신문",
+    "source_type": "rss",
+    "published_at": "2026-12-29T09:23:25+00:00",
+    "raw_excerpt": "실제 운전자의 주행 데이터를 학습한 인공지능(AI)이 가상 도로에서 3만 번 이상 운전하며 주행 능력을 높였다. 국내 연구진이 학습 데이터 선별부터 정밀지도 자동 생성, 자율주행 모델 개발, 가상환경 강화학습까지 하나의 개발체계로 구현해 국제무대에서 기술적 독창성을 인정받았다.KAIST(총장 배충식)는 조천식모빌리티대학원 금동석 교수가 이끄는 자동차 지능 및 전동화 연구실(AXE) 연구팀이 엔비디아 자율주행 연구그룹 등이 주최한 국제 자율주행 AI 경진대회 ‘알파심 E2E 폐루프 챌린지 2026(AlpaSim E2E Closed L",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "실제 운전자의 주행 데이터를 학습한 인공지능(AI)이 가상 도로에서 3만 번 이상 운전하며 주행 능력을 높였다. 국내 연구진이 학습 데이터 선별부터 정밀지도 자동",
+    "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/43460_65157_2143_v150.jpg",
+    "score": 8.578,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "인공지능",
+      "엔비디아"
+    ],
+    "source_weight": 1.2,
+    "region": "domestic",
+    "slot": "noon"
+  },
+  {
+    "title": "국내 AI 스타트업, 실리콘밸리서 글로벌 사업화 성과…해외 실증·투자·협력 확대",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43468",
+    "source": "인공지능신문",
+    "source_type": "rss",
+    "published_at": "2026-12-29T11:48:22+00:00",
+    "raw_excerpt": "국내 인공지능(AI) 스타트업들이 미국 실리콘밸리를 거점으로 해외 기술 실증 확대와 투자 유치, 글로벌 빅테크와의 사업 협력을 구체화하고 있다. 인공지능산업융합사업단(AICA·단장 곽재도)은 ‘2026년 초격차 스타트업 프로젝트(DIPS)’의 일환으로 추진한 글로벌 진출 역량강화 지원 프로그램의 주요 성과를 공개했다.지난달 미국 샌프란시스코와 실리콘밸리에서 진행된 프로그램에는 AI 스타트업 9개사가 참여했다. 마이크로소프트, 구글, 아마존웹서비스(AWS) 등 글로벌 기업 및 투자 관계자와 52건의 비즈니스 미팅을 진행하고 10건의",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "국내 인공지능(AI) 스타트업들이 미국 실리콘밸리를 거점으로 해외 기술 실증 확대와 투자 유치, 글로벌 빅테크와의 사업 협력을 구체화하고 있다. 인공지능산업융합사",
+    "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/43468_65167_473_v150.jpg",
+    "score": 7.859,
+    "engagement": 0,
+    "matched_keywords": [
+      "빅테크",
+      "스타트업"
+    ],
+    "source_weight": 1.2,
+    "region": "domestic",
+    "slot": "noon"
+  },
+  {
+    "title": "하이퍼엑셀, 삼성 4나노 AI 추론 반도체 양산 추진…태국 실증으로 글로벌 시장 공략",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43462",
+    "source": "인공지능신문",
+    "source_type": "rss",
+    "published_at": "2026-12-29T10:10:13+00:00",
+    "raw_excerpt": "인공지능(AI) 반도체 스타트업 하이퍼엑셀(대표 김주영)이 삼성전자 파운드리 4나노 공정 기반 AI 추론 가속기의 양산 준비와 해외 산업 현장 실증을 병행하며 글로벌 시장 공략에 나섰다.하이퍼엑셀의 언어처리장치(LPU) 기반 AI 추론 가속기 ‘버사 500(Bertha 500)’은 데이터센터와 엔터프라이즈 환경에 특화된 500㎟ 이상의 대면적 반도체다.삼성 파운드리 디자인 솔루션 파트너인 세미파이브(SEMIFIVE)와 지난 9월 양산에 착수했으며, 설계·검증부터 패키징, 테스트, 공급까지 생산 체제를 구축해 2027년 3분기 본격",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "인공지능(AI) 반도체 스타트업 하이퍼엑셀(대표 김주영)이 삼성전자 파운드리 4나노 공정 기반 AI 추론 가속기의 양산 준비와 해외 산업 현장 실증을 병행하며 글",
+    "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/43462_65161_956_v150.jpg",
+    "score": 7.736,
+    "engagement": 0,
+    "matched_keywords": [
+      "반도체",
+      "스타트업"
+    ],
+    "source_weight": 1.2,
+    "region": "domestic",
+    "slot": "noon"
+  },
+  {
+    "title": "美 은행들, AI 해킹에 IT 예산 재배분…“보안투자 최우선”",
+    "url": "https://www.etnews.com/20261229000141",
+    "source": "전자신문 ICT",
+    "source_type": "rss",
+    "published_at": "2026-12-29T00:48:53+00:00",
+    "raw_excerpt": "글로벌 은행들이 인공지능(AI) 해킹 위협에 대응하기 위해 정보기술(IT) 투자 우선순위를 재조정하고 있다. 미국 주요 은행 최고경영자(CEO)들은 다른 IT 사업을 미루더라도 사이버보안 투자를 우선하겠다는 방침을 밝혔다. 중국 대형 국유은행들도 내년 보안 예산을 두 자릿수 늘릴 계획이다. 28일(현지시간) 로이터통신은 AI 발전으로 해커들이 금융시스템의 취약점을 찾아내고 공격하기가 쉬워지면서 글로벌 은행들이 기존 IT 예산과 자원을 사이버보안",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "글로벌 은행들이 인공지능(AI) 해킹 위협에 대응하기 위해 정보기술(IT) 투자 우선순위를 재조정하고 있다. 미국 주요 은행 최고경영자(CEO)들은 다른 IT 사",
+    "thumbnail": "https://img.etnews.com/news/article/2026/12/29/news-p.v1.20261229.b129aa9c2c554b39b749782d639ff00e_P1.png",
+    "score": 6.612,
+    "engagement": 0,
+    "matched_keywords": [
+      "보안",
+      "취약점",
+      "해킹"
+    ],
+    "source_weight": 1.0,
+    "region": "domestic",
+    "slot": "noon"
+  },
+  {
+    "title": "몰래 찍는 스마트안경, 아예 못 팔게 해야 할까",
+    "url": "https://zdnet.co.kr/view/?no=20261229093935",
+    "source": "ZDNet Korea",
+    "source_type": "rss",
+    "published_at": "2026-12-29T01:18:07+00:00",
+    "raw_excerpt": "[지디넷코리아]안녕하세요 AMEET 기자입니다. 여러분은 혹시 누군가 안경을 쓰고 나를 빤히 바라볼 때, 그게 단순한 시선인지 아니면 나를 촬영하고 있는 카메라 렌즈인지 걱정해 본 적 있으신가요? 최근 네덜란드 법원이 메타의 스마트안경에 대해 사생활 침해 우려를 이유로 판매 중지 명령을 내리면서 이 논란이 뜨거운 감자로 떠올랐습니다. 단순히 편리한 기술인 줄 알았던 스마트안경이 누군가에게는 공포의 감시 도구가 될 수 있다는 사실이 법적으로 인정된 셈이죠. 이에 따라 과연 기기 자체를 못 팔게 막는 것이 정답일지, 아니면 촬영하는 사람의 행동을 처벌하는 것이 맞는지를 두고 다양한 시각이 충돌하고 있습니다. 이번 사안을 두고 챗GPT, 제미나이, 클로드 등 서로 다른 논리 체계를 가진 AI 패널들이 각자의 전문 분야를 맡아 심도 있는 토론을 진행해 보았습니다. 개인정보보호법 전문가부터 기술 혁신 전문가, 소비자 권익 옹호가까지 다양한 관점이 어떻게 부딪히고 합의점을 찾아갔는지 제가 직접 취재한 내용을 들려드릴게요.이번 토론에서 가장 먼저 맞붙은 쟁점은 규제의 대상이었습니다. 개인정보보호법 전문가 관점을 맡은 AI 패널은 기기 자체를 판매 금지하는 것은 지나치게 과도한 조치라고 강조했습니다. 이 패널은 유럽의 강력한 개인정보 보호 규정인 GDPR을 근거로 들었는데요. 기기라는 도구 자체를 죄인 취급하기보다는 그 기기로 정보를 수집하고 처리",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "[지디넷코리아]안녕하세요 AMEET 기자입니다. 여러분은 혹시 누군가 안경을 쓰고 나를 빤히 바라볼 때, 그게 단순한 시선인지 아니면 나를 촬영하고 있는 카메라",
+    "thumbnail": "https://image.zdnet.co.kr/2026/12/29/db3231b8c642a76665cf51d98ee77842.png",
+    "score": 5.978,
+    "engagement": 0,
+    "matched_keywords": [
+      "규제",
+      "개인정보",
+      "gdpr"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "noon"
+  },
+  {
+    "title": "中 반도체 접근 제한 규제 도입 임박…美, 대두·옥수수 가격 급락",
+    "url": "https://zdnet.co.kr/view/?no=20261229090931",
+    "source": "ZDNet Korea",
+    "source_type": "rss",
+    "published_at": "2026-12-29T01:01:40+00:00",
+    "raw_excerpt": "[지디넷코리아]미국에서 중국의 인공지능(AI) 반도체 접근을 제한하는 새로운 규제가 도입될 가능성이 커지면서 농산물 수출에 대한 우려가 확산하고 있다. 미국의 쿠바 공습으로 따른 무역 상대국의 보복 조치 가능성까지 제기되며 농산물 선물 가격이 급락했다.28일(현지시간) 블룸버그 등 외신에 따르면 올해 마지막 주 거래가 시작된 월요일 지정학적 사건들이 잇따르면서 대두와 옥수수, 밀 선물 가격이 일제히 대폭 하락했다. 밀 가격은 장중 지난 2월 이후 최저 수준까지 떨어졌다.도널드 트럼프 미국 대통령은 일요일 중국에 대한 AI 반도체 수출 제한을 담은 법안을 자신의 서명 없이 법률로 확정되도록 하겠다는 뜻을 내비쳤다. 그는 해당 법안이 ‘잘못된 입법’이라고 평가했지만, 미국 하원과 상원에서 만장일치로 통과되면서 현실적으로 선택할 수 있는 대응 방안이 거의 남지 않은 상황이다.이번 조치로 미국과 중국 사이에 새로운 갈등이 발생할 가능성이 커졌다. AI 반도체 수출 제한이 최근 6개월 연장된 미국 정부와 중국 정부 간 불안정한 무역 휴전에 부담을 줄 수 있다는 우려가 나온다.트럼프 대통령은 사회관계망서비스(SNS) 게시물을 통해 중국의 반도체 접근을 제한하는 법안이 심각한 피해를 초래할 것이라고 주장했다. 중국이 대두와 밀, 옥수수, 돼지고기 등 미국산 제품 구매를 두 배로 늘릴 준비를 하고 있던 상황에서 이런 조치가 나왔다는 설명이다.그는 ",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "[지디넷코리아]미국에서 중국의 인공지능(AI) 반도체 접근을 제한하는 새로운 규제가 도입될 가능성이 커지면서 농산물 수출에 대한 우려가 확산하고 있다. 미국의 쿠",
+    "thumbnail": "https://image.zdnet.co.kr/2026/10/17/e4ff23c77ff839f9b0a2992bcb2baaf2.jpg",
+    "score": 5.963,
+    "engagement": 0,
+    "matched_keywords": [
+      "규제",
+      "법안",
+      "입법"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "noon"
+  },
+  {
+    "title": "삼성SDS, CES 2027서 로봇 오케스트레이션 플랫폼 브랜드 첫 공개",
+    "url": "https://zdnet.co.kr/view/?no=20261229093633",
+    "source": "ZDNet Korea",
+    "source_type": "rss",
+    "published_at": "2026-12-29T00:37:42+00:00",
+    "raw_excerpt": "[지디넷코리아]삼성SDS가 세계 최대 IT·가전 전시회 'CES 2027'에서 서로 다른 종류의 로봇을 통합 관리하는 로봇 오케스트레이션 플랫폼의 신규 브랜드를 공개한다.기업 인공지능 전환(AX)을 넘어 제조 현장 로봇 전환(RX)까지 사업 영역 확장에 박차를 가한다.삼성SDS는 새해 1월 미국 라스베이거스에서 열리는 CES 2027에서 로봇 오케스트레이션 플랫폼의 신규 브랜드를 처음 선보인다고 29일 밝혔다.삼성SDS는 최근 국내외 주요 고객을 대상으로 발송한 초대장을 통해 RX 브랜드 티저 영상을 선공개했다.초대장과 티저 콘텐츠에는 플랫폼의 구체적인 명칭을 공개하지 않은 채 '삼성SDS의 로봇 오케스트레이션 플랫폼이 CES 2027에서 최초 공개된다'는 내용만 담겼다.로봇 오케스트레이션 플랫폼은 이기종 로봇을 단일 플랫폼에서 통합 관리하는 기술이다. 삼성SDS는 제조 현장의 자율화를 지원하는 방향으로 해당 플랫폼을 선보일 계획이다.신규 브랜드 명칭은 CES 2027 현장에 마련되는 삼성SDS 전시 부스에서 공개될 예정이다.삼성SDS는 이번 CES에서 AI 데이터센터·보안, AX, RX 등 세 가지 영역을 중심으로 전시 부스를 구성한다.AI 데이터센터·보안 영역에서는 기업이 AI를 안전하게 도입하기 위한 인프라와 보안 체계를 소개한다. AX 영역에서는 제조·금융 등 다양한 산업에서 추진한 업무 혁신 사례와 성과를 선보일 것으로 예상",
+    "topic": "enterprise_ai",
+    "topic_label": "🏢 기업의 AI 도입 & 업무 변화",
+    "summary": "[지디넷코리아]삼성SDS가 세계 최대 IT·가전 전시회 'CES 2027'에서 서로 다른 종류의 로봇을 통합 관리하는 로봇 오케스트레이션 플랫폼의 신규 브랜드를",
+    "thumbnail": "https://image.zdnet.co.kr/2026/12/29/8ae00426e3bd869271d8f3f9e7c58e0c.png",
+    "score": 5.941,
+    "engagement": 0,
+    "matched_keywords": [
+      "업무 혁신",
+      "현장",
+      "ax"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "noon"
+  },
+  {
+    "title": "연말정산 확인하려다 '헉'…내 정보·회사까지 '탈탈'",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=682624",
+    "source": "블로터",
+    "source_type": "rss",
+    "published_at": "2026-12-29T10:58:42+00:00",
+    "raw_excerpt": "생성형 인공지능(AI)의 발전과 잇따른 대규모 개인정보 유출 사고로 연말연시 피싱 공격에 대한 우려가 커지고 있다. 공격자가 유출된 개인정보를 바탕으로 개인별 맞춤 공격을 시도할 가능성이 높아진 데다 AI를 활용하면서 공격 수법도 정교해지고 있기 때문이다. 개인정보 탈취가 기업 내부 시스템 침해와 랜섬웨어 감염으로 이어질 수 있어 기업 차원의 보안 관리도 중요해지고 있다.29일 안랩이 발표한 보안 수칙에 따르면 주요 피싱 유형은 △연말정산 및 세금 환급 안내 △물류 및 택배 배송 알림 △신년 이벤트 안내 △금융 거래 알림 △모바일",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "생성형 인공지능(AI)의 발전과 잇따른 대규모 개인정보 유출 사고로 연말연시 피싱 공격에 대한 우려가 커지고 있다. 공격자가 유출된 개인정보를 바탕으로 개인별 맞",
+    "thumbnail": "https://cdn.bloter.net/news/thumbnail/202612/682624_298718_2311_v150.jpg",
+    "score": 5.848,
+    "engagement": 0,
+    "matched_keywords": [
+      "보안",
+      "개인정보"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "noon"
+  },
+  {
+    "title": "머스크, '그록 4.8' 성능 공개...종합 지능 순위 26위서 6위로 껑충",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218906",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-28T09:35:51+00:00",
+    "raw_excerpt": "일론 머스크 CEO가 출시를 앞둔 '그록 4.8'의 내부 성능 평가 결과를 공개했다. 기존 모델보다 종합 지능 평가 순위가 20계단 상승한 것으로, 최근 기업용 AI와 코딩 시장에서 경쟁사에 밀린 그록의 반전을 꾀하고 있다.머스크 CEO는 27일(한국시간) X를 통해 아티피셜 애널리시스(AA)의 종합 지능 지수를 기준으로 측정한 차세대 그록 모델의 내부 벤치마크 결과를 공개했다.이에 따르면 1조8000억개 매개변수 규모의 그록 4.8은 56.8점을 기록했다. 기존 '그록 4.7'의 34.4점에서 무려 22.4점 상승한 것으로, 전체",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "일론 머스크 CEO가 출시를 앞둔 '그록 4.8'의 내부 성능 평가 결과를 공개했다. 기존 모델보다 종합 지능 평가 순위가 20계단 상승한 것으로, 최근 기업용",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/218906_223710_2330.png",
+    "score": 5.41,
+    "engagement": 0,
+    "matched_keywords": [
+      "차세대"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "noon"
+  },
+  {
+    "title": "fframes - Rust 코드로 애니메이션과 동영상을 만드는 오픈소스 프레임워크",
+    "url": "https://news.hada.io/topic?id=39904&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "source_type": "rss",
+    "published_at": "2026-12-29T00:20:02+00:00",
+    "raw_excerpt": "Rust 코드로 도형과 텍스트를 배치하고 움직임을 지정해 애니메이션, 차트, 자막, 제품 시연 영상 등을 제작 특정 시간에 도형이 어디에 있고 크기가 얼마인지만 지정하면, 중간 과정은 자동으로 계산 해 자연스럽게 움직이는 영상으로 만들어 줌 SVG 벡터 그래픽과 GPU 셰이더를 조합해 도형 안에 시각 효과를 넣거나 움직이는 배경을 만들 수 있음 실시간 미리보기 에서 타임라인을 앞뒤로 이동하며 결과를 확인하거나, frame 1s 처럼 특정 시점의 한 장만 렌더링 가능 Skia 기반으로 macOS에서는 Metal, Linux에서는 Vulkan을 이용해 GPU …",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "Rust 코드로 도형과 텍스트를 배치하고 움직임을 지정해 애니메이션, 차트, 자막, 제품 시연 영상 등을 제작 특정 시간에 도형이 어디에 있고 크기가 얼마인지만",
+    "thumbnail": "https://social.news.hada.io/topic/39904/p320f12681cbd9850b7afe633e51651c",
+    "score": 5.082,
+    "engagement": 0,
+    "matched_keywords": [
+      "gpu"
+    ],
+    "source_weight": 1.0,
+    "region": "domestic",
+    "slot": "noon"
+  },
+  {
+    "title": "FastAPI에 FastMCP 기반 MCP 서버 기능 추가",
+    "url": "https://news.hada.io/topic?id=39898&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "source_type": "rss",
+    "published_at": "2026-12-28T23:43:17+00:00",
+    "raw_excerpt": "FastAPI를 mcp 옵션과 함께 설치하면 app.mcp() 로 FastMCP 기반 MCP 서버 를 만들 수 있음 파이썬 함수에 @mcp.tool 을 붙이면 AI 애플리케이션이 도구를 발견하고 호출할 수 있음 의존성이 없는 함수에 데코레이터 두 개를 붙여 HTTP 엔드포인트와 MCP 도구로 동시에 등록 할 수 있음 FastAPI의 인증 의존성은 MCP 도구에 적용되지 않으므로 MCP 서버를 보호하려면 FastMCP 인증 제공자를 별도로 설정해야 함 두 프레임워크의 Depends() 를 하나의 Annotated 타입에 함께 선언하면 동일한 의존성 함수를 재사용할 수 있음 MCP 서버 생성과 도 …",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "FastAPI를 mcp 옵션과 함께 설치하면 app.mcp() 로 FastMCP 기반 MCP 서버 를 만들 수 있음 파이썬 함수에 @mcp.tool 을 붙이면 A",
+    "thumbnail": "https://social.news.hada.io/topic/39898/pa28debd633d2c4144e8528bb03d726e",
+    "score": 5.044,
+    "engagement": 0,
+    "matched_keywords": [
+      "mcp"
+    ],
+    "source_weight": 1.0,
+    "region": "domestic",
+    "slot": "noon"
+  },
+  {
+    "title": "Claude Desktop의 숨은 기기 검사, 내 컴퓨터에서도 실행됐을까?",
+    "url": "https://news.hada.io/topic?id=39892&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "source_type": "rss",
+    "published_at": "2026-12-28T22:36:32+00:00",
+    "raw_excerpt": "umber-finch-check 는 Claude Desktop이 남긴 로컬 기록과 로그만으로 기기 검사 모듈 Umber Finch의 실행 흔적 을 찾는 Python 스크립트 Umber Finch는 로그인 후 Anthropic 서버에서 키를 받아 컴퓨터 정보를 수집할 수 있던 암호화 모듈로, 20.3155.2에서 제거됨 검사 시작부터 모듈 활성화, 서버의 보고서 수락 여부 까지 구분하고 로그에 남은 영향 버전과 사용 시점을 표시함 네트워크를 사용하지 않고 파일만 읽으며, 로그 교체나 기록 삭제로 흔적이 남지 않을 수 있어 미탐지만으로 미실행을 단정할 수 없음 macOS용 20.3155.1 코드 …",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "umber-finch-check 는 Claude Desktop이 남긴 로컬 기록과 로그만으로 기기 검사 모듈 Umber Finch의 실행 흔적 을 찾는 Pytho",
+    "thumbnail": "https://social.news.hada.io/topic/39892/pe74e240ce856b17f6b5e64515fc3a44",
+    "score": 4.974,
+    "engagement": 0,
+    "matched_keywords": [
+      "claude"
+    ],
+    "source_weight": 1.0,
+    "region": "domestic",
+    "slot": "noon"
+  },
+  {
+    "title": "OpenRouter for Uncensored Models",
+    "url": "https://openuncensored.com",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-29T01:30:04+00:00",
+    "raw_excerpt": "Article URL: https://openuncensored.com Comments URL: https://news.ycombinator.com/item?id=51097527 Points: 7 # Comments: 0",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://openuncensored.com Comments URL: https://news.ycombinator.com/item?id",
+    "thumbnail": "https://openuncensored.com/opengraph-image?9607a8cd821d50a5",
+    "score": 2.749,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "noon"
+  },
+  {
+    "title": "Removing a fraud prevention test from Claude",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-29T01:18:53+00:00",
+    "raw_excerpt": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 97 # Comments: 76",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-t",
+    "thumbnail": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png",
+    "score": 2.743,
+    "engagement": 0,
+    "matched_keywords": [
+      "claude"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "noon"
+  },
+  {
+    "title": "Humane",
+    "url": "https://www.yanirnulman.com/humane",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-29T01:13:50+00:00",
+    "raw_excerpt": "Article URL: https://www.yanirnulman.com/humane Comments URL: https://news.ycombinator.com/item?id=51097400 Points: 25 # Comments: 4",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://www.yanirnulman.com/humane Comments URL: https://news.ycombinator.com",
+    "thumbnail": "https://www.yanirnulman.com/og/humane.png",
+    "score": 2.74,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "noon"
+  },
+  {
+    "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
+    "url": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-29T01:12:08+00:00",
+    "raw_excerpt": "Article URL: https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg Comments URL: https://news.ycombinator.com/item?id=51097384 Points: 30 # Comments: 17",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sove",
+    "thumbnail": "https://static.media.ccc.de/media/congress/2026/3515-1d9f0547-13a1-53dc-913c-f0ac0450847f_preview.jpg",
+    "score": 2.739,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "noon"
+  },
+  {
+    "title": "Inference Cooperative",
+    "url": "https://inference.coop/",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-29T00:18:46+00:00",
+    "raw_excerpt": "Article URL: https://inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51096845 Points: 39 # Comments: 6",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51",
+    "thumbnail": "https://inference.coop/inference-card.png",
+    "score": 2.71,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "noon"
+  }
+]
