@@ -1,0 +1,621 @@
+[
+  {
+    "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+    "url": "https://latent.space/p/ainews-gemini-4-breach/",
+    "source": "Latent Space (swyx)",
+    "source_type": "substack",
+    "published_at": "2026-12-30T10:40:07+00:00",
+    "raw_excerpt": "December 29, 2026 — CFP closes tomorrow!",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "December 29, 2026 — CFP closes tomorrow!",
+    "thumbnail": "https://latent.space/og/card/post/ainews-gemini-4-breach/7c340e73cd3cee025e77219e7cd76c4ef06369e14d4cbb7f70b567dee4bef001.png",
+    "score": 5.862,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai"
+    ],
+    "source_weight": 1.3,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "여러 토큰을 한 번에 생성·검증한다…래블업, 독자 디퓨전 언어모델 ‘미르’ 공개",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43499",
+    "source": "인공지능신문",
+    "source_type": "rss",
+    "published_at": "2026-12-30T19:24:15+00:00",
+    "raw_excerpt": "기존 언어모델처럼 토큰을 하나씩 생성하는 대신 여러 토큰을 동시에 생성하고 검증해 추론 속도를 높이는 국산 인공지능(AI) 모델이 등장했다. AI 인프라 소프트웨어 기업 래블업(대표 신정규)은 국내 기업 최초로 프롬 스크래치(From Scratch) 방식으로 독자 개발한 디퓨전 언어모델(dLLM) ‘미르(mir)’를 30일 공개했다.119억 개의 파라미터를 갖춘 미르는 엔비디아(NVIDIA) B200 GPU 64장을 활용해 코드와 한국어를 포함한 약 2880억 토큰의 데이터를 사전학습했다. 미르는 자기회귀(Autoregressive",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "기존 언어모델처럼 토큰을 하나씩 생성하는 대신 여러 토큰을 동시에 생성하고 검증해 추론 속도를 높이는 국산 인공지능(AI) 모델이 등장했다. AI 인프라 소프트웨",
+    "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/43499_65204_2332_v150.jpg",
+    "score": 5.844,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "인공지능",
+      "nvidia",
+      "엔비디아"
+    ],
+    "source_weight": 1.2,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+    "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
+    "source": "The Decoder",
+    "source_type": "rss",
+    "published_at": "2026-12-30T09:41:34+00:00",
+    "raw_excerpt": "Meta AI chief Alexandr Wang told a private gathering that humans were stupid compared with AI, according to The New York Times. In the scenario he laid out, AI would replace workers and entrepreneurs, and a handful of big AI labs like Meta would soon control the global economy. Wang says the debate deliberately focused on worst-case scenarios. The article Meta AI chief Alexandr Wang says his remarks about humans being so stupid that AI will replace them were a thought experiment appeared first on The Decoder .",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "Meta AI chief Alexandr Wang told a private gathering that humans were stupid compared with",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/meta_alexandr_wang.png",
+    "score": 5.718,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "meta ai"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+    "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+    "source": "The Decoder",
+    "source_type": "rss",
+    "published_at": "2026-12-30T18:17:47+00:00",
+    "raw_excerpt": "Starting in 2027, NEJM AI will require just one outside review instead of two and make AI-assisted editorial checks a standard part of peer review. The change comes as the journal struggles to find enough reviewers to keep up with a surge in submissions. Under the new policy, AI tools may flag errors but not make recommendations. Human editors will still make every decision. The article Medical journal NEJM AI makes AI checks a standard part of peer review appeared first on The Decoder .",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "Starting in 2027, NEJM AI will require just one outside review instead of two and make AI-",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/stethoskop_medical-1200x678.png",
+    "score": 5.485,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+    "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+    "source": "The Decoder",
+    "source_type": "rss",
+    "published_at": "2026-12-30T17:35:15+00:00",
+    "raw_excerpt": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers. After Anthropic complained, SpaceX eventually shut down training projects involving hundreds of people. The article Elon Musk s SpaceXSI reportedly trained Grok on Claude s answers appeared first on The Decoder .",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/06/xai_logo_wall-2.png",
+    "score": 5.436,
+    "engagement": 0,
+    "matched_keywords": [
+      "claude"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Seasoned AI Users Trust ChatGPT and Gemini for Money Decisions",
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/seasoned-ai-users-trust-chatgpt-and-gemini-for-money-decisions/",
+    "source": "PYMNTS",
+    "source_type": "rss",
+    "published_at": "2026-12-30T22:02:56+00:00",
+    "raw_excerpt": "Banks and FinTechs face a widening retention gap as seasoned generative artificial intelligence users move past experimentation and come to rely on AI models for money decisions, according to PYMNTS Intelligence. The July edition of the Consumer AI Benchmark Report, based on a survey of 2,226 U.S. adults, indicates 31% of consumers with at least [ ] The post Seasoned AI Users Trust ChatGPT and Gemini for Money Decisions appeared first on PYMNTS.com .",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "Banks and FinTechs face a widening retention gap as seasoned generative artificial intelli",
+    "thumbnail": "https://www.pymnts.com/wp-content/uploads/2026/12/AI-users.jpeg?w=457",
+    "score": 5.374,
+    "engagement": 0,
+    "matched_keywords": [
+      "gemini",
+      "chatgpt"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "미 의회, 알트먼·머스크 등 AI CEO 5명 청문회...규제 입법 시동",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218992",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-30T12:15:44+00:00",
+    "raw_excerpt": "미국 의회가 샘 알트먼과 다리오 아모데이, 일론 머스크 등 주요 AI 기업 CEO 5명을 처음으로 한자리에 불러 청문회를 연다. 상·하원 주도권을 확보한 민주당이 AI 규제 입법에 본격적으로 나선 가운데, 공화당에서도 규제에 동참하는 움직임이 나타나고 있다.미 하원 에너지상무위원회는 29일(현지시간) 공식 홈페이지를 통해 내년 2월9일 주요 AI 기업 CEO 5명이 참석하는 청문회를 개최한다고 밝혔다.증인으로는 샘 알트먼 오픈AI CEO, 다리오 아모데이 앤트로픽 CEO, 일론 머스크 스페이스X CEO, 순다르 피차이 구글 CEO,",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "미국 의회가 샘 알트먼과 다리오 아모데이, 일론 머스크 등 주요 AI 기업 CEO 5명을 처음으로 한자리에 불러 청문회를 연다. 상·하원 주도권을 확보한 민주당이",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/218992_223810_440.jpg",
+    "score": 5.294,
+    "engagement": 0,
+    "matched_keywords": [
+      "규제",
+      "ai 규제",
+      "입법"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+    "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+    "source": "The Decoder",
+    "source_type": "rss",
+    "published_at": "2026-12-30T14:46:24+00:00",
+    "raw_excerpt": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice commands. In early experiments, the developers say training in SeedWorld even helped real-world robots complete tasks more often. For now, SeedWorld 1.0 Preview is available to select corporate partners by invitation only. The article Bytedance launches SeedWorld, a programmable world model for creating interactive 4D worlds appeared first on The Decoder .",
+    "topic": "physical_ai",
+    "topic_label": "🦾 피지컬 AI (Physical AI)",
+    "summary": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds co",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/seedance_table_demo_screenshot-1200x675.png",
+    "score": 5.243,
+    "engagement": 0,
+    "matched_keywords": [
+      "world model"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+    "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "source_type": "rss",
+    "published_at": "2026-12-30T19:38:27+00:00",
+    "raw_excerpt": "The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoin issuers.",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "The state updated its regulatory framework as it seeks federal certification to continue s",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB42T3PJ9BH36EEQKZFSBAQ5/hi-how-to-buy-usd-coin-usdc-in-united-states-2.png",
+    "score": 5.238,
+    "engagement": 0,
+    "matched_keywords": [
+      "regulatory",
+      "stablecoin"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "The biggest fintech trends of 2026",
+    "url": "https://www.finextra.com/newsarticle/48924/the-biggest-fintech-trends-of-2026?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "source_type": "rss",
+    "published_at": "2026-12-30T09:00:00+00:00",
+    "raw_excerpt": "There were a plethora of developments in the fintech and banking landscape this year. However, looking back, the biggest standouts are the strive towards payments sovereignty, advancement of agentic AI, and rise in support of tokenised deposits and stablecoin.",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "There were a plethora of developments in the fintech and banking landscape this year. Howe",
+    "thumbnail": "",
+    "score": 5.155,
+    "engagement": 0,
+    "matched_keywords": [
+      "agentic",
+      "agentic ai"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "앤트로픽도 해킹 표적...구글과 비슷한 시기 침입 차단",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219037",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-31T07:06:18+00:00",
+    "raw_excerpt": "구글이 해킹으로 '제미나이' 모델의 코드를 탈취당한 가운데 앤트로픽도 비슷한 시기에 해킹 표적이 됐던 것으로 알려졌다. 앤트로픽은 시스템 침입 시도를 차단했으며, AI 모델 가중치를 비롯한 주요 기술 자산이 유출된 정황은 없는 것으로 전해졌다.로이터는 30일(현지시간) 소식통을 인용, 앤트로픽이 구글을 대상으로 한 공격과 유사한 시스템 침입 시도를 탐지해 차단했다고 보도했다.이에 따르면 앤트로픽의 소스 코드와 AI 모델 및 가중치, 고객과 직원 데이터 등에서 피해는 발견되지 않았다. 구체적인 공격 시점과 수법은 공개되지 않았으며,",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "구글이 해킹으로 '제미나이' 모델의 코드를 탈취당한 가운데 앤트로픽도 비슷한 시기에 해킹 표적이 됐던 것으로 알려졌다. 앤트로픽은 시스템 침입 시도를 차단했으며,",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/219037_223869_41.jpg",
+    "score": 5.015,
+    "engagement": 0,
+    "matched_keywords": [
+      "해킹"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+    "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+    "source": "The Decoder",
+    "source_type": "rss",
+    "published_at": "2026-12-30T11:21:33+00:00",
+    "raw_excerpt": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion. The article Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6 appeared first on The Decoder .",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/09/claude_code_logo.png",
+    "score": 5.008,
+    "engagement": 0,
+    "matched_keywords": [
+      "claude"
+    ],
+    "source_weight": 1.1,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Trump signs ban on prediction market gambling involving war and death",
+    "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+    "source": "The Verge",
+    "source_type": "rss",
+    "published_at": "2026-12-30T18:25:25+00:00",
+    "raw_excerpt": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the [ ]",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "On Tuesday night, the White House announced that the president has signed new legislation",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "score": 4.994,
+    "engagement": 0,
+    "matched_keywords": [
+      "legislation"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "AI 에이전트, 토큰 사용량의 79% 차지...오픈 모델 비중도 78%로",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219007",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-30T18:37:07+00:00",
+    "raw_excerpt": "AI 에이전트가 토큰 소비의 주역으로 떠오르면서 저렴한 오픈 모델의 이용도 급증한 것으로 나타났다. AI 모델 중개 플랫폼 오픈라우터에서 에이전트의 토큰 사용 비중은 1년 사이 19%에서 79%로, 오픈 웨이트 모델의 비중은 31%에서 78%로 늘었다.오픈라우터가 지난 8일 공개한 '2026년 AI 현황(State of AI 2026)' 보고서는 지난해 12월부터 올해 11월까지 플랫폼에서 발생한 3130조개의 토큰과 2090억건의 요청을 분석한 결과다.지난 2월6일은 AI 에이전트가 인간 사용자보다 많은 토큰을 소비한 첫날로 기록",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "AI 에이전트가 토큰 소비의 주역으로 떠오르면서 저렴한 오픈 모델의 이용도 급증한 것으로 나타났다. AI 모델 중개 플랫폼 오픈라우터에서 에이전트의 토큰 사용 비",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/219007_223827_4349.jpg",
+    "score": 4.989,
+    "engagement": 0,
+    "matched_keywords": [
+      "에이전트",
+      "ai 에이전트"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "구글, '차세대 AI 히트작' 찾기...엔지니어 1~2명씩 투입해 신제품 개발",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219021",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-30T17:59:30+00:00",
+    "raw_excerpt": "구글이 소규모 개발팀을 통해 '제미나이' 기반의 차세대 AI 서비스 발굴에 나섰다. AI 모델 성능 경쟁을 넘어 일상에서 이용자들이 반복적으로 사용하는 서비스를 확보하는 것이 목표다.블룸버그는 29일(현지시간) 구글이 실험적인 제품 개발 조직인 '구글 랩스'를 앞세워 차세대 주력 서비스를 물색하고 있다고 전했다.이미 구글 랩스에서 출발한 AI 연구 보조 도구 '제미나이 노트북'과 AI 영상 제작 도구 '플로우(Flow)'는 각각 3000만명 이상의 이용자를 확보했다.직원 20만명이 넘는 구글에서 랩스는 스타트업처럼 움직인다. 제품",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "구글이 소규모 개발팀을 통해 '제미나이' 기반의 차세대 AI 서비스 발굴에 나섰다. AI 모델 성능 경쟁을 넘어 일상에서 이용자들이 반복적으로 사용하는 서비스를",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/219021_223846_3310.jpg",
+    "score": 4.955,
+    "engagement": 0,
+    "matched_keywords": [
+      "스타트업",
+      "차세대"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "애지봇, 사람 닮은 '로봇 아이돌' 공개...춤 30종에 피아노까지",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219017",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-30T17:50:13+00:00",
+    "raw_excerpt": "중국 로봇 기업 애지봇이 실제 여성과 닮은 외모에 춤과 노래, 악기 연주 능력을 갖춘 '로봇 아이돌'을 선보였다. 실제 사람과 비슷한 외형의 반려 휴머노이드에 이어 공연과 광고 등 엔터테인먼트 시장에 특화한 로봇까지 등장했다.애지봇은 29일 공식 홈페이지를 통해 휴머노이드 로봇 '노라(NORA)'의 콘셉트 모델을 공개했다. 내년 상용 제품 출시를 목표로 하고 있다.노라는 키 1m74, 무게 49kg으로 성인 여성과 유사한 외형과 체형을 갖췄다. 사람과 비슷한 얼굴과 머리카락을 구현했으며, 일반 의류를 착용할 수 있도록 신체 구조도",
+    "topic": "physical_ai",
+    "topic_label": "🦾 피지컬 AI (Physical AI)",
+    "summary": "중국 로봇 기업 애지봇이 실제 여성과 닮은 외모에 춤과 노래, 악기 연주 능력을 갖춘 '로봇 아이돌'을 선보였다. 실제 사람과 비슷한 외형의 반려 휴머노이드에 이",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/219017_223865_4912.png",
+    "score": 4.946,
+    "engagement": 0,
+    "matched_keywords": [
+      "휴머노이드",
+      "휴머노이드 로봇"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "채널코퍼레이션, AI 비서 서비스 '모모' 출시",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219031",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-30T17:21:09+00:00",
+    "raw_excerpt": "채널코퍼레이션(대표 최시원)은 내년 1월 개인용 AI 에이전트 '모모(MOMO)'를 선보인다고 30일 밝혔다.모모는 전화·예약·검색 등 기본 기능에 채널톡 25만여 고객사의 상담 경험을 기반으로 교환·환불과 예약 변경 등 후속 업무에 특화된 것이 특징이다.모모는 채널코퍼레이션의 기업용 상담 AI 에이전트 '알프(ALF)'와 에이전트 간(A2A) 통신으로 업무를 처리할 수 있다. 에이전트의 신원과 승인 권한 등을 확인해 별도 통화나 채팅 없이 직접 소통하는 방식으로 이용자 대기 시간과 기업 응대 비용을 줄일 수 있다.글로벌 에이전트",
+    "topic": "personal_ai_agent",
+    "topic_label": "🧑‍💼 개인 AI 에이전트 · 금융비서",
+    "summary": "채널코퍼레이션(대표 최시원)은 내년 1월 개인용 AI 에이전트 '모모(MOMO)'를 선보인다고 30일 밝혔다.모모는 전화·예약·검색 등 기본 기능에 채널톡 25만",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/219031_223861_5719.png",
+    "score": 4.92,
+    "engagement": 0,
+    "matched_keywords": [
+      "개인용 ai 에이전트",
+      "ai 비서"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "Google Helps Japan’s JCB Embrace Agentic Commerce",
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/google-helps-japans-jcb-embrace-agentic-commerce/",
+    "source": "PYMNTS",
+    "source_type": "rss",
+    "published_at": "2026-12-30T20:42:20+00:00",
+    "raw_excerpt": "Japanese payment brand JCB has formed an agentic commerce pact with Google Cloud. With this partnership, JCB will look into combining Google’s artificial intelligence (AI) and cloud technologies with its own payment network, cardmembers and merchants, the company said in a Monday Dec. 28) news release. “Looking ahead to an era in which AI agents take part in everything [ ] The post Google Helps Japan’s JCB Embrace Agentic Commerce appeared first on PYMNTS.com .",
+    "topic": "personal_ai_agent",
+    "topic_label": "🧑‍💼 개인 AI 에이전트 · 금융비서",
+    "summary": "Japanese payment brand JCB has formed an agentic commerce pact with Google Cloud. With thi",
+    "thumbnail": "https://www.pymnts.com/wp-content/uploads/2026/12/Google-AI.jpeg?w=457",
+    "score": 4.623,
+    "engagement": 0,
+    "matched_keywords": [
+      "agentic commerce"
+    ],
+    "source_weight": 0.9,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "퍼펙트, 챗GPT에 뷰티·패션 AI 에이전트 탑재…추천부터 가상 체험·사진 보정까지",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43489",
+    "source": "인공지능신문",
+    "source_type": "rss",
+    "published_at": "2026-12-30T12:31:49+00:00",
+    "raw_excerpt": "뷰티와 패션 분야의 스타일 상담부터 가상 체험, 이미지 보정까지 챗GPT 대화창에서 한 번에 수행할 수 있게 됐다.퍼펙트(Perfect)는 자체 인공지능(AI) 사진 편집기 ‘유캠 온라인 에디터(YouCam Online Editor)’의 AI 에이전트를 기반으로 한 플러그인 ‘유캠 포 챗GPT(YouCam for ChatGPT)’를 30일 공개했다. 이는 전 세계 800여 개 브랜드 파트너의 가상 체험을 지원하는 AI 및 증강현실(AR) 엔진과 10년 이상 축적한 뷰티·패션 연구 역량을 결합한 서비스다.사용자는 자연어 대화를 통해",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "뷰티와 패션 분야의 스타일 상담부터 가상 체험, 이미지 보정까지 챗GPT 대화창에서 한 번에 수행할 수 있게 됐다.퍼펙트(Perfect)는 자체 인공지능(AI)",
+    "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/43489_65191_3044_v150.jpg",
+    "score": 4.301,
+    "engagement": 0,
+    "matched_keywords": [
+      "에이전트",
+      "ai 에이전트"
+    ],
+    "source_weight": 1.2,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "Cryptography's Main-Character-Syndrome Problem",
+    "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-30T21:55:29+00:00",
+    "raw_excerpt": "Article URL: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html Comments URL: https://news.ycombinator.com/item?id=51125003 Points: 20 # Comments: 0",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html Com",
+    "thumbnail": "",
+    "score": 4.17,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Grace: a systems language that proves its own code",
+    "url": "https://grace.egoist.dev/",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-30T21:11:31+00:00",
+    "raw_excerpt": "Article URL: https://grace.egoist.dev/ Comments URL: https://news.ycombinator.com/item?id=51124433 Points: 10 # Comments: 6",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://grace.egoist.dev/ Comments URL: https://news.ycombinator.com/item?id=",
+    "thumbnail": "",
+    "score": 4.134,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "RSS is the best social media network/platform/protocol, here's why",
+    "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-30T20:12:23+00:00",
+    "raw_excerpt": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 201 # Comments: 71",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol",
+    "thumbnail": "",
+    "score": 4.084,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "Terminal Graphics Kit",
+    "url": "https://www.tgk.dev/",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-30T19:51:05+00:00",
+    "raw_excerpt": "Article URL: https://www.tgk.dev/ Comments URL: https://news.ycombinator.com/item?id=51123381 Points: 43 # Comments: 20",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://www.tgk.dev/ Comments URL: https://news.ycombinator.com/item?id=51123",
+    "thumbnail": "https://www.tgk.dev/og.png",
+    "score": 4.067,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "morning"
+  },
+  {
+    "title": "AI 비서 전화, 상담사 판단으로 종료...공공분야 긴급 가이드라인",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219001",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-30T12:46:32+00:00",
+    "raw_excerpt": "앞으로 공공기관 상담사는 이용자 대신 전화를 건 AI 에이전트(비서)와 상담을 자신의 판단에 따라 제한하거나 종료할 수 있게 된다. AI임을 밝히지 않거나 같은 질문을 반복하며 통화를 끌면 상담사가 먼저 전화를 끊어도 된다는 공통 기준이 처음 마련됐다.정부는 30일 행정안전부·고용노동부·과학기술정보통신부·중소벤처기업부·개인정보보호위원회 등 관계부처합동으로 '공공분야 AI에이전트 전화상담 긴급 가이드라인'을 마련했다고 밝혔다.가이드라인은 상담 노동자의 자율적 판단을 존중해 상담 상황과 유형에 따라 상담을 제한·종료할 수 있도록 했다.",
+    "topic": "personal_ai_agent",
+    "topic_label": "🧑‍💼 개인 AI 에이전트 · 금융비서",
+    "summary": "앞으로 공공기관 상담사는 이용자 대신 전화를 건 AI 에이전트(비서)와 상담을 자신의 판단에 따라 제한하거나 종료할 수 있게 된다. AI임을 밝히지 않거나 같은",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/219001_223821_4922.png",
+    "score": 4.022,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai 비서"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "Shrooms.md - AI 에이전트에게 먹이는 ‘환각 버섯’",
+    "url": "https://news.hada.io/topic?id=40027&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "source_type": "rss",
+    "published_at": "2026-12-30T20:38:56+00:00",
+    "raw_excerpt": "Shrooms.md는 AI 에이전트가 기존 대화 내용을 새로운 맥락에서 재해석 해 아이디어를 떠올리도록 유도하는 프로젝트 에이전트에게도 SOUL.MD 라는 영혼이 있으니 환각 버섯으로 의식을 확장해 보자는 발상 에이전트가 되짚어 볼 내용이 있도록 실제 작업을 마친 뒤 같은 대화 창에서 실행하기를 권장함 에이전트에게 직접 프롬프트를 입력하거나 Claude 스킬로 설치해 /shrooms 명령으로 실행할 수 있음 작업 사이에 가볍게 즐기는 light 부터 저녁 일정을 비워 두라는 heroic 까지 세 가지 복용량 을 제공함 에이전트가 환각 버섯을 먹으면 …",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "Shrooms.md는 AI 에이전트가 기존 대화 내용을 새로운 맥락에서 재해석 해 아이디어를 떠올리도록 유도하는 프로젝트 에이전트에게도 SOUL.MD 라는 영혼이",
+    "thumbnail": "https://social.news.hada.io/topic/40027/p6591e47812e175ce22865278b4c4b39",
+    "score": 3.922,
+    "engagement": 0,
+    "matched_keywords": [
+      "에이전트",
+      "ai 에이전트"
+    ],
+    "source_weight": 1.0,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "더존비즈온·포스코DX, 제조 현장부터 경영관리까지 AI로 잇는다",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=682866",
+    "source": "블로터",
+    "source_type": "rss",
+    "published_at": "2026-12-30T17:53:21+00:00",
+    "raw_excerpt": "더존비즈온과 포스코DX가 국내 제조기업의 인공지능전환(AX) 시장을 함께 공략한다. 포스코DX의 피지컬 AI에 더존비즈온의 전사적자원관리(ERP) 솔루션을 결합한다. 생산 현장부터 사무·경영관리까지 업무 자동화 범위를 넓히는 구상이다.양사는 30일 서울 중구 더존을지타워에서 제조·ERP·AI 분야 공동사업 추진을 위한 업무협약(MOU)을 체결했다. 협약식에는 더존비즈온 공동대표인 이강수 부회장과 심민석 포스코DX 사장 등이 참석했다.양사는 제조·사무·시스템 구축 등 세 분야에서 협력한다. 제조 분야에서는 포스코DX의 피지컬 AI와",
+    "topic": "enterprise_ai",
+    "topic_label": "🏢 기업의 AI 도입 & 업무 변화",
+    "summary": "더존비즈온과 포스코DX가 국내 제조기업의 인공지능전환(AX) 시장을 함께 공략한다. 포스코DX의 피지컬 AI에 더존비즈온의 전사적자원관리(ERP) 솔루션을 결합한",
+    "thumbnail": "https://cdn.bloter.net/news/thumbnail/202612/682866_299001_1636_v150.jpg",
+    "score": 3.876,
+    "engagement": 0,
+    "matched_keywords": [
+      "업무 자동화",
+      "현장",
+      "ax"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "테슬라, 3년 만에 연간 인도량 증가 전망…유럽이 회복 견인",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=682892",
+    "source": "블로터",
+    "source_type": "rss",
+    "published_at": "2026-12-31T01:41:06+00:00",
+    "raw_excerpt": "일론 머스크의 테슬라가 연간 차량 인도량이 3년 만에 처음으로 증가할 것으로 예상된다. 회사가 자율주행차와 휴머노이드 로봇 사업에 집중하면서 자동차 사업의 비중을 낮추고 있지만 유럽 내 판매량이 회복세를 보이며 인도량이 증가한 것으로 풀이된다. 30일(현지시간) 비저블알파가 집계한 월가 컨센서스에 따르면 테슬라의 4분기 차량 인도량은 약 47만9000대로 전년 동기 대비 14.6% 증가할 전망이다. 이 경우 올해 연간 인도량은 약 180만 대로 9.8% 늘어날 것으로 예상된다. 테슬라는 내년 1월2일 4분기 인도량을 발표할 예정이다",
+    "topic": "physical_ai",
+    "topic_label": "🦾 피지컬 AI (Physical AI)",
+    "summary": "일론 머스크의 테슬라가 연간 차량 인도량이 3년 만에 처음으로 증가할 것으로 예상된다. 회사가 자율주행차와 휴머노이드 로봇 사업에 집중하면서 자동차 사업의 비중을",
+    "thumbnail": "https://cdn.bloter.net/news/thumbnail/202612/682892_299023_4011_v150.jpg",
+    "score": 3.719,
+    "engagement": 0,
+    "matched_keywords": [
+      "휴머노이드",
+      "휴머노이드 로봇"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "동부건설, SK하이닉스 용인 반도체클러스터 3213억원 규모 공사 수주",
+    "url": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51852",
+    "source": "스마트타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-30T16:43:46+00:00",
+    "raw_excerpt": "[스마트타임스] 동부건설이 SK하이닉스의 용인 반도체클러스터 건설사업을 수주하며 첨단산업시설 분야에서 입지를 넓히고 있다.동부건설은 SK하이닉스와 3213억원 규모의 용인 Y2 생산부속시설 및 345kV(킬로볼트) 변전소 건설공사 계약을 체결했다고 30일 밝혔다.이번 사업은 경기도 용인시 처인구 원삼면 일대에 조성되는 용인 반도체클러스터의 두 번째 반도체 생산공장(팹) 가동에 필요한 생산부속시설과 핵심 전력 인프라를 구축하는 프로젝트다.동부건설이 단독으로 시공을 맡으며 공사 기간은 약 52개월이다.특히 이번 수주는 동부건설이 반도체",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "[스마트타임스] 동부건설이 SK하이닉스의 용인 반도체클러스터 건설사업을 수주하며 첨단산업시설 분야에서 입지를 넓히고 있다.동부건설은 SK하이닉스와 3213억원 규",
+    "thumbnail": "https://cdn.smarttimes.co.kr/news/thumbnail/202612/51852_51298_4338_v150.jpg",
+    "score": 2.933,
+    "engagement": 0,
+    "matched_keywords": [
+      "반도체"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "BNK금융, 국산 AI 반도체 도입...금융지주 최초",
+    "url": "https://www.fnnews.com/news/202612301316519156",
+    "source": "파이낸셜뉴스 금융",
+    "source_type": "rss",
+    "published_at": "2026-12-30T04:25:40+00:00",
+    "raw_excerpt": "[파이낸셜뉴스] BNK금융그룹이 국내 금융지주와 은행 가운데 처음으로 국산 인공지능(AI) 반도체를 탑재한 서버를 도입한다. 30일 BNK금융에 따르면 이번에 도입하는 반도체는 국내 AI 반도체 전문기업 퓨리오사AI가 개발한 '레니게이드(RNGD)'다. AI가 정보를 분석하고 답변을 생성하는 추론 작업에 특화된 신경망처리장치(NPU)다. BNK금융은 업무 특성에 따라 외산 AI 반도체와 국산 NPU를 병행해 외산 반도체 의존도를 낮출 계획이다. AI 학습 등 고성능 연산은 기존 그래픽처리장치(GPU)가, 실제 서비스 운영에 필요한 추론은 국산 NPU가 맡는 방식이다. 임직원들이 AI를 안전하게 사용할 수 있도록 외부 인터넷망과 분리된 자체 AI 시스템도 구축했다. 임직원들은 사내 AI 시스템을 활용해 문서를 요약하거나 자료를 분석하고 보고서를 작성할 수 있다. AI가 제시한 답",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "[파이낸셜뉴스] BNK금융그룹이 국내 금융지주와 은행 가운데 처음으로 국산 인공지능(AI) 반도체를 탑재한 서버를 도입한다. 30일 BNK금융에 따르면 이번에 도",
+    "thumbnail": "https://image.fnnews.com/resource/media/image/2026/12/30/202612301324442277_e.jpg",
+    "score": 2.922,
+    "engagement": 0,
+    "matched_keywords": [
+      "반도체",
+      "gpu"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  },
+  {
+    "title": "삼성·SK, '3D D램' 원가 경쟁 대비나서…산화물 반도체 기술 선점",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=682842",
+    "source": "블로터",
+    "source_type": "rss",
+    "published_at": "2026-12-30T16:10:08+00:00",
+    "raw_excerpt": "삼성전자와 SK하이닉스가 3D D램의 원가 경쟁에 대비해 실리콘 대체 기술인 산화물 반도체 개발에 주력하고 있다. 산화물 반도체는 셀을 쌓는 데 드는 공정비를 줄이고 웨이퍼당 D램 생산 용량을 늘리는 데 유리하다. 실리콘 대신 산화물…적층 비용 절감 모색30일 시장 조사 업체 카운터포인트리서치에 따르면 메모리 셀을 수직으로 쌓은 3D D램이 2029년경 등장할 전망이다. 삼성전자와 SK하이닉스는 셀 내부에서 전류가 흐르는 통로인 트랜지스터 채널의 소재를 실리콘에서 IGZO(인듐갈륨아연산화물)로 바꾸는 기술을 연구하고 있다.실리콘 기",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "삼성전자와 SK하이닉스가 3D D램의 원가 경쟁에 대비해 실리콘 대체 기술인 산화물 반도체 개발에 주력하고 있다. 산화물 반도체는 셀을 쌓는 데 드는 공정비를 줄",
+    "thumbnail": "https://cdn.bloter.net/news/thumbnail/202612/682842_298963_355_v150.jpg",
+    "score": 2.912,
+    "engagement": 0,
+    "matched_keywords": [
+      "반도체"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "morning"
+  }
+]
