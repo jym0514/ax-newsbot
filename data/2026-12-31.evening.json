@@ -1,0 +1,580 @@
+[
+  {
+    "title": "오라클, 오픈AI 자체 칩 구매에 21조원 대출 확보...브로드컴, 엔비디아 압박",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219062",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-31T13:19:54+00:00",
+    "raw_excerpt": "오라클이 오픈AI의 자체 AI 반도체를 구매하기 위해 브로드컴으로부터 최대 157억달러(약 21조원)를 빌리기로 한 것으로 알려졌다. 브로드컴이 반도체 공급에 이어 금융 지원까지 맡으며 엔비디아와의 경쟁에 나섰다.디 인포메이션은 29일(현지시간) 복수의 관계자를 인용해 브로드컴이 오라클의 오픈AI 자체 AI 반도체 '할라페뇨' 구매를 위한 자금을 지원하기로 했다고 전했다.오라클과 브로드컴은 각각 규제 당국에 제출한 자료를 통해 최대 157억달러 규모의 대출 계약을 공개했으나, 거래 상대방과 구체적인 구매 대상은 밝히지 않았다.오라클",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "오라클이 오픈AI의 자체 AI 반도체를 구매하기 위해 브로드컴으로부터 최대 157억달러(약 21조원)를 빌리기로 한 것으로 알려졌다. 브로드컴이 반도체 공급에 이",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/219062_223898_318.png",
+    "score": 9.123,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "오픈ai",
+      "엔비디아"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "evening"
+  },
+  {
+    "title": "카카오, AI 에이전트 안전 기준 강화...AI·기술윤리 보고서 발간",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219057",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-31T12:18:25+00:00",
+    "raw_excerpt": "카카오(대표 정신아)가 결제·계약·데이터 삭제 등과 같이 되돌리기 어려운 작업을 AI 에이전트가 수행할 때에는 사람의 사전 승인을 받도록 하는 등 자율 에이전트 안전 관리 기준을 강화했다.카카오는 새 AI 윤리 원칙과 이행 체계를 담은 '2026 카카오 그룹 AI·기술윤리 보고서'를 발간했다고 31일 밝혔다.새 윤리 원칙 'SPIRIT'은 안전성, 프라이버시 보호, 공정성·포용성, 책임성, 이용자 주체성, 투명성과 신뢰성 등 6가지로 구성된다. 이를 실천 방안으로 구체화하는 이행 체계로 'NORMA'를 설정했다.카카오는 지난 11월",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "카카오(대표 정신아)가 결제·계약·데이터 삭제 등과 같이 되돌리기 어려운 작업을 AI 에이전트가 수행할 때에는 사람의 사전 승인을 받도록 하는 등 자율 에이전트",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/219057_223893_543.jpg",
+    "score": 9.04,
+    "engagement": 0,
+    "matched_keywords": [
+      "에이전트",
+      "자율 에이전트",
+      "ai 에이전트"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "evening"
+  },
+  {
+    "title": "처음 보는 환경에서도 200개 작업 척척…샤오미, 범용 로봇 파운데이션 모델 공개",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43514",
+    "source": "인공지능신문",
+    "source_type": "rss",
+    "published_at": "2026-12-31T17:56:09+00:00",
+    "raw_excerpt": "중국 샤오미(Xiaomi)가 학습 과정에서 경험하지 못한 새로운 환경에서도 사람의 자연어 지시를 이해하고 다양한 작업을 수행하는 범용 로봇 파운데이션 모델을 선보이며 피지컬 AI(Physical AI) 기술 경쟁에 속도를 높이고 있다.샤오미 로보틱스 연구팀은 30일(현지시간) 실세계 환경에서 로봇의 범용성과 자율성, 장시간 작업 수행 능력을 강화한 차세대 로봇 파운데이션 모델 ‘샤오미 로보틱스 2(Xiaomi-Robotics-2, XR-2)’를 공개했다.기존 로봇은 특정 작업을 안정적으로 수행하기 위해 상당한 양의 데이터를 수집하고",
+    "topic": "physical_ai",
+    "topic_label": "🦾 피지컬 AI (Physical AI)",
+    "summary": "중국 샤오미(Xiaomi)가 학습 과정에서 경험하지 못한 새로운 환경에서도 사람의 자연어 지시를 이해하고 다양한 작업을 수행하는 범용 로봇 파운데이션 모델을 선보",
+    "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/43514_65222_5559_v150.jpg",
+    "score": 8.767,
+    "engagement": 0,
+    "matched_keywords": [
+      "physical ai",
+      "피지컬 ai",
+      "로봇 파운데이션 모델"
+    ],
+    "source_weight": 1.2,
+    "region": "domestic",
+    "slot": "evening"
+  },
+  {
+    "title": "세계 곳곳서 연말 연쇄 해킹...프랑스 총리 \"AI로 사이버 공격 산업화\"",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219076",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-31T16:28:32+00:00",
+    "raw_excerpt": "프랑스와 싱가포르, 호주 등 세계 각국에서 연말 사이버 공격이 잇따르면서 정부 기관과 은행, 공항, 병원, 유통업체 등이 피해를 입고 있다. AI의 발전으로 해킹 속도가 빨라지고 대규모 공격이 쉬워지면서 개인정보 유출을 넘어 금융과 유통 등 일상생활에 직접적인 피해가 발생하고 있다.세바스티앵 르코르뉘 프랑스 총리는 30일(현지시간) X를 통해 \"프랑스는 전례 없는 규모와 강도의 사이버 공격에 직면했다\"라며 \"AI로 사이버 공격이 산업화하면서 우리와 해외 파트너들의 사이버 방어 능력이 시험대에 올랐다\"라고 밝혔다.프랑스에서는 이번 주",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "프랑스와 싱가포르, 호주 등 세계 각국에서 연말 사이버 공격이 잇따르면서 정부 기관과 은행, 공항, 병원, 유통업체 등이 피해를 입고 있다. AI의 발전으로 해킹",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/219076_223914_2134.jpg",
+    "score": 8.404,
+    "engagement": 0,
+    "matched_keywords": [
+      "해킹",
+      "개인정보"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "evening"
+  },
+  {
+    "title": "GPT-6.3, 재학습 없이 다른 AI '수리'...성능 손실 78% 복구",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219065",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-31T15:51:42+00:00",
+    "raw_excerpt": "오픈AI의 'GPT-6.3'이 추가 학습 없이 다른 AI 모델의 가중치를 직접 바꿔 특정 행동을 설정하고, 학습 도중 성능이 무너진 모델까지 복구하는 데 성공했다. AI가 다른 AI의 내부를 직접 분석하고 수정해 모델의 학습 과정에 개입할 수 있음을 보여준 연구다.저장대학교와 상하이테크대학교, 맥스루프 AI 연구진은 28일 논문 '에이전트가 모델 가중치를 다시 쓸 수 있을 때(When Agents Can Rewrite Model Weights)'를 공개하고 29일 수정본을 발표했다.가중치는 AI가 정보를 처리하고 답변을 생성하는 방",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "오픈AI의 'GPT-6.3'이 추가 학습 없이 다른 AI 모델의 가중치를 직접 바꿔 특정 행동을 설정하고, 학습 도중 성능이 무너진 모델까지 복구하는 데 성공했다",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/219065_223902_2156.png",
+    "score": 8.354,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "오픈ai"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "evening"
+  },
+  {
+    "title": "알리바바, '큐원 이미지 3.5' 출시...\"500번 수정해도 원본 유지\"",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219068",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-31T15:05:00+00:00",
+    "raw_excerpt": "알리바바가 이미지를 100회 이상 연속 수정해도 기존 세부 묘사를 유지할 수 있는 이미지 생성·편집 모델을 출시했다. 오픈AI와 구글의 최신 모델에 근접한 편집 성능을 갖추면서도 비용 경쟁력을 확보한 것이 특징이다.알리바바는 30일 공식 홈페이지를 통해 이미지 생성 및 편집 모델 '큐원 이미지 3.5(Qwen-Image-3.5)'를 출시했다고 밝혔다.가장 큰 특징은 반복 편집 과정에서 원본의 일관성을 유지하는 능력이다. 기존 AI 이미지 모델은 수정 작업을 반복하면 인물의 얼굴이 달라지거나 글씨가 흐려지는 등 세부 묘사가 훼손되는",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "알리바바가 이미지를 100회 이상 연속 수정해도 기존 세부 묘사를 유지할 수 있는 이미지 생성·편집 모델을 출시했다. 오픈AI와 구글의 최신 모델에 근접한 편집",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/219068_223910_360.jpg",
+    "score": 8.291,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "오픈ai"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "evening"
+  },
+  {
+    "title": "\"중국, 엔비디아 AI 칩 밀수 사실상 묵인\"...미국 수출 통제 실효성 도마",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219064",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-31T13:30:39+00:00",
+    "raw_excerpt": "중국 정부가 미국의 수출 규제 대상인 엔비디아 첨단 AI 반도체의 자국 내 밀반입을 사실상 묵인하고 있다는 분석이 나왔다. 밀수 의혹에 연루된 기업들도 중국에서는 합법적인 기업으로 인정받으며 AI 사업을 운영하고 대규모 자금을 조달할 수 있다는 것이다.30일(현지시간) 파이낸셜타임스(FT)에 따르면, 엔비디아의 수출 규제 대상 반도체를 중국에 대규모로 유통한 것으로 지목된 상하이 기업 게이트 오브 디 에라(Gate of the Era)가 AI 소프트웨어와 데이터센터 사업을 운영하고 있다.이 회사는 2024년 안후이성 우후시 지방정부",
+    "topic": "ai_ax_trends",
+    "topic_label": "🌐 국내외 AI/AX 최신 동향",
+    "summary": "중국 정부가 미국의 수출 규제 대상인 엔비디아 첨단 AI 반도체의 자국 내 밀반입을 사실상 묵인하고 있다는 분석이 나왔다. 밀수 의혹에 연루된 기업들도 중국에서는",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/219064_223900_5019.png",
+    "score": 8.163,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai",
+      "엔비디아"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "evening"
+  },
+  {
+    "title": "\"인공지능, 기존 암호체계를 위협한다\"…美 국가안보국 등 5개 기관, 양자내성암호 전환 긴급 촉구",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43513",
+    "source": "인공지능신문",
+    "source_type": "rss",
+    "published_at": "2026-12-31T17:39:34+00:00",
+    "raw_excerpt": "프런티어 인공지능(AI)의 수학적 추론 능력이 기존 디지털 암호체계의 안전성을 위협하는 수준으로 발전하면서 미국 정부가 국가 차원의 암호 보안체계 전환에 속도를 높이고 있다.美 국가안보국(NSA), 국가정보국장실(ODNI), 국가사이버국장실(ONCD), 사이버보안·인프라보안국(CISA), 국립표준기술연구소(NIST) 등 5개 기관은 30일(현지시간) 양자내성암호(Post-Quantum Cryptography, PQC) 전환을 가속화할 것을 촉구하는 후속 공동성명을 발표했다.미국 정부는 공동성명을 통해 자국의 프런티어 초지능(Supe",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "프런티어 인공지능(AI)의 수학적 추론 능력이 기존 디지털 암호체계의 안전성을 위협하는 수준으로 발전하면서 미국 정부가 국가 차원의 암호 보안체계 전환에 속도를",
+    "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/43513_65221_3910_v150.jpg",
+    "score": 7.846,
+    "engagement": 0,
+    "matched_keywords": [
+      "양자",
+      "quantum"
+    ],
+    "source_weight": 1.2,
+    "region": "domestic",
+    "slot": "evening"
+  },
+  {
+    "title": "“AI가 어디까지 행동할 것인가”…카카오, 자율 에이전트 시대 새로운 AI 윤리 원칙 마련",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43512",
+    "source": "인공지능신문",
+    "source_type": "rss",
+    "published_at": "2026-12-31T17:20:00+00:00",
+    "raw_excerpt": "카카오가 인공지능(AI) 에이전트의 자율적 판단과 행동에 대한 안전 관리 체계를 강화하고 이용자의 실질적인 통제권을 보장하기 위한 새로운 AI 윤리 기준을 마련했다.카카오(대표이사 정신아)는 그룹의 새로운 AI 윤리 원칙과 이행 체계, 계열사별 실천 성과를 담은 ‘2026 카카오 그룹 AI·기술윤리 보고서’를 발간했다고 31일 밝혔다.카카오는 AI 안전·윤리, 법률, 아동권리, 국제정책 분야 외부 전문가 7인으로 구성된 자문단과 함께 AI 윤리 원칙 ‘스피릿(SPIRIT)’과 이행 체계 ‘노르마(NORMA)’를 마련했다.스피릿은 안",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "카카오가 인공지능(AI) 에이전트의 자율적 판단과 행동에 대한 안전 관리 체계를 강화하고 이용자의 실질적인 통제권을 보장하기 위한 새로운 AI 윤리 기준을 마련했",
+    "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/43512_65220_1930_v150.jpg",
+    "score": 7.822,
+    "engagement": 0,
+    "matched_keywords": [
+      "에이전트",
+      "자율 에이전트"
+    ],
+    "source_weight": 1.2,
+    "region": "domestic",
+    "slot": "evening"
+  },
+  {
+    "title": "미 빅테크 5개사, 2027년 투자 1600조원 전망...나머지 S&P500 기업 합계 추월",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219052",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-31T15:05:00+00:00",
+    "raw_excerpt": "아마존과 구글, 마이크로소프트(MS), 메타, 오라클 등 미국 빅테크 5개사의 2027년 자본 지출이 1조2000억달러(약 1600조원)에 달할 것이라는 전망이 나왔다. AI 인프라 확보 경쟁으로 이들 기업의 투자 규모가 나머지 S P500 기업의 투자액을 모두 합친 금액을 넘어설 것으로 예상된다.30일(현지시간) 파이낸셜타임스(FT)는 금융정보업체 비저블알파(Visible Alpha)가 집계한 월가의 자본 지출 전망치를 인용해 이같이 전했다.올해 첫 9개월 동안 이들 5개사의 자본 지출은 6100억달러로, S P500 전체 기업의",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "아마존과 구글, 마이크로소프트(MS), 메타, 오라클 등 미국 빅테크 5개사의 2027년 자본 지출이 1조2000억달러(약 1600조원)에 달할 것이라는 전망이",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/219052_223892_5252.png",
+    "score": 7.316,
+    "engagement": 0,
+    "matched_keywords": [
+      "빅테크"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "evening"
+  },
+  {
+    "title": "파루전자, CES서 우주항공·반도체·의료기기 아우르는 첨단 발열 기술 공개",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219024",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-31T15:00:00+00:00",
+    "raw_excerpt": "파루전자가 2027년 1월6~9일(현지시간) 미국 라스베이거스에서 열리는 'CES 2027'에 참가, 우주항공과 반도체, 생활가전, 의료기기 등을 아우르는 첨단 발열 기술과 사업화 성과를 소개한다고 밝혔다.독자적인 인쇄전자 기술을 기반으로 초슬림·초경량 면상발열 솔루션을 개발해 온 파루전자는 국내외 주요 기업과의 협력을 통해 고부가가치 산업으로 사업 영역을 확대하고 있다고 강조했다.■ 우주항공 분야 진출...위성부품 국산화 위한 고출력 우주급 히터 개발우주항공 분야에서는 위성부품 국산화를 위한 고출력·고속 승온 우주급 히터 개발에",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "파루전자가 2027년 1월6~9일(현지시간) 미국 라스베이거스에서 열리는 'CES 2027'에 참가, 우주항공과 반도체, 생활가전, 의료기기 등을 아우르는 첨단",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/219024_223845_2928.jpg",
+    "score": 7.309,
+    "engagement": 0,
+    "matched_keywords": [
+      "반도체"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "evening"
+  },
+  {
+    "title": "AI·반도체에 돈 몰렸다…2026년 ETF 순자산 400조 돌파",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219060",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-31T12:47:44+00:00",
+    "raw_excerpt": "AI와 반도체 투자수요가 몰리면서 올해 국내 상장지수펀드(ETF) 순자산총액이 400조원을 넘어섰다.한국거래소가 최근 발표한 ‘2026년 ETF·ETN시장 결산 및 주요 특징 분석’에 따르면 29일 현재 ETF 순자산총액은 413조5000억원으로 전년 대비 39.2% 증가했다. 글로벌 ETF 시장 성장률(17.2%)의 2배가 넘는다. 다만 지난 6월22일 기록한 최대치 533조원보다는 줄었다.거래소는 자본시장 활성화 정책과 AI·반도체 투자 수요 확대, 신상품 도입 등을 ETF 성장 배경으로 꼽았다.올해 순자금 유입은 132조100",
+    "topic": "tech_trends",
+    "topic_label": "🔥 핫 테크 트렌드",
+    "summary": "AI와 반도체 투자수요가 몰리면서 올해 국내 상장지수펀드(ETF) 순자산총액이 400조원을 넘어섰다.한국거래소가 최근 발표한 ‘2026년 ETF·ETN시장 결산",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/219060_223897_1955.png",
+    "score": 7.13,
+    "engagement": 0,
+    "matched_keywords": [
+      "반도체"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "evening"
+  },
+  {
+    "title": "미 NSA, AI에 취약한 암호 기술 공개...인터넷 보안 표준도 포함",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219044",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-31T12:31:05+00:00",
+    "raw_excerpt": "미국 정부가 AI를 활용한 암호 해독 연구로 보안이 위협받는 암호 기술과 교체 우선순위를 공개했다. 인터넷 통신 보안에 널리 사용되는 'P-256' 기반 암호 기술도 교체 대상에 포함됐으나, 기존 암호 체계에 대한 위협 수준이 높아진 것은 아니라고 밝혔다.미국 국가안보국(NSA) 등 5개 정부 기관은 30일(현지시간) 공동 성명을 통해 민간 기업들이 양자내성암호(PQC)로 우선 전환해야 할 암호 기술 4개 계열을 공개했다.앞서 미국 정부는 지난 2일 주요 AI 개발사들이 기존 암호 체계의 보안성을 위협하는 수학적 발견을 보고했다고",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "미국 정부가 AI를 활용한 암호 해독 연구로 보안이 위협받는 암호 기술과 교체 우선순위를 공개했다. 인터넷 통신 보안에 널리 사용되는 'P-256' 기반 암호 기",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/219044_223877_559.png",
+    "score": 7.107,
+    "engagement": 0,
+    "matched_keywords": [
+      "보안"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "evening"
+  },
+  {
+    "title": "\"매장 관리도 AI 비서에 맡겨\"...네이버 버드에 스마트플레이스 연동",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219046",
+    "source": "AI타임스",
+    "source_type": "rss",
+    "published_at": "2026-12-31T11:34:40+00:00",
+    "raw_excerpt": "네이버(대표 최수연)는 AI 비서 '버드(bird)'와 스마트플레이스 API를 연동해 플레이스 사업주의 매장 관리·운영 편의성을 높인다고 31일 밝혔다.이번 연동으로 플레이스 사업주는 버드와 대화만으로 업체 정보 등록·수정과 마케팅 활동, 주요 통계 확인 등 매장 운영 업무를 처리할 수 있다.리뷰 관리도 지원한다. 사업주가 \"요즘 우리 가게 리뷰 반응 어때?\"라고 물으면 버드가 플레이스의 리뷰를 요약·정리해 고객 반응을 보여 준다. 답글을 남기지 않은 신규 리뷰는 버드에 답글 초안을 요청할 수도 있다.업체 정보도 업데이트할 수 있다",
+    "topic": "personal_ai_agent",
+    "topic_label": "🧑‍💼 개인 AI 에이전트 · 금융비서",
+    "summary": "네이버(대표 최수연)는 AI 비서 '버드(bird)'와 스마트플레이스 API를 연동해 플레이스 사업주의 매장 관리·운영 편의성을 높인다고 31일 밝혔다.이번 연동",
+    "thumbnail": "https://cdn.aitimes.com/news/photo/202612/219046_223886_3429.png",
+    "score": 7.031,
+    "engagement": 0,
+    "matched_keywords": [
+      "ai 비서"
+    ],
+    "source_weight": 1.3,
+    "region": "domestic",
+    "slot": "evening"
+  },
+  {
+    "title": "[2027 전망] 혹한기 지나 봄 오나…美 지니어스법 시행에 韓 디지털자산법도 속도 낼까",
+    "url": "https://www.blockmedia.co.kr/archives/1185476?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "source_type": "rss",
+    "published_at": "2026-12-31T04:46:43+00:00",
+    "raw_excerpt": "[블록미디어 오수환 기자] 내년 글로벌 디지털자산(가상자산) 시장은 전통 금융권의 본격적인 진출을 계기로 새로운 성장 국면에 접어들 전망이다. 미국 대형 은행들의 달러 스테이블코인 발행과 나스닥의 토큰화 주식 거래시장 개설로 블록체인 기반 금융서비스의 외연이 한층 넓어진다. 올해 큰 폭의 조정을 겪은 비트코인(BTC)도 미국의 긴축 기조 완화 여부에 따라 반등을 모색할 것으로 보인다. 국내에서도 내년 2월 토큰증권(STO) 제도 [...]",
+    "topic": "blockchain_identity",
+    "topic_label": "🔗 블록체인 신원·자산관리",
+    "summary": "[블록미디어 오수환 기자] 내년 글로벌 디지털자산(가상자산) 시장은 전통 금융권의 본격적인 진출을 계기로 새로운 성장 국면에 접어들 전망이다. 미국 대형 은행들의",
+    "thumbnail": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/12/20261231-102426.png",
+    "score": 5.835,
+    "engagement": 0,
+    "matched_keywords": [
+      "블록체인",
+      "가상자산",
+      "토큰화"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "evening"
+  },
+  {
+    "title": "카카오그룹 \"AI 최대 리스크는 개인정보\"…보안 통제 '강화'",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=682937",
+    "source": "블로터",
+    "source_type": "rss",
+    "published_at": "2026-12-31T12:00:31+00:00",
+    "raw_excerpt": "인공지능(AI) 서비스 확대에 따른 카카오그룹의 최대 위험 요소로 개인정보·데이터 문제가 꼽혔다. AI가 단순 질의응답을 넘어 결제·계약 등 실제 업무를 수행하는 에이전트로 진화하면서 개인정보 유출과 접근 권한 탈취, AI의 통제 실패 등에 대한 우려가 커지고 있어서다.31일 카카오가 발간한 '2026 카카오 그룹 AI·기술윤리 보고서'에 따르면 카카오와 카카오모빌리티, 카카오뱅크, 카카오페이 등 8개사는 올해 46건의 대표 AI·기술윤리 활동을 추진했다. 기술 지원이 17건으로 가장 많았으며 정책·교육 11건, 대외 협력 10건,",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "인공지능(AI) 서비스 확대에 따른 카카오그룹의 최대 위험 요소로 개인정보·데이터 문제가 꼽혔다. AI가 단순 질의응답을 넘어 결제·계약 등 실제 업무를 수행하는",
+    "thumbnail": "https://cdn.bloter.net/news/thumbnail/202612/682937_299067_4550_v150.jpg",
+    "score": 5.567,
+    "engagement": 0,
+    "matched_keywords": [
+      "보안",
+      "개인정보"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "evening"
+  },
+  {
+    "title": "NIA, 내년 12대 AI·디지털 트렌드 제시…AI 에이전트가 일과 일상 바꾼다",
+    "url": "https://zdnet.co.kr/view/?no=20261231153009",
+    "source": "ZDNet Korea",
+    "source_type": "rss",
+    "published_at": "2026-12-31T06:30:18+00:00",
+    "raw_excerpt": "[지디넷코리아]내년에는 인공지능(AI) 에이전트가 기업과 공공기관 업무부터 소비자 거래, 연구개발까지 맡는 일이 늘면서 사람의 승인과 검토가 필요한 범위와 책임 소재를 정하는 일이 주요 과제로 떠오를 전망이다.한국지능정보사회진흥원(NIA)은 31일 올해 AI·디지털 분야 주요 변화를 분석하고 내년 전망을 담은 'NIA가 전망한 2027년 12대 AI·디지털 트렌드' 보고서를 발간했다.올해 12대 트렌드 중 하나였던 AI 에이전트는 내년에는 AI 활용 성과와 업무 체계, 일자리, 소비, 연구개발, 보안 등 6개 분야에 걸쳐 변화를 이끌 핵심 기술로 꼽혔다.NIA는 AI 에이전트가 직접 업무를 수행하는 과정에서 잘못된 판단이 실제 피해로 이어질 수 있는 만큼 분야별로 신뢰성을 확보하는 일이 중요해질 것으로 내다봤다.기업과 공공기관은 AI가 처리한 업무를 사람이 어느 단계에서 검토하고 승인할지 정해야 한다. 소비자가 상품 검색부터 거래까지 AI에 맡길 경우 상품 추천의 공정성과 거래 안전성이 주요 쟁점으로 떠오를 전망이다.연구개발 분야에서는 AI가 가설을 세우고 실험까지 수행하면서 연구 결과를 검증하는 절차가 중요해진다. 보안 분야에서는 AI가 수행할 수 있는 작업과 접근 가능한 데이터를 정하고 실행 권한을 통제하는 일이 핵심 과제로 꼽혔다.AI 투자 판단 기준도 달라질 전망이다. NIA는 기업이 AI 도입 규모보다 실제 업무에서 거둔 성",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "[지디넷코리아]내년에는 인공지능(AI) 에이전트가 기업과 공공기관 업무부터 소비자 거래, 연구개발까지 맡는 일이 늘면서 사람의 승인과 검토가 필요한 범위와 책임",
+    "thumbnail": "https://image.zdnet.co.kr/2026/12/31/d502cb2191ea9ed9a8527a704ddb57e2.png",
+    "score": 5.257,
+    "engagement": 0,
+    "matched_keywords": [
+      "에이전트",
+      "ai 에이전트"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "evening"
+  },
+  {
+    "title": "뉴욕주, 지니어스법 맞춰 스테이블코인 규제 개편…주정부 감독권 유지 추진",
+    "url": "https://www.blockmedia.co.kr/archives/1185550?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "source_type": "rss",
+    "published_at": "2026-12-31T04:30:41+00:00",
+    "raw_excerpt": "[블록미디어 함지현 기자] 미국 뉴욕주가 스테이블코인 규제법인 지니어스법(GENIUS Act) 시행을 앞두고 기존 규제체계를 개편했다. 연방정부의 규제 기준을 충족하는 동시에 기존 스테이블코인 발행사에 대한 주정부의 감독 권한을 유지하기 위한 조치다. 30일(현지시각) 더블록에 따르면 뉴욕주 금융서비스국(NYDFS)은 지니어스법과의 정합성을 확보하기 위한 스테이블코인 규제안을 최종 채택했다. 지난 2022년 6월 마련한 스테이블코인 규제 지침을 법제화하고 연방정부의 규제 요건을 추가로 반영했다. [...]",
+    "topic": "security_regulation",
+    "topic_label": "🔐 AI·블록체인 보안 & 국내외 규제",
+    "summary": "[블록미디어 함지현 기자] 미국 뉴욕주가 스테이블코인 규제법인 지니어스법(GENIUS Act) 시행을 앞두고 기존 규제체계를 개편했다. 연방정부의 규제 기준을 충",
+    "thumbnail": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/12/20261231-125914.png",
+    "score": 5.145,
+    "engagement": 0,
+    "matched_keywords": [
+      "규제",
+      "스테이블코인"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "evening"
+  },
+  {
+    "title": "요기요 앱 안 켜도 음식 주문…AI 에이전트 '피클'과 맞손",
+    "url": "https://zdnet.co.kr/view/?no=20261231124101",
+    "source": "ZDNet Korea",
+    "source_type": "rss",
+    "published_at": "2026-12-31T03:50:27+00:00",
+    "raw_excerpt": "[지디넷코리아]배달앱을 직접 실행하지 않고 인공지능(AI)과 대화하는 것만으로 음식을 주문할 수 있게 된다. 요기요가 개인용 AI 에이전트와 주문·결제 시스템을 연결해 외부 플랫폼에서도 배달 서비스를 이용할 수 있는 환경을 구축한다.요기요 운영사 위대한상상은 개인용 AI 에이전트 기업 피클과 AI 서비스 구축 및 연계를 위한 업무협약을 체결했다고 31일 밝혔다.피클은 이용자를 대신해 일상 업무를 수행하는 AI 에이전트다. 지난 10월 국내 베타 서비스를 시작한 이후 약 2개월 만에 월간 활성 이용자 수(MAU) 100만명을 넘어섰다.양사는 이용자가 피클에 배달 지역과 예산, 먹고 싶은 음식 등을 입력하면 요기요 입점 매장과 메뉴를 추천받고 주문까지 할 수 있도록 서비스를 개발할 계획이다.주문 정보와 결제수단을 연결하는 방안도 검토한다. AI가 주문을 진행하더라도 최종 주문과 결제에 앞서 이용자가 직접 내용을 확인하고 승인하도록 할 방침이다.요기요는 피클뿐 아니라 피클과 제휴 관계를 맺은 다른 AI 서비스에도 배달 주문 기능을 연동하는 방안을 모색한다. 자체 앱에 접속하지 않는 소비자도 요기요를 이용할 수 있도록 주문 경로를 다변화하려는 전략이다.김혜정 요기요 공동대표는 “국내 대표 개인용 AI 에이전트로 빠르게 성장하고 있는 피클과의 협력을 통해, 고객이 일상 속 대화만으로 음식 주문까지 이어가는 새로운 경험을 하게 될 것으로 기대한",
+    "topic": "ai_agent",
+    "topic_label": "🤖 AI Agent / Agentic AI",
+    "summary": "[지디넷코리아]배달앱을 직접 실행하지 않고 인공지능(AI)과 대화하는 것만으로 음식을 주문할 수 있게 된다. 요기요가 개인용 AI 에이전트와 주문·결제 시스템을",
+    "thumbnail": "https://image.zdnet.co.kr/2026/12/31/853722ad1a7612b18839a0530633ef6c.jpg",
+    "score": 5.107,
+    "engagement": 0,
+    "matched_keywords": [
+      "에이전트",
+      "ai 에이전트"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "evening"
+  },
+  {
+    "title": "Declaude로 Claude 데이터 열람과 보존 요청하기",
+    "url": "https://news.hada.io/topic?id=40063&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "source_type": "rss",
+    "published_at": "2026-12-31T06:31:41+00:00",
+    "raw_excerpt": "Declaude는 Claude 개인 계정 사용자의 거주지에 맞춰 데이터 열람과 보존을 요청하는 이메일 을 사용자 기기에서 작성하는 도구 Anthropic은 Umber Finch 기기 테스트 에서 얻은 데이터 중 법적으로 보관해야 하는 기록을 제외한 나머지를 삭제 중이며, 삭제 완료 시점은 공개하지 않음 Anthropic에 따르면 데스크톱 테스트 대상은 Claude Desktop을 쓰는 개인 계정의 10% 미만 으로, 관련 파일만으로는 데이터 수집 여부를 알 수 없음 이메일 초안에는 해당 계정이 테스트 대상이었는지 확인하고, 기본 내보내기에 포함되지 않은 기록도 있 …",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "Declaude는 Claude 개인 계정 사용자의 거주지에 맞춰 데이터 열람과 보존을 요청하는 이메일 을 사용자 기기에서 작성하는 도구 Anthropic은 Umb",
+    "thumbnail": "https://social.news.hada.io/topic/40063/p05c3dc4e1b44777205ae52d34cbf321",
+    "score": 5.093,
+    "engagement": 0,
+    "matched_keywords": [
+      "claude"
+    ],
+    "source_weight": 1.0,
+    "region": "domestic",
+    "slot": "evening"
+  },
+  {
+    "title": "성당과 시장, 29년 만의 두 번째 전쟁",
+    "url": "https://news.hada.io/topic?id=40053&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "source_type": "rss",
+    "published_at": "2026-12-31T03:53:54+00:00",
+    "raw_excerpt": "『성당과 시장』의 저자이자 오픈소스 이니셔티브(OSI) 공동 설립자인 에릭 레이먼드(ESR)가 앤트로픽에 대한 대응 계획을 발표 앤트로픽은 차기 Claude Opus부터 LLM 사전학습 데이터, 토크나이저, 모델 아키텍처, 학습 최적화 등에 관한 연구 지원을 제한 모델 규모와 관계없이 적용되지만 자사 내부 연구용 모델은 예외 공개된 논문과 오픈소스 생태계의 수혜자가 후발 주자의 연구를 제한한다는 ‘사다리 걷어차기’ 비판이 제기됨 앤트로픽은 동일한 성능을 구현하는 데 필요한 연산량을 획기적으로 줄이는 기술(Compute Multiplie …",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "『성당과 시장』의 저자이자 오픈소스 이니셔티브(OSI) 공동 설립자인 에릭 레이먼드(ESR)가 앤트로픽에 대한 대응 계획을 발표 앤트로픽은 차기 Claude Op",
+    "thumbnail": "https://social.news.hada.io/topic/40053/p1af7f6d068157b767022966a7cd187e",
+    "score": 4.928,
+    "engagement": 0,
+    "matched_keywords": [
+      "claude"
+    ],
+    "source_weight": 1.0,
+    "region": "domestic",
+    "slot": "evening"
+  },
+  {
+    "title": "24억원 오송금에 ‘덜미’⋯비텐서 해커, 신퓨처스 사건 해커와 동일인 의혹",
+    "url": "https://www.blockmedia.co.kr/archives/1185592?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "source_type": "rss",
+    "published_at": "2026-12-31T07:30:31+00:00",
+    "raw_excerpt": "[블록미디어 양원모 기자] 비텐서(Bittensor), 신퓨처스(SynFutures) 등 최소 6건의 디파이(DeFi) 해킹 사건과 연결된 것으로 보이는 지갑이 온체인 업체에 의해 발견됐다. 공격자가 탈취한 토큰을 다른 블록체인으로 옮기는 과정에서 첫 번째 물량을 과거 해킹에 연루된 지갑으로 잘못 보낸 거래가 결정적 단서가 됐다. 블록체인 분석업체 체이널리시스(Chainalysis)는 31일(현지시각) X를 통해 비텐서 해킹과 관련한 온체인 추적 결과를 공개했다. 분석에 따르면 공격자는 [...]",
+    "topic": "blockchain_identity",
+    "topic_label": "🔗 블록체인 신원·자산관리",
+    "summary": "[블록미디어 양원모 기자] 비텐서(Bittensor), 신퓨처스(SynFutures) 등 최소 6건의 디파이(DeFi) 해킹 사건과 연결된 것으로 보이는 지갑이",
+    "thumbnail": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/12/20261231-150333.png",
+    "score": 4.639,
+    "engagement": 0,
+    "matched_keywords": [
+      "블록체인"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "evening"
+  },
+  {
+    "title": "모바일 신분증부터 정부 혜택까지…정부24 '내 지갑' 60종 서비스 통합",
+    "url": "https://zdnet.co.kr/view/?no=20261231123455",
+    "source": "ZDNet Korea",
+    "source_type": "rss",
+    "published_at": "2026-12-31T03:35:25+00:00",
+    "raw_excerpt": "[지디넷코리아]정부가 모바일 신분증부터 전자증명서, 공공시설 예약, 생활혜택까지 여러 기관에 흩어진 공공서비스 60종을 정부24 앱에서 통합 제공한다.국민이 필요한 서비스를 일일이 찾아다니지 않고 스마트폰에서 한곳에 모아 이용하도록 지원한다는 취지다.행정안전부는 새해 1월 1일부터 정부24 앱의 '내 지갑'을 통해 총 60종의 공공서비스를 통합 제공한다고 31일 밝혔다.이번 서비스 확대는 정부 디지털지갑 구현 3차 사업의 일환으로 추진됐다. 행안부는 여러 기관에서 제공하는 신원·자격 정보와 증명서, 각종 알림과 혜택을 정부24 앱에서 확인하도록 서비스 범위를 넓혔다.주요 서비스는 신원·자격 정보 31종, 전자문서 4종, 공공예약 7종, 생활혜택 14종, 알림·고지 등 4종으로 구성됐다.신원·자격 정보에는 모바일 주민등록증과 운전면허증, 국가보훈증, 국가기술자격증, 각종 시·도민증, 디지털 관광주민증 등이 포함된다.전자문서 영역에서는 전자증명서와 공공마이데이터, 온마이데이터 등을 확인한다. 공공예약 서비스에서는 공유누리와 국립생태원, 숲e랑, 세종·백두대간수목원 등 공공시설 관련 예약 서비스를 이용한다.생활혜택 영역에서는 세금포인트와 탄소중립 포인트, 고향사랑기부, 농식품바우처, 교육급여바우처 등 각종 지원·혜택 정보를 제공한다. 국민비서 알림·고지와 혜택알리미 등도 함께 확인하도록 구성됐다.이번 확대에서 새롭게 제공되는 기능 중 하나",
+    "topic": "personal_ai_agent",
+    "topic_label": "🧑‍💼 개인 AI 에이전트 · 금융비서",
+    "summary": "[지디넷코리아]정부가 모바일 신분증부터 전자증명서, 공공시설 예약, 생활혜택까지 여러 기관에 흩어진 공공서비스 60종을 정부24 앱에서 통합 제공한다.국민이 필요",
+    "thumbnail": "https://image.zdnet.co.kr/2026/12/31/483df21828c76c990595c9236206897b.png",
+    "score": 4.418,
+    "engagement": 0,
+    "matched_keywords": [
+      "마이데이터"
+    ],
+    "source_weight": 0.9,
+    "region": "domestic",
+    "slot": "evening"
+  },
+  {
+    "title": "The Global Impact of El Niño, as Shown in NASA Imagery",
+    "url": "https://e360.yale.edu/digest/nasa-satellite-images-2026",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-31T07:40:04+00:00",
+    "raw_excerpt": "Article URL: https://e360.yale.edu/digest/nasa-satellite-images-2026 Comments URL: https://news.ycombinator.com/item?id=51129748 Points: 32 # Comments: 4",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://e360.yale.edu/digest/nasa-satellite-images-2026 Comments URL: https:/",
+    "thumbnail": "https://yale-threesixty.transforms.svdcdn.com/production/El-Nino-Lala_NASA-HEADER.jpg?w=1200&q=60&auto=format&fit=max&dm=1797427236&s=2a647ab9da18af0be8de219eef923e93",
+    "score": 2.754,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "evening"
+  },
+  {
+    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "source": "The Verge",
+    "source_type": "rss",
+    "published_at": "2026-12-30T14:28:47+00:00",
+    "raw_excerpt": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [ ]",
+    "topic": "ai_tools",
+    "topic_label": "🛠️ AI 툴 동향 & 활용",
+    "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "score": 2.726,
+    "engagement": 0,
+    "matched_keywords": [
+      "gemini"
+    ],
+    "source_weight": 1.0,
+    "region": "global",
+    "slot": "evening"
+  },
+  {
+    "title": "WhatsApp's Metadata Collection Undermines End-to-End Encryption",
+    "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-31T06:05:35+00:00",
+    "raw_excerpt": "Article URL: https://symbolic.software/blog/2026-12-30-whatsapp/ Comments URL: https://news.ycombinator.com/item?id=51129195 Points: 114 # Comments: 27",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://symbolic.software/blog/2026-12-30-whatsapp/ Comments URL: https://new",
+    "thumbnail": "https://symbolic.software/og/post_hu_bdea773d9dde08fb.png",
+    "score": 2.702,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "evening"
+  },
+  {
+    "title": "Computer, Please",
+    "url": "https://computerplease.dev/",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-31T01:19:32+00:00",
+    "raw_excerpt": "Article URL: https://computerplease.dev/ Comments URL: https://news.ycombinator.com/item?id=51127216 Points: 189 # Comments: 56",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://computerplease.dev/ Comments URL: https://news.ycombinator.com/item?i",
+    "thumbnail": "",
+    "score": 2.543,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "evening"
+  },
+  {
+    "title": "Running Windows NT on a PlayStation 2",
+    "url": "https://rgsilva.com/blog/ps2-nt/",
+    "source": "Hacker News (front)",
+    "source_type": "rss",
+    "published_at": "2026-12-30T22:37:27+00:00",
+    "raw_excerpt": "Article URL: https://rgsilva.com/blog/ps2-nt/ Comments URL: https://news.ycombinator.com/item?id=51125610 Points: 85 # Comments: 67",
+    "topic": "ai_startups",
+    "topic_label": "🚀 스타트업 AI 활용 동향",
+    "summary": "Article URL: https://rgsilva.com/blog/ps2-nt/ Comments URL: https://news.ycombinator.com/i",
+    "thumbnail": "https://rgsilva.com/blog/ps2-nt/cover.jpg",
+    "score": 2.453,
+    "engagement": 0,
+    "matched_keywords": [
+      "ycombinator"
+    ],
+    "source_weight": 0.8,
+    "region": "global",
+    "slot": "evening"
+  }
+]
